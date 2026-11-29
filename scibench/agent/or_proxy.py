@@ -7,6 +7,7 @@ back from OpenRouter's /generation API afterwards.
 
   python -m scibench.agent.or_proxy <port> <provider> <log.jsonl>     (OPENROUTER_API_KEY in env)
 """
+
 from __future__ import annotations
 
 import http.client
@@ -41,9 +42,12 @@ class H(BaseHTTPRequestHandler):
                 body = json.dumps(d).encode()
             except json.JSONDecodeError:
                 pass
-        hdr = {k: v for k, v in self.headers.items()
-               if k.lower() not in ("host", "content-length", "authorization", "x-api-key", "connection",
-                                    "accept-encoding")}
+        hdr = {
+            k: v
+            for k, v in self.headers.items()
+            if k.lower()
+            not in ("host", "content-length", "authorization", "x-api-key", "connection", "accept-encoding")
+        }
         hdr["Authorization"] = f"Bearer {KEY}"
         hdr["Content-Length"] = str(len(body))
         c = http.client.HTTPSConnection(UPSTREAM, timeout=600)
@@ -71,9 +75,20 @@ class H(BaseHTTPRequestHandler):
         self.wfile.write(b"0\r\n\r\n")
         self.wfile.flush()
         with LOCK, open(self.server.log, "a") as f:
-            f.write(json.dumps({"t": time.time(), "path": self.path, "status": r.status, "model": model,
-                                "provider_pinned": self.server.provider, "gen_ids": sorted(gen_ids),
-                                **({"error": err[:2000].decode(errors="replace")} if err else {})}) + "\n")
+            f.write(
+                json.dumps(
+                    {
+                        "t": time.time(),
+                        "path": self.path,
+                        "status": r.status,
+                        "model": model,
+                        "provider_pinned": self.server.provider,
+                        "gen_ids": sorted(gen_ids),
+                        **({"error": err[:2000].decode(errors="replace")} if err else {}),
+                    }
+                )
+                + "\n"
+            )
 
     def do_POST(self):
         self._forward("POST")

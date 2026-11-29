@@ -2,6 +2,7 @@
 M_r = [[a, b], [0, d]] within the atom bound and each angle on a grid over the twist window, take
 M_i = round(A_i^-1 R(-theta) A_r M_r). No optimality claim. Used as the warm start (incumbent)
 for the exact search, and as a rung of the scripted-solver ladder."""
+
 from __future__ import annotations
 
 import math
@@ -53,8 +54,11 @@ def rounding_all(spec, ngrid=7, time_limit=None, max_index=None):
                 n_eval += a * len(grids[i])
                 st = np.stack([c[0] for c in cands])
                 j = np.argmin(st, axis=0)
-                per[i] = (st[j, np.arange(a)], np.stack([c[1] for c in cands])[j, np.arange(a)],
-                          np.stack([c[2] for c in cands])[j, np.arange(a)])
+                per[i] = (
+                    st[j, np.arange(a)],
+                    np.stack([c[1] for c in cands])[j, np.arange(a)],
+                    np.stack([c[2] for c in cands])[j, np.arange(a)],
+                )
             st = np.max(np.stack([per[i][0] for i in others]), axis=0)
             atoms = pb.n[pb.r] * a * d + sum(pb.n[i] * per[i][2] for i in others)
             ok = np.isfinite(st) & (atoms <= spec["max_atoms"])
@@ -77,5 +81,9 @@ def rounding_all(spec, ngrid=7, time_limit=None, max_index=None):
                 f = metric.objective(spec, ev)
                 if best is None or (f, ev["n_atoms"]) < (best[0], best[1]):
                     best = (f, ev["n_atoms"], [[list(M[0]), list(M[1])] for M in Mt], ev)
-    return {"best": None if best is None else {"objective": best[0], "n_atoms": best[1], "matrices": best[2]},
-            "wall_s": round(time.time() - t0, 3), "evaluated": n_eval, "index_bound": D}
+    return {
+        "best": None if best is None else {"objective": best[0], "n_atoms": best[1], "matrices": best[2]},
+        "wall_s": round(time.time() - t0, 3),
+        "evaluated": n_eval,
+        "index_bound": D,
+    }

@@ -7,8 +7,8 @@ All files are unmodified copies, redistributed with attribution. Hashes are pinn
 
 | file | element | paper | source | licence | sha256 |
 |---|---|---|---|---|---|
-| Ni_FoilesHoyt06.setfl | Ni | S. M. Foiles, J. J. Hoyt, Acta Mater. 54, 3351 (2006) | OpenKIM EAM_Dynamo_FoilesHoyt_2006_Ni__MO_776437554506_001 (file Ni1.set), downloaded 2026-10-13 | LGPL-2.1 (licences/FoilesHoyt06_LGPL-2.1.txt) | 4cb4f1b0595778d3f095cbf2fc2ddd3859c260bc2c900a10391f19d0af632f2b |
-| Al_ErcolessiAdams94.eam.alloy | Al | F. Ercolessi, J. B. Adams, Europhys. Lett. 26, 583 (1994) | OpenKIM EAM_Dynamo_ErcolessiAdams_1994_Al__MO_123629422045_005 (file Al_EA.eam.alloy), downloaded 2026-10-13 | CDDL-1.0 (licences/ErcolessiAdams94_CDDL-1.0.txt) | 9e7db1f84415b6065d7c7791eaf829375dd3ea591526dcd4970d5497ad509062 |
+| Ni_FoilesHoyt06.setfl | Ni | S. M. Foiles, J. J. Hoyt, Acta Mater. 54, 3351 (2006) | OpenKIM EAM_Dynamo_FoilesHoyt_2006_Ni__MO_776437554506_001 (file Ni1.set), downloaded 2026-10-13 | LGPL-2.1 (LICENSES/LGPL-2.1-only.txt at the repository root) | 4cb4f1b0595778d3f095cbf2fc2ddd3859c260bc2c900a10391f19d0af632f2b |
+| Al_ErcolessiAdams94.eam.alloy | Al | F. Ercolessi, J. B. Adams, Europhys. Lett. 26, 583 (1994) | OpenKIM EAM_Dynamo_ErcolessiAdams_1994_Al__MO_123629422045_005 (file Al_EA.eam.alloy), downloaded 2026-10-13 | CDDL-1.0 (LICENSES/CDDL-1.0.txt at the repository root) | 9e7db1f84415b6065d7c7791eaf829375dd3ea591526dcd4970d5497ad509062 |
 
 These are the potentials of the Olmsted, Foiles & Holm (2009) survey that the reproduction gate
 compares against.

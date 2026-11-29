@@ -22,22 +22,31 @@ Job kinds:
   search  a full reference search, exactly pipeline.run_instance (grid baseline, main search,
           alt_large); returns every file it wrote. Used for easy-tier references
 """
+
 from __future__ import annotations
 
 import json
 import os
-import time
 
 import modal
 
 APP, VOL = "gb-ok", "gb-ok-results"
 PKG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-image = (modal.Image.micromamba(python_version="3.12")
-         .micromamba_install("lammps=2024.08.29=*nompi*", "numpy=1.26.4", "scipy=1.14.1", "ase=3.23.0",
-                             "pymatgen=2024.8.9", "pyyaml=6.0.2", channels=["conda-forge"])
-         .env({"OMP_NUM_THREADS": "1", "PYTHONPATH": "/root/sci"})
-         .add_local_dir(PKG, "/root/sci/scibench", ignore=["**/__pycache__/**"]))
+image = (
+    modal.Image.micromamba(python_version="3.12")
+    .micromamba_install(
+        "lammps=2024.08.29=*nompi*",
+        "numpy=1.26.4",
+        "scipy=1.14.1",
+        "ase=3.23.0",
+        "pymatgen=2024.8.9",
+        "pyyaml=6.0.2",
+        channels=["conda-forge"],
+    )
+    .env({"OMP_NUM_THREADS": "1", "PYTHONPATH": "/root/sci"})
+    .add_local_dir(PKG, "/root/sci/scibench", ignore=["**/__pycache__/**"])
+)
 app = modal.App(APP, image=image)
 vol = modal.Volume.from_name(VOL, create_if_missing=True)
 
@@ -105,4 +114,5 @@ def fetch(out):
 
 if __name__ == "__main__":
     import sys
+
     {"submit": submit, "fetch": fetch}[sys.argv[1]](sys.argv[2])

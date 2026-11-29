@@ -1,5 +1,10 @@
 """idle_cause (lead rule 2026-10-16, pucker's reading 34eee5d). Run from the repo root: python3 -m scibench.twod.tests_idle"""
-import json, os, sys, tempfile
+
+import json
+import os
+import sys
+import tempfile
+
 sys.path.insert(0, os.getcwd())
 from scibench.twod import agent
 

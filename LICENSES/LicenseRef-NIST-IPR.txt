@@ -1,0 +1,10 @@
+Files from the NIST Interatomic Potentials Repository (https://www.ctcms.nist.gov/potentials)
+
+These interatomic potential files are unmodified copies of files published for download by the
+NIST Interatomic Potentials Repository. No licence statement accompanies them. They are
+redistributed here with attribution to their authors and to the repository, for use by this
+project's test suite only. The papers to cite, the download URLs and the file hashes are in
+scibench/gb/potentials/PROVENANCE.md.
+
+If you hold rights in one of these files and want it removed, open an issue and it will be
+replaced by a download script.

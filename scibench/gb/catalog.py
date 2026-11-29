@@ -3,6 +3,7 @@
 Bulk values were computed once with lmp.bulk_reference (box/relax, CG to 1e-12)
 in the pinned image; the verifier rechecks e_coh at a0 on every spec build.
 """
+
 from __future__ import annotations
 
 from . import potentials
@@ -43,10 +44,33 @@ CANDIDATES = [
 
 
 # Wider catalogue for screening: symmetric tilt boundaries about [001] and [110].
-PLANES_001 = [(2, 1, 0), (3, 1, 0), (3, 2, 0), (5, 1, 0), (4, 1, 0), (5, 3, 0), (5, 2, 0), (7, 3, 0),
-              (6, 1, 0), (7, 5, 0), (5, 4, 0), (9, 1, 0)]
-PLANES_110 = [(1, 1, 3), (1, 1, 2), (2, 2, 1), (1, 1, 4), (3, 3, 1), (1, 1, 5), (5, 5, 2), (1, 1, 6),
-              (3, 3, 2), (3, 3, 4), (2, 2, 3)]
+PLANES_001 = [
+    (2, 1, 0),
+    (3, 1, 0),
+    (3, 2, 0),
+    (5, 1, 0),
+    (4, 1, 0),
+    (5, 3, 0),
+    (5, 2, 0),
+    (7, 3, 0),
+    (6, 1, 0),
+    (7, 5, 0),
+    (5, 4, 0),
+    (9, 1, 0),
+]
+PLANES_110 = [
+    (1, 1, 3),
+    (1, 1, 2),
+    (2, 2, 1),
+    (1, 1, 4),
+    (3, 3, 1),
+    (1, 1, 5),
+    (5, 5, 2),
+    (1, 1, 6),
+    (3, 3, 2),
+    (3, 3, 4),
+    (2, 2, 3),
+]
 
 
 def screen_candidates(elements=("Cu", "Al", "Ni"), size="S", seed=0):
@@ -61,13 +85,16 @@ def bulk(pid):
     if pid not in BULK:  # computed once per potential and cached in bulk.json
         import json
         import os
+
         cache = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bulk.json")
         data = json.load(open(cache)) if os.path.exists(cache) else {}
         if pid not in data:
             from .lmp import bulk_reference
+
             pot = potentials.POTENTIALS[pid]
-            a0, e = bulk_reference(pot["element"], pot["mass"], potentials.path(pid),
-                                   {"Ni": 3.52, "Al": 4.05, "Cu": 3.615}[pot["element"]])
+            a0, e = bulk_reference(
+                pot["element"], pot["mass"], potentials.path(pid), {"Ni": 3.52, "Al": 4.05, "Cu": 3.615}[pot["element"]]
+            )
             data[pid] = {"a0": a0, "ecoh": e}
             json.dump(data, open(cache, "w"), indent=1, sort_keys=True)
         BULK[pid] = data[pid]
@@ -77,8 +104,9 @@ def bulk(pid):
 def spec_for(element, axis, plane, size="S", seed=0, pot=None, rep=None):
     pid = potentials.pot_id(pot or element)
     b = bulk(pid)
-    return make_spec(element, dict(potentials.POTENTIALS[pid], id=pid), b["a0"], b["ecoh"], axis, plane, size, seed,
-                     rep=rep)
+    return make_spec(
+        element, dict(potentials.POTENTIALS[pid], id=pid), b["a0"], b["ecoh"], axis, plane, size, seed, rep=rep
+    )
 
 
 def all_specs():
@@ -102,7 +130,17 @@ def parse_id(text):
 
 def general_spec_for(pid, olmsted_index, g1, g2, size="S", seed=0):
     from .spec import make_spec_general
+
     b = bulk(pid)
     el = potentials.POTENTIALS[pid]["element"]
-    return make_spec_general(el, dict(potentials.POTENTIALS[pid], id=pid), b["a0"], b["ecoh"], g1, g2, size, seed,
-                             olmsted_index=olmsted_index)
+    return make_spec_general(
+        el,
+        dict(potentials.POTENTIALS[pid], id=pid),
+        b["a0"],
+        b["ecoh"],
+        g1,
+        g2,
+        size,
+        seed,
+        olmsted_index=olmsted_index,
+    )

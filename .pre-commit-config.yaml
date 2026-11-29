@@ -1,0 +1,38 @@
+# Run everything: uvx pre-commit run --all-files
+# tasks/ and the frozen grader files are skipped on purpose (see pyproject.toml, "Frozen graders").
+exclude: ^(tasks/|refs/|reports/.*/cards/|LICENSES/|scibench/gb/(geometry|lmp|spec|structio|verify|cli|gates|mutants|tiers|potentials|search)\.py$|scibench/gb/potentials/|scibench/twod/twodv/|scibench/twod/(solvers|search|mutants|gates)\.py$)
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: [--maxkb=600]
+      - id: check-yaml
+      - id: check-toml
+        exclude: /templates/   # format templates for the task builders, not TOML until filled in
+      - id: check-json
+      - id: check-merge-conflict
+      # data files (JSON records, CSVs, structures) are never rewritten, only code and prose
+      - id: end-of-file-fixer
+        files: \.(py|sh|md|toml|ya?ml|cff)$
+      - id: trailing-whitespace
+        files: \.(py|sh|md|toml|ya?ml|cff)$
+      - id: debug-statements
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.6
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+      - id: ruff-format
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.3
+    hooks:
+      - id: codespell
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.24.2
+    hooks:
+      - id: gitleaks
+  - repo: https://codeberg.org/fsfe/reuse-tool
+    rev: v6.3.0
+    hooks:
+      - id: reuse

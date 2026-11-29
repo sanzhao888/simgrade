@@ -5,6 +5,7 @@
 Rewards are recomputed from each solver's saved structure against the CURRENT truth oracle,
 so a later oracle improvement re-scores everything (truth only moves down).
 """
+
 from __future__ import annotations
 
 import glob
@@ -16,7 +17,7 @@ from .ladder import SOLVERS
 from .verify import verify_file
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-TOL = 0.05   # reward differences below this count as ties when checking order
+TOL = 0.05  # reward differences below this count as ties when checking order
 
 
 def rows():
@@ -27,6 +28,7 @@ def rows():
         spec = json.load(open(os.path.join(r, "spec.json")))
         s = json.load(open(os.path.join(r, "search.json")))
         from .tiers import reference_of
+
         ref = reference_of(s)
         pot = potentials.path(spec)
         row = {"id": iid, "gamma_baseline": ref["gamma_baseline"], "gamma_oracle": ref["gamma_oracle"]}
@@ -35,8 +37,13 @@ def rows():
             if os.path.exists(p):
                 v = verify_file(spec, p, pot, ref)
                 meta = json.load(open(os.path.join(r, "ladder", f"{sv}.json")))
-                row[sv] = {"reward": v["reward"], "gamma": v.get("gamma_mJ_m2"), "valid": v["valid"],
-                           "trials": meta["trials"], "wall_s": meta["wall_s"]}
+                row[sv] = {
+                    "reward": v["reward"],
+                    "gamma": v.get("gamma_mJ_m2"),
+                    "valid": v["valid"],
+                    "trials": meta["trials"],
+                    "wall_s": meta["wall_s"],
+                }
         out.append(row)
     return out
 

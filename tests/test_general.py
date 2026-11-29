@@ -1,4 +1,5 @@
 """General (two-orientation) boundaries: the builder, the verifier and the domain record."""
+
 import numpy as np
 import pytest
 
@@ -24,7 +25,7 @@ def test_symmetric_boundary_through_general_path_is_the_same_bicrystal(geo):
     assert gen["symmetric"] and gen["sigma"] == sym["sigma"] == 29
     assert (gen["Lx"], gen["Ly"], gen["n_reference"]) == pytest.approx((sym["Lx"], sym["Ly"], sym["n_reference"]))
     a, b = build(gen, (1.0, 2.0, 0.5))[0], build(sym, (1.0, 2.0, 0.5))[0]
-    key = lambda p: p[np.lexsort(np.round(p, 4).T[::-1])]  # noqa: E731
+    key = lambda p: p[np.lexsort(np.round(p, 4).T[::-1])]
     assert np.allclose(key(a), key(b), atol=1e-6)
 
 

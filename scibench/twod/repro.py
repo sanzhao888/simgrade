@@ -21,6 +21,7 @@ cites from other work is recorded as "unverified" and does not gate.
   NB20   T. Necio, M. Birowska, supercell-core, arXiv:2008.00852, Table I (twisted bilayer graphene
          supercells from the supercell-core tool).
 """
+
 from __future__ import annotations
 
 import json
@@ -28,20 +29,25 @@ import math
 import os
 import time
 
-import numpy as np
-
 from . import ev as events
 from . import materials as mt
-from .search import Problem, solve
+from .search import solve
 from .twodv import metric
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "refs", "twod", "repro.json")
 
 
-def bilayer(l0, l1, window, obj="min_atoms", ncap=10 ** 6, cap=1e-10, r=0, mode="ref"):
-    return {"layers": [l0, l1], "reference_layer": r, "strain_mode": mode, "twist_windows": [window],
-            "objective": obj, "max_atoms": ncap, "max_strain": cap}
+def bilayer(l0, l1, window, obj="min_atoms", ncap=10**6, cap=1e-10, r=0, mode="ref"):
+    return {
+        "layers": [l0, l1],
+        "reference_layer": r,
+        "strain_mode": mode,
+        "twist_windows": [window],
+        "objective": obj,
+        "max_atoms": ncap,
+        "max_strain": cap,
+    }
 
 
 def sym(m, n):
@@ -72,8 +78,8 @@ def enumerate_zero_strain(nmax):
     lattice vector v of the other layer with |v| = |u|. So theta is the angle between two lattice
     vectors of equal norm q = i^2 + ij + j^2 <= Q; each such angle is then solved exactly."""
     g = mt.layer("graphene")
-    Q = int(2 / math.sqrt(3) * (nmax / 4) * (math.sqrt(3) / 2)) + 1   # in units of a^2
-    R = int(math.isqrt(4 * Q)) + 2
+    Q = int(2 / math.sqrt(3) * (nmax / 4) * (math.sqrt(3) / 2)) + 1  # in units of a^2
+    R = math.isqrt(4 * Q) + 2
     by_q = {}
     for i in range(-R, R + 1):
         for j in range(-R, R + 1):
@@ -91,7 +97,10 @@ def enumerate_zero_strain(nmax):
     for t in sorted(angles):
         res = solve(bilayer(g, g, [t - 1e-7, t + 1e-7], ncap=nmax))
         if res["best"] is not None:
-            found[round(res["best"]["eval"]["twists_deg"][0], 7)] = (res["best"]["eval"]["n_atoms"], res["best"]["matrices"])
+            found[round(res["best"]["eval"]["twists_deg"][0], 7)] = (
+                res["best"]["eval"]["n_atoms"],
+                res["best"]["matrices"],
+            )
     return found, len(angles)
 
 
@@ -120,20 +129,45 @@ def r1(nmax=3000):
         ok = res["best"] is not None and res["best"]["eval"]["n_atoms"] == n and abs(metric.det(M0)) * 4 == n
         basis_ok += ok
         if len(basis_rows) < 12:
-            basis_rows.append({"m": m, "r": r, "theta": th, "N_formula": n, "N_ours": res["best"] and res["best"]["eval"]["n_atoms"],
-                               "LdS_cell_det_x4": abs(metric.det(M0)) * 4})
-    return {"name": "R1 commensurate TBG cells: exhaustive enumeration vs Lopes dos Santos 2012 formula",
-            "nmax": nmax, "candidate_angles": n_angles, "n_formula": len(fset), "n_enumerated": len(eset),
-            "only_formula": sorted(fset - eset)[:10], "only_enumerated": sorted(eset - fset)[:10],
-            "basis_check": f"{basis_ok}/{len(f)}", "rows": basis_rows,
-            "pass": fset == eset and basis_ok == len(f), "wall_s": round(time.time() - t0, 1)}
+            basis_rows.append(
+                {
+                    "m": m,
+                    "r": r,
+                    "theta": th,
+                    "N_formula": n,
+                    "N_ours": res["best"] and res["best"]["eval"]["n_atoms"],
+                    "LdS_cell_det_x4": abs(metric.det(M0)) * 4,
+                }
+            )
+    return {
+        "name": "R1 commensurate TBG cells: exhaustive enumeration vs Lopes dos Santos 2012 formula",
+        "nmax": nmax,
+        "candidate_angles": n_angles,
+        "n_formula": len(fset),
+        "n_enumerated": len(eset),
+        "only_formula": sorted(fset - eset)[:10],
+        "only_enumerated": sorted(eset - fset)[:10],
+        "basis_check": f"{basis_ok}/{len(f)}",
+        "rows": basis_rows,
+        "pass": fset == eset and basis_ok == len(f),
+        "wall_s": round(time.time() - t0, 1),
+    }
 
 
 # ---- R2/R3: tabulated TBG cells -----------------------------------------------------------------
-CC12 = [(2, 1, 28, 21.8, 0.65), (3, 2, 76, 13.2, 1.05), (4, 3, 148, 9.4, 1.50), (5, 4, 244, 7.3, 1.91),
-        (6, 5, 364, 6.0, 2.30)]
-CAN20 = [(31, 30, 11164, 1.08, 129.75), (21, 20, 5044, 1.61, 87.21), (13, 12, 1876, 2.65, 53.19),
-         (9, 8, 868, 3.89, 36.18)]
+CC12 = [
+    (2, 1, 28, 21.8, 0.65),
+    (3, 2, 76, 13.2, 1.05),
+    (4, 3, 148, 9.4, 1.50),
+    (5, 4, 244, 7.3, 1.91),
+    (6, 5, 364, 6.0, 2.30),
+]
+CAN20 = [
+    (31, 30, 11164, 1.08, 129.75),
+    (21, 20, 5044, 1.61, 87.21),
+    (13, 12, 1876, 2.65, 53.19),
+    (9, 8, 868, 3.89, 36.18),
+]
 
 
 def tbg_table(rows, a, theta_dp, d_dp, d_unit):
@@ -148,14 +182,29 @@ def tbg_table(rows, a, theta_dp, d_dp, d_unit):
         dval = period / 10 if d_unit == "nm" else period
         thv = abs(ev["twists_deg"][0])
         sm = solve(bilayer(g, g, [thv - 1e-4, thv + 1e-4]))
-        row = {"m": m, "n": n, "N_pub": N, "N_ours": ev["n_atoms"], "theta_pub": th, "theta_ours": round(thv, 4),
-               "D_pub": D, "D_ours": round(dval, d_dp + 2), "strain": ev["strain"],
-               "N_min_enumerated": sm["best"]["eval"]["n_atoms"]}
-        row["D_agree"] = abs(round(dval, d_dp) - D) < 10 ** -d_dp / 2 + 1e-12
+        row = {
+            "m": m,
+            "n": n,
+            "N_pub": N,
+            "N_ours": ev["n_atoms"],
+            "theta_pub": th,
+            "theta_ours": round(thv, 4),
+            "D_pub": D,
+            "D_ours": round(dval, d_dp + 2),
+            "strain": ev["strain"],
+            "N_min_enumerated": sm["best"]["eval"]["n_atoms"],
+        }
+        row["D_agree"] = abs(round(dval, d_dp) - D) < 10**-d_dp / 2 + 1e-12
         # D = a / (2 sin(theta/2)), the formula the CC12 paper states, evaluated at its own angle
-        row["D_from_paper_formula"] = round(a / (2 * math.sin(math.radians(thv) / 2)) / (10 if d_unit == "nm" else 1), d_dp + 2)
-        row["agree"] = (N == ev["n_atoms"] and round(thv, theta_dp) == th and ev["strain"] < 1e-12
-                        and sm["best"]["eval"]["n_atoms"] == N)
+        row["D_from_paper_formula"] = round(
+            a / (2 * math.sin(math.radians(thv) / 2)) / (10 if d_unit == "nm" else 1), d_dp + 2
+        )
+        row["agree"] = (
+            ev["n_atoms"] == N
+            and round(thv, theta_dp) == th
+            and ev["strain"] < 1e-12
+            and sm["best"]["eval"]["n_atoms"] == N
+        )
         ok &= row["agree"]
         out.append(row)
     return out, ok
@@ -167,14 +216,20 @@ def r2():
     explained = all(abs(r["D_from_paper_formula"] - r["D_ours"]) < 1e-3 for r in bad_d)
     # gates on N and theta (their Table 1). The D column is not gated (anchor rule 2026-10-16): the D formula
     # D = a0/[2 sin(theta/2)] is one the paper cites from its refs [12, 15], not its own computation.
-    return {"name": "R2 Cisternas & Correa 2012 Table 1 (a = 2.46 A as stated)", "rows": rows, "pass": ok,
-            "unverified_not_gating": ["D column and its consistency with D = a0/[2 sin(theta/2)] (formula cited from "
-                                      "the paper's refs [12, 15])"],
-            "D_disagreements": len(bad_d), "D_disagreements_explained": explained,
-            "D_note": "Where our period D differs from the table, the paper's own formula D = a0/[2 sin(theta/2)] "
-                      "at its own angle gives our value, so the tabulated D is inconsistent with the paper. N and theta agree on every row.",
-            "note": "Their text gives t2 = -a1 + (m+n) a2, which spans a cell of det m*n + n^2 + m (5 for (2,1), not 7); "
-                    "the tabulated N = 4(m^2+mn+n^2) is the 60-degree-rotation cell we check against."}
+    return {
+        "name": "R2 Cisternas & Correa 2012 Table 1 (a = 2.46 A as stated)",
+        "rows": rows,
+        "pass": ok,
+        "unverified_not_gating": [
+            "D column and its consistency with D = a0/[2 sin(theta/2)] (formula cited from the paper's refs [12, 15])"
+        ],
+        "D_disagreements": len(bad_d),
+        "D_disagreements_explained": explained,
+        "D_note": "Where our period D differs from the table, the paper's own formula D = a0/[2 sin(theta/2)] "
+        "at its own angle gives our value, so the tabulated D is inconsistent with the paper. N and theta agree on every row.",
+        "note": "Their text gives t2 = -a1 + (m+n) a2, which spans a cell of det m*n + n^2 + m (5 for (2,1), not 7); "
+        "the tabulated N = 4(m^2+mn+n^2) is the 60-degree-rotation cell we check against.",
+    }
 
 
 def r3():
@@ -190,23 +245,35 @@ def r3():
         else:
             r["gated"] = r["agree"]
         ok &= r["gated"]
-    return {"name": "R3 Cantele et al. 2020 (N on all four cells; theta where stated once)",
-            "rows": rows, "pass": ok,
-            "unverified_not_gating": ["supercell constants 129.75/87.21/53.19/36.18 A (need a; 2.456 A inferred, not stated)",
-                                      "theta of (9,8): 3.698 deg in the methods, 3.89 deg in abstract and figures"],
-            "D_agree_with_inferred_a": all(r["D_agree"] for r in rows)}
+    return {
+        "name": "R3 Cantele et al. 2020 (N on all four cells; theta where stated once)",
+        "rows": rows,
+        "pass": ok,
+        "unverified_not_gating": [
+            "supercell constants 129.75/87.21/53.19/36.18 A (need a; 2.456 A inferred, not stated)",
+            "theta of (9,8): 3.698 deg in the methods, 3.89 deg in abstract and figures",
+        ],
+        "D_agree_with_inferred_a": all(r["D_agree"] for r in rows),
+    }
 
 
 # ---- R4: Naimer et al. 2021 graphene/TMDC table -----------------------------------------------------
 NAI_A = {"graphene": 2.46, "MoS2": 3.185, "WS2": 3.18, "MoSe2": 3.319, "WSe2": 3.319}
 NAI21 = [  # |Theta|, (n,m) graphene, (n',m') TMDC, eps MoS2, WS2, MoSe2, WSe2 (%), N_at
-    (0.0, (4, 0), (3, 0), -2.9, -3.05, 1.19, 1.19, 59), (0.0, (0, 5), (0, 4), 3.58, 3.41, 7.93, 7.93, 98),
-    (5.2, (3, 1), (2, 1), -4.99, -5.14, -1.0, -1.0, 47), (6.6, (3, 2), (2, 2), 2.89, 2.73, 7.22, 7.22, 74),
-    (9.5, (3, 2), (3, 1), 7.1, 6.93, 11.6, 11.6, 77), (10.9, (2, 1), (1, 1), -15.24, -15.37, -11.67, -11.67, 23),
-    (13.9, (3, 1), (3, 0), 7.73, 7.56, 12.26, 12.26, 53), (13.9, (0, 4), (1, 3), 16.7, 16.52, 21.61, 21.61, 71),
-    (13.9, (5, 0), (3, 1), -6.64, -6.78, -2.71, -2.71, 89), (19.1, (2, 1), (2, 0), -2.13, -2.28, 1.99, 1.99, 26),
-    (22.7, (3, 2), (1, 3), 7.1, 6.93, 11.6, 11.6, 77), (23.4, (3, 2), (3, 0), -10.89, -11.03, -7.14, -7.14, 65),
-    (27.0, (3, 1), (1, 2), -4.99, -5.14, -1.0, -1.0, 47), (30.0, (2, 0), (1, 1), 12.13, 11.95, 16.84, 16.84, 17),
+    (0.0, (4, 0), (3, 0), -2.9, -3.05, 1.19, 1.19, 59),
+    (0.0, (0, 5), (0, 4), 3.58, 3.41, 7.93, 7.93, 98),
+    (5.2, (3, 1), (2, 1), -4.99, -5.14, -1.0, -1.0, 47),
+    (6.6, (3, 2), (2, 2), 2.89, 2.73, 7.22, 7.22, 74),
+    (9.5, (3, 2), (3, 1), 7.1, 6.93, 11.6, 11.6, 77),
+    (10.9, (2, 1), (1, 1), -15.24, -15.37, -11.67, -11.67, 23),
+    (13.9, (3, 1), (3, 0), 7.73, 7.56, 12.26, 12.26, 53),
+    (13.9, (0, 4), (1, 3), 16.7, 16.52, 21.61, 21.61, 71),
+    (13.9, (5, 0), (3, 1), -6.64, -6.78, -2.71, -2.71, 89),
+    (19.1, (2, 1), (2, 0), -2.13, -2.28, 1.99, 1.99, 26),
+    (22.7, (3, 2), (1, 3), 7.1, 6.93, 11.6, 11.6, 77),
+    (23.4, (3, 2), (3, 0), -10.89, -11.03, -7.14, -7.14, 65),
+    (27.0, (3, 1), (1, 2), -4.99, -5.14, -1.0, -1.0, 47),
+    (30.0, (2, 0), (1, 1), 12.13, 11.95, 16.84, 16.84, 17),
     (30.0, (5, 0), (2, 2), -10.3, -10.44, -6.53, -6.53, 86),
 ]
 
@@ -217,17 +284,33 @@ def r4():
         for tm, e in zip(("MoS2", "WS2", "MoSe2", "WSe2"), eps):
             g = mt.layer("graphene", a=NAI_A["graphene"])
             t = mt.layer(tm, a=NAI_A[tm])
-            spec = bilayer(g, t, [-90, 90], r=1)   # TMDC unstrained (reference), graphene strained
+            spec = bilayer(g, t, [-90, 90], r=1)  # TMDC unstrained (reference), graphene strained
             ev = metric.evaluate(spec, [sym(*nm), sym(*nm2)])
             pr = ev["strain_per_layer"][0]["principal"]
             e_ours = 100 * pr[0]
-            agree = (abs(e_ours - e) <= 0.006 + 1e-9 and abs(pr[0] - pr[1]) < 1e-12 and ev["n_atoms"] == N
-                     and abs(abs(ev["twists_deg"][0]) - th) <= 0.05 + 1e-9)
+            agree = (
+                abs(e_ours - e) <= 0.006 + 1e-9
+                and abs(pr[0] - pr[1]) < 1e-12
+                and ev["n_atoms"] == N
+                and abs(abs(ev["twists_deg"][0]) - th) <= 0.05 + 1e-9
+            )
             n_ok += agree
             n_all += 1
-            rows.append({"theta": th, "gr": nm, "tmdc": nm2, "material": tm, "eps_pub": e, "eps_ours": round(e_ours, 3),
-                         "_strain": ev["strain"],
-                         "theta_ours": round(abs(ev["twists_deg"][0]), 3), "N_pub": N, "N_ours": ev["n_atoms"], "agree": agree})
+            rows.append(
+                {
+                    "theta": th,
+                    "gr": nm,
+                    "tmdc": nm2,
+                    "material": tm,
+                    "eps_pub": e,
+                    "eps_ours": round(e_ours, 3),
+                    "_strain": ev["strain"],
+                    "theta_ours": round(abs(ev["twists_deg"][0]), 3),
+                    "N_pub": N,
+                    "N_ours": ev["n_atoms"],
+                    "agree": agree,
+                }
+            )
         # exhaustive search, same angle (+-0.05 deg) and atom budget, MoS2: is there a lower-strain cell?
         g = mt.layer("graphene", a=NAI_A["graphene"])
         t = mt.layer("MoS2", a=NAI_A["MoS2"])
@@ -236,12 +319,25 @@ def r4():
         if thv < 0.05:
             sp["twist_windows"] = [[-0.05, 0.05]]
         res = solve(sp, init_bound=rows[-4]["_strain"] * (1 + 1e-9))
-        better.append({"theta": th, "N_cap": N, "eps_pub_MoS2": rows[-4]["eps_pub"], "gr": nm, "tmdc": nm2,
-                       "best_matrices": res["best"]["matrices"] if res["best"] else None,
-                       "eps_best_general_cell": round(100 * res["best"]["objective"], 4) if res["best"] else None,
-                       "N_best": res["best"]["eval"]["n_atoms"] if res["best"] else None})
-    return {"name": "R4 Naimer et al. 2021 Table I (graphene/TMDC; lattice constants from their Table II)",
-            "agree": f"{n_ok}/{n_all}", "rows": rows, "pass": n_ok == n_all, "general_cells": better}
+        better.append(
+            {
+                "theta": th,
+                "N_cap": N,
+                "eps_pub_MoS2": rows[-4]["eps_pub"],
+                "gr": nm,
+                "tmdc": nm2,
+                "best_matrices": res["best"]["matrices"] if res["best"] else None,
+                "eps_best_general_cell": round(100 * res["best"]["objective"], 4) if res["best"] else None,
+                "N_best": res["best"]["eval"]["n_atoms"] if res["best"] else None,
+            }
+        )
+    return {
+        "name": "R4 Naimer et al. 2021 Table I (graphene/TMDC; lattice constants from their Table II)",
+        "agree": f"{n_ok}/{n_all}",
+        "rows": rows,
+        "pass": n_ok == n_all,
+        "general_cells": better,
+    }
 
 
 # ---- R5: supercell-core Table I ------------------------------------------------------------------------
@@ -264,9 +360,17 @@ def r5():
     rows, ok = [], True
     for th, M, Nm, atoms, smax in NB20:
         dm, dn = abs(metric.det(M)), abs(metric.det(Nm))
-        row = {"theta_pub": th, "atoms_pub": atoms, "atoms_ours": 2 * dm + 2 * dn, "det_M": metric.det(M), "det_N": metric.det(Nm)}
-        for name, A in (("60", ((2.46, 1.23), (0.0, 2.46 * math.sqrt(3) / 2))),
-                        ("120", ((2.46, -1.23), (0.0, 2.46 * math.sqrt(3) / 2)))):
+        row = {
+            "theta_pub": th,
+            "atoms_pub": atoms,
+            "atoms_ours": 2 * dm + 2 * dn,
+            "det_M": metric.det(M),
+            "det_N": metric.det(Nm),
+        }
+        for name, A in (
+            ("60", ((2.46, 1.23), (0.0, 2.46 * math.sqrt(3) / 2))),
+            ("120", ((2.46, -1.23), (0.0, 2.46 * math.sqrt(3) / 2))),
+        ):
             Sa, Sb = metric.mul(A, M), metric.mul(A, Nm)
             F = metric.mul(Sa, metric.inv(Sb))
             if metric.det(F) <= 0:
@@ -281,9 +385,11 @@ def r5():
         row["M"], row["N"] = M, Nm
         if not (row["atoms_agree"] and row["twist_agree"]):
             if dup:
-                row["erratum"] = (f"matrices identical to the {dup[0]['theta_pub']} deg row (det {metric.det(M)}, "
-                                  f"{row['atoms_ours']} atoms, twist {b60['twist']} deg); the {atoms}-atom {th} deg cell "
-                                  "is the (6,5) commensurate cell checked in R2, so this row's matrices are a copy error")
+                row["erratum"] = (
+                    f"matrices identical to the {dup[0]['theta_pub']} deg row (det {metric.det(M)}, "
+                    f"{row['atoms_ours']} atoms, twist {b60['twist']} deg); the {atoms}-atom {th} deg cell "
+                    "is the (6,5) commensurate cell checked in R2, so this row's matrices are a copy error"
+                )
             else:
                 ok = False
         rows.append(row)
@@ -291,14 +397,20 @@ def r5():
         if not (r["atoms_agree"] and r["twist_agree"]) and "erratum" not in r:
             dup = [q for q in rows if q is not r and q["M"] == r["M"] and q["N"] == r["N"]]
             if dup:
-                r["erratum"] = (f"matrices identical to the {dup[0]['theta_pub']} deg row ({r['atoms_ours']} atoms, twist "
-                                f"{r['basis_60']['twist']} deg); the {r['atoms_pub']}-atom cell at {r['theta_pub']} deg is the "
-                                "(6,5) commensurate cell checked in R2, so this row's printed matrices are a copy error")
+                r["erratum"] = (
+                    f"matrices identical to the {dup[0]['theta_pub']} deg row ({r['atoms_ours']} atoms, twist "
+                    f"{r['basis_60']['twist']} deg); the {r['atoms_pub']}-atom cell at {r['theta_pub']} deg is the "
+                    "(6,5) commensurate cell checked in R2, so this row's printed matrices are a copy error"
+                )
     ok = all((r["atoms_agree"] and r["twist_agree"]) or "erratum" in r for r in rows)
-    return {"name": "R5 Necio & Birowska 2020 (supercell-core) Table I", "rows": rows, "pass": ok,
-            "note": "Atom counts checked exactly; twist with a 60-degree hexagonal basis agrees within their 0.1 deg grid. Their strain is defined at a fixed twist on a 0.1 deg grid "
-                    "(eq. 2 of the paper), so it includes residual rotation; ours removes rotation by polar "
-                    "decomposition. Compared qualitatively only."}
+    return {
+        "name": "R5 Necio & Birowska 2020 (supercell-core) Table I",
+        "rows": rows,
+        "pass": ok,
+        "note": "Atom counts checked exactly; twist with a 60-degree hexagonal basis agrees within their 0.1 deg grid. Their strain is defined at a fixed twist on a 0.1 deg grid "
+        "(eq. 2 of the paper), so it includes residual rotation; ours removes rotation by polar "
+        "decomposition. Compared qualitatively only.",
+    }
 
 
 def main():
@@ -309,10 +421,19 @@ def main():
         out["wall_s"] = round(time.time() - t, 1)
         res[fn.__name__] = out
         print(out["name"], "PASS" if out["pass"] else "FAIL", out["wall_s"], "s", flush=True)
-        summ = {k: v for k, v in out.items() if k not in ("rows", "general_cells", "name", "only_formula", "only_enumerated")}
-        events.log("reproduction-" + fn.__name__.upper(), "reproduce", "pass" if out["pass"] else "fail",
-                   out["name"] + (": agrees." if out["pass"] else ": disagreement."), summ,
-                   flaw=None if out["pass"] else "Published values not reproduced.")
+        summ = {
+            k: v
+            for k, v in out.items()
+            if k not in ("rows", "general_cells", "name", "only_formula", "only_enumerated")
+        }
+        events.log(
+            "reproduction-" + fn.__name__.upper(),
+            "reproduce",
+            "pass" if out["pass"] else "fail",
+            out["name"] + (": agrees." if out["pass"] else ": disagreement."),
+            summ,
+            flaw=None if out["pass"] else "Published values not reproduced.",
+        )
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(res, f, indent=1, default=lambda x: x.tolist() if hasattr(x, "tolist") else str(x))

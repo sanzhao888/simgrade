@@ -14,6 +14,7 @@ From a `git archive` checkout:
   python -m scibench.gb.gb_seeds_ok fetch results/
   modal app stop -e main gb-seeds-ok
 """
+
 from __future__ import annotations
 
 import json
@@ -41,12 +42,21 @@ def _saved(job, cpus):
 
     def checkpoint(best, prog):  # partial result survives a timeout or a stop
         with open(f"/results/{job['name']}.partial", "w") as f:
-            json.dump(dict(prog, gamma=best["gamma"], task_id=os.environ.get("MODAL_TASK_ID"), ts=__import__("time").time(),
-                           xyz=_xyz(job["spec"], best["pos"], best["groups"])), f)
+            json.dump(
+                dict(
+                    prog,
+                    gamma=best["gamma"],
+                    task_id=os.environ.get("MODAL_TASK_ID"),
+                    ts=__import__("time").time(),
+                    xyz=_xyz(job["spec"], best["pos"], best["groups"]),
+                ),
+                f,
+            )
         vol.commit()
 
     import resource
     import time as _t
+
     r0 = [resource.getrusage(w) for w in (resource.RUSAGE_SELF, resource.RUSAGE_CHILDREN)]
     t0 = _t.time()
     res = run_job(dict({k: v for k, v in job.items() if k != "_ctype"}, checkpoint=checkpoint), cpus)
@@ -58,6 +68,7 @@ def _saved(job, cpus):
     res["image_id"] = os.environ.get("MODAL_IMAGE_ID")  # pinned: every result names the image it ran in
     if job.get("kind") == "probe":  # digest of the probe code this container actually ran (gates.PROBE_CODE)
         from scibench.gb.gates import PROBE_CODE, code_digest
+
         res["probe_code"] = code_digest(PROBE_CODE)
     with open(path, "w") as f:
         json.dump(res, f)
@@ -70,7 +81,9 @@ def bench(job):
     return _saved(job, 2)
 
 
-@app.function(cpu=(2.0, 2.0), memory=2048, timeout=3600, retries=0, max_containers=2, volumes={"/results": vol})  # 12 seed + 2 = 14 (lead cap)
+@app.function(
+    cpu=(2.0, 2.0), memory=2048, timeout=3600, retries=0, max_containers=2, volumes={"/results": vol}
+)  # 12 seed + 2 = 14 (lead cap)
 def probe_hl(job):  # hard 2-CPU limit, no burst (lead ~13:00Z): compute-equivalent to box1's 2 cores
     return _saved(job, 2)
 
@@ -91,8 +104,17 @@ def submit(jobs_path):
         fn = "probe_hl" if r.get("hard_limit") else ("bench" if r["kind"] in ("bench", "probe") else "seed")
         call = fns[fn].spawn(r)
         with open(os.environ.get("GB_SEEDS_CALLS", "calls.jsonl"), "a") as f:  # name a lost/re-queued input exactly
-            f.write(json.dumps({"name": r["name"], "call_id": call.object_id, "fn": fn,
-                                "ts": __import__("time").strftime("%Y-%m-%dT%H:%M:%SZ", __import__("time").gmtime())}) + "\n")
+            f.write(
+                json.dumps(
+                    {
+                        "name": r["name"],
+                        "call_id": call.object_id,
+                        "fn": fn,
+                        "ts": __import__("time").strftime("%Y-%m-%dT%H:%M:%SZ", __import__("time").gmtime()),
+                    }
+                )
+                + "\n"
+            )
         n += 1
     print(f"spawned {n} of {len(rows)} ({len(done)} results already on the volume)")
 

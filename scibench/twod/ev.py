@@ -4,6 +4,7 @@ events.head_commit reads .git as a directory, which a git worktree does not have
 pointing at the main repository), and the containers see neither. The commit is resolved here from
 the worktree's gitdir, or from SCIBENCH_COMMIT, which the host sets when it starts a container.
 """
+
 from __future__ import annotations
 
 import os

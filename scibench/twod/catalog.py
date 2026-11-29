@@ -1,4 +1,5 @@
 """The 2D family's instances: the screened candidates that are kept (selection in report/twod)."""
+
 from __future__ import annotations
 
 from .candidates import CANDIDATES, CAPPED, EXTRA, HARD, SMALL

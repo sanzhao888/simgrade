@@ -1,6 +1,6 @@
 # Base image for the grain-boundary family: agent environment and verifier share it.
 # Every package is pinned; rebuild produces the same solver stack.
-FROM mambaorg/micromamba:2.3.3
+FROM mambaorg/micromamba:2.3.3@sha256:800e7ade3ffe29c9a9ac2026163131495f8197c3852e572c5835beb4e8a33cd6
 USER root
 RUN micromamba install -y -n base -c conda-forge \
       python=3.12 \

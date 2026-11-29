@@ -7,15 +7,18 @@ from scibench.gb.spec import bottom_slab, build, top_slab
 from scibench.gb.verify import min_distance
 
 
-@pytest.mark.parametrize("axis,plane,sigma,theta", [
-    ((0, 0, 1), (3, 1, 0), 5, 36.8699),
-    ((0, 0, 1), (5, 1, 0), 13, 22.6199),
-    ((0, 0, 1), (4, 1, 0), 17, 28.0725),
-    ((1, -1, 0), (1, 1, 3), 11, 50.4788),
-    ((1, -1, 0), (2, 2, 1), 9, 38.9424),
-    ((1, -1, 0), (1, 1, 2), 3, 60.0),
-    ((1, -1, 0), (1, 1, 1), 3, 60.0),
-])
+@pytest.mark.parametrize(
+    "axis,plane,sigma,theta",
+    [
+        ((0, 0, 1), (3, 1, 0), 5, 36.8699),
+        ((0, 0, 1), (5, 1, 0), 13, 22.6199),
+        ((0, 0, 1), (4, 1, 0), 17, 28.0725),
+        ((1, -1, 0), (1, 1, 3), 11, 50.4788),
+        ((1, -1, 0), (2, 2, 1), 9, 38.9424),
+        ((1, -1, 0), (1, 1, 2), 3, 60.0),
+        ((1, -1, 0), (1, 1, 1), 3, 60.0),
+    ],
+)
 def test_sigma_and_misorientation(axis, plane, sigma, theta):
     assert sigma_symmetric(plane) == sigma
     assert misorientation_deg(axis, plane) == pytest.approx(theta, abs=1e-3)

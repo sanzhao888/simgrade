@@ -4,17 +4,31 @@ One JSON object per line, keys fixed by the board:
   ts, family, instance, stage, iter, status, summary, metrics, flaw, fix, commit
 Stdlib only, safe to call from several processes (flock around the append).
 """
+
 from __future__ import annotations
 
 import fcntl
 import json
 import os
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EVENTS = os.path.join(ROOT, "runs", "events.jsonl")
-STAGES = {"generate", "reproduce", "numerics", "domain", "baseline", "oracle", "discoverability", "mutants",
-          "determinism", "tamper", "card", "ladder", "infra"}
+STAGES = {
+    "generate",
+    "reproduce",
+    "numerics",
+    "domain",
+    "baseline",
+    "oracle",
+    "discoverability",
+    "mutants",
+    "determinism",
+    "tamper",
+    "card",
+    "ladder",
+    "infra",
+}
 STATUSES = {"pass", "fail", "drop", "fixed", "info"}
 
 
@@ -50,8 +64,20 @@ def _clean(x):
     return x
 
 
-def log_event(instance, stage, status, summary, metrics=None, flaw=None, fix=None, family="gb",
-              iter=None, ts=None, commit="HEAD", path=EVENTS):
+def log_event(
+    instance,
+    stage,
+    status,
+    summary,
+    metrics=None,
+    flaw=None,
+    fix=None,
+    family="gb",
+    iter=None,
+    ts=None,
+    commit="HEAD",
+    path=EVENTS,
+):
     if stage not in STAGES or status not in STATUSES:
         raise ValueError(f"bad stage/status {stage}/{status}")
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -69,10 +95,19 @@ def log_event(instance, stage, status, summary, metrics=None, flaw=None, fix=Non
                     if e.get("family") == family and e.get("instance") == instance and e.get("stage") == stage:
                         n += 1
                 iter = n + 1
-            ev = {"ts": ts or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "family": family,
-                  "instance": instance, "stage": stage, "iter": int(iter), "status": status, "summary": summary,
-                  "metrics": _clean(metrics or {}), "flaw": flaw, "fix": fix,
-                  "commit": head_commit() if commit == "HEAD" else commit}
+            ev = {
+                "ts": ts or datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "family": family,
+                "instance": instance,
+                "stage": stage,
+                "iter": int(iter),
+                "status": status,
+                "summary": summary,
+                "metrics": _clean(metrics or {}),
+                "flaw": flaw,
+                "fix": fix,
+                "commit": head_commit() if commit == "HEAD" else commit,
+            }
             f.seek(0, os.SEEK_END)
             f.write(json.dumps(ev, ensure_ascii=False) + "\n")
             f.flush()

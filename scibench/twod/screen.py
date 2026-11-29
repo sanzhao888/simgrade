@@ -1,5 +1,6 @@
 """Screen candidates: baseline, rounding heuristic, exact search with a time limit.
-  python -m scibench.twod.screen [--procs 4] [--limit 600] [--only ID ...] [--out file]"""
+python -m scibench.twod.screen [--procs 4] [--limit 600] [--only ID ...] [--out file]"""
+
 from __future__ import annotations
 
 import argparse
@@ -10,8 +11,8 @@ import time
 
 from .baseline import baseline
 from .candidates import CANDIDATES, CAPPED, EXTRA, HARD, SMALL
-from .search import solve
 from .heuristic import rounding_all
+from .search import solve
 
 
 def one(args):
@@ -34,12 +35,17 @@ def one(args):
             ib = min(ib, h["best"]["objective"])
         r = solve(spec, init_bound=ib * (1 + 1e-9), time_limit=limit)
         st = r["stats"]
-        out["exact"] = {"objective": r["best"]["objective"] if r["best"] else None,
-                        "n_atoms": r["best"]["eval"]["n_atoms"] if r["best"] else None,
-                        "complete": r["complete"], "wall_s": st["wall_s"], "pairs": st["pairs_screened"],
-                        "hnf": st["hnf_cells_bounded"], "D": st["index_bound_final"]}
+        out["exact"] = {
+            "objective": r["best"]["objective"] if r["best"] else None,
+            "n_atoms": r["best"]["eval"]["n_atoms"] if r["best"] else None,
+            "complete": r["complete"],
+            "wall_s": st["wall_s"],
+            "pairs": st["pairs_screened"],
+            "hnf": st["hnf_cells_bounded"],
+            "D": st["index_bound_final"],
+        }
         out["status"] = "ok"
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         out["status"] = "error: " + repr(e)[:300]
     return out
 
@@ -56,8 +62,12 @@ def main(argv=None):
     pool_ = {"main": CANDIDATES, "small": SMALL, "capped": CAPPED, "extra": EXTRA, "hard": HARD}
     specs = [s for k in a.sets for s in pool_[k] if not a.only or s["id"] in a.only]
     # informative first: stacks with a rectangular layer or three layers, then the rest
-    specs.sort(key=lambda s: (0 if len(s["layers"]) > 2 or any(l["lattice"] != "hexagonal" for l in s["layers"]) else 1,
-                              s["max_atoms"]))
+    specs.sort(
+        key=lambda s: (
+            0 if len(s["layers"]) > 2 or any(l["lattice"] != "hexagonal" for l in s["layers"]) else 1,
+            s["max_atoms"],
+        )
+    )
     if a.skip_done and os.path.exists(a.out):
         done = {json.loads(l)["id"] for l in open(a.out)}
         specs = [s for s in specs if s["id"] not in done]

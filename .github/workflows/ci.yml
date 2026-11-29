@@ -1,0 +1,45 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: lint, frozen graders, 2D family
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - run: uv lock --check
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run codespell
+      - run: uv run reuse lint
+      - name: grader code still matches the gate cards
+        run: PYTHONPATH=. uv run pytest -q tests/test_frozen.py
+      - name: 2D tests
+        run: PYTHONPATH=. uv run pytest -q scibench/twod/tests
+      - name: every 2D reference solution scores 1.0
+        run: bash scripts/score_references.sh twod
+
+  grain-boundary:
+    name: grain-boundary family in the pinned image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: docker build -q -t scibench/gb-base:0.1 docker/gb-base
+      - run: bash scripts/refresh_digest.sh
+      - name: every grain-boundary reference solution scores 1.0
+        run: bash scripts/score_references.sh gb
+      - name: tests in the image
+        run: |
+          bash scripts/fetch_lit.sh
+          docker run --rm -v "$PWD:/work" -w /work -e PYTHONPATH=/work scibench/gb-base:0.1 \
+            bash -c "pip install -q pytest && python -m pytest -q -p no:cacheprovider tests"

@@ -9,6 +9,7 @@ Rules, in order:
   4. diversity: per stack (materials, in order) and objective, at most MAX_PER groups, largest gap
      first, then preferring twist windows at least 5 degrees apart
 """
+
 from __future__ import annotations
 
 import argparse
@@ -30,12 +31,13 @@ def load():
         if os.path.exists(fp):
             for l in open(fp):
                 r = json.loads(l)
-                rows[r["id"]] = r     # later lines win (re-screens)
+                rows[r["id"]] = r  # later lines win (re-screens)
     return rows
 
 
 def select(log=False):
     from . import ev as events
+
     specs = {s["id"]: s for s in CANDIDATES + SMALL + CAPPED + EXTRA + HARD}
     rows = load()
     keep, drops = [], {}

@@ -8,11 +8,11 @@ best admissible cell equals it. Bilayers only (ZSL matches two lattices).
 
   python -m scibench.twod.zsl [--ids ...] [--limit 900]
 """
+
 from __future__ import annotations
 
 import argparse
 import json
-import math
 import os
 import time
 
@@ -34,6 +34,7 @@ def _int_matrix(A, vecs):
 
 def check(spec, opt, limit=900.0):
     from pymatgen.analysis.interfaces.zsl import ZSLGenerator
+
     if len(spec["layers"]) != 2:
         return {"skipped": "ZSL matches two lattices only"}
     r = spec["reference_layer"]
@@ -48,8 +49,13 @@ def check(spec, opt, limit=900.0):
     if spec["objective"] == "min_atoms":
         # a cell with fewer atoms than the optimum has a smaller area than the optimum's area bound
         area_max = min(area_max, opt["n_atoms"] / (n[r] / omega[r] + n[o] / (omega[o] * (1 + eps) ** 2)))
-    gen = ZSLGenerator(max_area_ratio_tol=4 * eps + 1e-6, max_area=area_max * 1.01,
-                       max_length_tol=2 * eps + 1e-6, max_angle_tol=4 * eps + 1e-6, bidirectional=False)
+    gen = ZSLGenerator(
+        max_area_ratio_tol=4 * eps + 1e-6,
+        max_area=area_max * 1.01,
+        max_length_tol=2 * eps + 1e-6,
+        max_angle_tol=4 * eps + 1e-6,
+        bidirectional=False,
+    )
     sub = [list(A[r][:, 0]) + [0.0], list(A[r][:, 1]) + [0.0]]
     film = [list(A[o][:, 0]) + [0.0], list(A[o][:, 1]) + [0.0]]
     t0, nm, best = time.time(), 0, None
@@ -77,11 +83,18 @@ def check(spec, opt, limit=900.0):
             timed_out = True
             break
     bo = best[0] if best else None
-    return {"tool": "pymatgen ZSLGenerator", "matches": nm, "wall_s": round(time.time() - t0, 1), "timed_out": timed_out,
-            "best_objective": bo, "best_n_atoms": best[1] if best else None, "best_matrices": best[2] if best else None,
-            "optimum": opt["objective"],
-            "never_better": bo is None or bo >= opt["objective"] * (1 - metric.SNAP),
-            "agrees_with_optimum": bo is not None and abs(bo - opt["objective"]) <= metric.SNAP * opt["objective"] + 1e-15}
+    return {
+        "tool": "pymatgen ZSLGenerator",
+        "matches": nm,
+        "wall_s": round(time.time() - t0, 1),
+        "timed_out": timed_out,
+        "best_objective": bo,
+        "best_n_atoms": best[1] if best else None,
+        "best_matrices": best[2] if best else None,
+        "optimum": opt["objective"],
+        "never_better": bo is None or bo >= opt["objective"] * (1 - metric.SNAP),
+        "agrees_with_optimum": bo is not None and abs(bo - opt["objective"]) <= metric.SNAP * opt["objective"] + 1e-15,
+    }
 
 
 def _one(args):
@@ -94,28 +107,41 @@ def _one(args):
 
 def main(argv=None):
     import multiprocessing as mp
+
     ap = argparse.ArgumentParser()
     ap.add_argument("--ids", nargs="*")
     ap.add_argument("--limit", type=float, default=900)
     ap.add_argument("--procs", type=int, default=4)
     a = ap.parse_args(argv)
     from . import ev as events
-    ids = [s["id"] for s in CATALOG if (not a.ids or s["id"] in a.ids)
-           and os.path.exists(os.path.join(REFS, s["id"], "optimum.json"))]
+
+    ids = [
+        s["id"]
+        for s in CATALOG
+        if (not a.ids or s["id"] in a.ids) and os.path.exists(os.path.join(REFS, s["id"], "optimum.json"))
+    ]
     with mp.Pool(a.procs) as pool:
-      for iid, res in pool.imap_unordered(_one, [(i, a.limit) for i in ids]):
-        d = os.path.join(REFS, iid)
-        s = {"id": iid}
-        with open(os.path.join(d, "zsl.json"), "w") as f:
-            json.dump(res, f, indent=1)
-        if "skipped" not in res:
-            events.log(iid, "numerics", "pass" if res["never_better"] else "fail",
-                       f"pymatgen ZSL: {res['matches']} matches in {res['wall_s']} s; best admissible "
-                       f"{res['best_objective']}, proven optimum {res['optimum']}; "
-                       + ("same value." if res["agrees_with_optimum"] else "ZSL did not reach it (never better)."),
-                       {k: res[k] for k in ("matches", "wall_s", "best_objective", "optimum", "agrees_with_optimum", "timed_out")},
-                       flaw=None if res["never_better"] else "An established tool found a better cell than the 'proven' optimum.")
-        print(iid, json.dumps({k: v for k, v in res.items() if k != "best_matrices"}), flush=True)
+        for iid, res in pool.imap_unordered(_one, [(i, a.limit) for i in ids]):
+            d = os.path.join(REFS, iid)
+            with open(os.path.join(d, "zsl.json"), "w") as f:
+                json.dump(res, f, indent=1)
+            if "skipped" not in res:
+                events.log(
+                    iid,
+                    "numerics",
+                    "pass" if res["never_better"] else "fail",
+                    f"pymatgen ZSL: {res['matches']} matches in {res['wall_s']} s; best admissible "
+                    f"{res['best_objective']}, proven optimum {res['optimum']}; "
+                    + ("same value." if res["agrees_with_optimum"] else "ZSL did not reach it (never better)."),
+                    {
+                        k: res[k]
+                        for k in ("matches", "wall_s", "best_objective", "optimum", "agrees_with_optimum", "timed_out")
+                    },
+                    flaw=None
+                    if res["never_better"]
+                    else "An established tool found a better cell than the 'proven' optimum.",
+                )
+            print(iid, json.dumps({k: v for k, v in res.items() if k != "best_matrices"}), flush=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,48 @@
+version = 1
+SPDX-PackageName = "simgrade"
+
+# Later blocks win over earlier ones for the same file.
+
+# Code: Apache-2.0.
+[[annotations]]
+path = ["**"]
+SPDX-FileCopyrightText = "2026 The simgrade authors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Tasks, reference structures, reports and documentation: CC BY 4.0.
+[[annotations]]
+path = ["tasks/**", "refs/**", "reports/**", "lit/**", "docs/**", "*.md", "CITATION.cff"]
+SPDX-FileCopyrightText = "2026 The simgrade authors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# ... except the code that travels inside tasks and reports, which is code.
+[[annotations]]
+path = ["tasks/**/*.py", "tasks/**/*.sh", "tasks/**/Dockerfile", "reports/**/*.py"]
+SPDX-FileCopyrightText = "2026 The simgrade authors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Third-party files, unmodified. Sources and hashes: scibench/gb/potentials/PROVENANCE.md.
+[[annotations]]
+path = ["scibench/gb/potentials/Al_ErcolessiAdams94.eam.alloy", "tasks/gb/**/Al_ErcolessiAdams94.eam.alloy"]
+precedence = "override"
+SPDX-FileCopyrightText = "F. Ercolessi and J. B. Adams (OpenKIM model MO_123629422045_005)"
+SPDX-License-Identifier = "CDDL-1.0"
+
+[[annotations]]
+path = ["scibench/gb/potentials/Ni_FoilesHoyt06.setfl"]
+precedence = "override"
+SPDX-FileCopyrightText = "S. M. Foiles and J. J. Hoyt (OpenKIM model MO_776437554506_001)"
+SPDX-License-Identifier = "LGPL-2.1-only"
+
+[[annotations]]
+path = ["scibench/gb/potentials/Cu01.eam.alloy", "scibench/gb/potentials/Al99.eam.alloy", "scibench/gb/potentials/Ni99.eam.alloy"]
+precedence = "override"
+SPDX-FileCopyrightText = "Y. Mishin and coauthors; setfl conversion by C. A. Becker (NIST Interatomic Potentials Repository)"
+SPDX-License-Identifier = "LicenseRef-NIST-IPR"
+
+# Query results from the Crystallography Open Database, which is in the public domain.
+[[annotations]]
+path = ["lit/twod/cod/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Crystallography Open Database contributors"
+SPDX-License-Identifier = "CC0-1.0"

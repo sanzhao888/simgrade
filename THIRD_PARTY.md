@@ -1,12 +1,18 @@
 # Third-party files
 
+Machine-readable licence information for every file is in `REUSE.toml`; the licence texts are in `LICENSES/`.
+
 | file | what | licence |
 |---|---|---|
-| scibench/gb/potentials/Al_ErcolessiAdams94.eam.alloy | Ercolessi-Adams Al EAM (OpenKIM MO_123629422045_005) | CDDL-1.0, text in scibench/gb/potentials/licences/ |
-| scibench/gb/potentials/Ni_FoilesHoyt06.setfl | Foiles-Hoyt Ni EAM (OpenKIM MO_776437554506_001) | LGPL-2.1, text in scibench/gb/potentials/licences/ |
-| scibench/gb/potentials/{Cu01,Al99,Ni99}.eam.alloy | Mishin potentials from the NIST Interatomic Potentials Repository, used by tests only | redistributed with attribution |
-| tasks/gb/*/tests/*.eam.alloy | copies of the Al potential above | CDDL-1.0 |
+| scibench/gb/potentials/Al_ErcolessiAdams94.eam.alloy | Ercolessi-Adams Al EAM (OpenKIM MO_123629422045_005) | CDDL-1.0 |
+| scibench/gb/potentials/Ni_FoilesHoyt06.setfl | Foiles-Hoyt Ni EAM (OpenKIM MO_776437554506_001) | LGPL-2.1 |
+| scibench/gb/potentials/{Cu01,Al99,Ni99}.eam.alloy | Mishin potentials from the NIST Interatomic Potentials Repository, used by tests only | no licence stated; redistributed with attribution (`LICENSES/LicenseRef-NIST-IPR.txt`) |
+| tasks/gb/*/tests/*.eam.alloy, tasks/gb/*/environment/task/*.eam.alloy | copies of the Al potential above | CDDL-1.0 |
+| lit/twod/cod/*.csv | query results from the Crystallography Open Database | public domain (CC0-1.0) |
 
-The published grain-boundary energies (Olmsted, Foiles & Holm 2009, supplementary data) are not included. `scripts/fetch_lit.sh` downloads them and checks their hashes.
+Not included, fetched or cited instead:
 
-Sources and hashes for every file: `scibench/gb/potentials/PROVENANCE.md` and `lit/PROVENANCE.md`.
+- The published grain-boundary energies (Olmsted, Foiles & Holm 2009, supplementary data). `scripts/fetch_lit.sh` downloads them and checks their hashes.
+- The papers the 2D reproduction gate checks against. `lit/twod/SOURCES.md` gives the citations and the table values compared.
+
+Sources and hashes for every file: `scibench/gb/potentials/PROVENANCE.md`, `lit/PROVENANCE.md` and `lit/twod/SOURCES.md`.

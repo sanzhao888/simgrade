@@ -10,6 +10,7 @@
 
 Both are enumerated completely up to the instance's atom cap, so the baseline is well defined.
 """
+
 from __future__ import annotations
 
 import math
@@ -54,7 +55,7 @@ def symmetric(spec, pb=None, incumbent=None):
     D = pb.max_index(ncap, bnd[1])
     best = None
     others = [i for i in range(pb.L) if i != pb.r]
-    R = int(math.isqrt(D)) + 2
+    R = math.isqrt(D) + 2
     for m in range(-2 * R, 2 * R + 1):
         for n in range(-2 * R, 2 * R + 1):
             dr = m * m + m * n + n * n
