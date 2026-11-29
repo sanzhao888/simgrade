@@ -1,0 +1,14 @@
+{
+ "eps": [
+  0.02,
+  0.00625,
+  0.032321
+ ],
+ "value": -3.1017,
+ "source": "sweep + local refinement (refs.py)",
+ "eps_main": [
+  0.02,
+  0.00625,
+  0.032321
+ ]
+}

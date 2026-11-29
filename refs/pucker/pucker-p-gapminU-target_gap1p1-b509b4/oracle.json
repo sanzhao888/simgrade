@@ -1,0 +1,25 @@
+{
+ "eps": [
+  0.0404,
+  0.0098,
+  0.0
+ ],
+ "value": -1.772,
+ "source": "model trial claude-haiku-5-5-base-3 (recomputed)",
+ "eps_main": [
+  0.035625,
+  0.012679,
+  0.0
+ ],
+ "history": [
+  {
+   "eps": [
+    0.035625,
+    0.012679,
+    0.0
+   ],
+   "value": -1.7786,
+   "source": "sweep + local refinement (refs.py)"
+  }
+ ]
+}

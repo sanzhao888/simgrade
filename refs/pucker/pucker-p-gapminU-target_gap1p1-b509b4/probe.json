@@ -1,0 +1,13 @@
+{
+ "eps": [
+  0.039337,
+  0.010682,
+  -5e-06
+ ],
+ "value": -1.792849923745717,
+ "n_pinned": 26,
+ "wall_s": 2594.357271194458,
+ "code_digest": "eeeec86d0cab61b2",
+ "method": "probe2",
+ "source": "runs/probe_v2/out.jsonl (2026-10-16, current code)"
+}

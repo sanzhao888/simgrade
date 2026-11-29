@@ -1,0 +1,78 @@
+{
+ "E0_eV": -764.2811406269842,
+ "box": {
+  "exx": [
+   -0.04,
+   0.02
+  ],
+  "exy": [
+   -0.04,
+   0.04
+  ],
+  "eyy": [
+   -0.04,
+   0.08
+  ]
+ },
+ "cell0": {
+  "a0": 4.6250496249010284,
+  "b0": 3.3035186187421894,
+  "c": 15.0,
+  "positions": [
+   [
+    0.040015646985644936,
+    0.0,
+    6.445369246216356
+   ],
+   [
+    0.860776798862187,
+    0.0,
+    8.554629979184536
+   ],
+   [
+    2.3524758656863924,
+    1.6517593093710976,
+    8.554630461152852
+   ],
+   [
+    3.173231204691299,
+    1.6517593093710976,
+    6.44537031344626
+   ]
+  ]
+ },
+ "family": "pucker",
+ "id": "pucker-p-indirectminU-delta0p01-812e2c",
+ "material": "P",
+ "objective": "indirect_minU",
+ "params": {
+  "delta_eV": 0.01
+ },
+ "pseudo_sha256": "fc3b01584723ceebf4f0dcc0f3b5b0dba0f000b63b56021d6f372fedc78f2bb7",
+ "seed": 0,
+ "settings": {
+  "conv_thr": 1e-09,
+  "ecutrho": 240.0,
+  "ecutwfc": 30.0,
+  "etot_conv_thr": 1e-06,
+  "forc_conv_thr": 0.0001,
+  "kbands": [
+   24,
+   16
+  ],
+  "kscf": [
+   10,
+   14
+  ],
+  "nbnd": 12,
+  "nocc": 10,
+  "nscf_conv_thr": 1e-08,
+  "pseudo": "P.pbe-n-rrkjus_psl.1.0.0.UPF",
+  "vacuum": 15.0
+ },
+ "settings_checks": {
+  "fmax_max": 0.01
+ },
+ "settings_hash": "449e70b8081e",
+ "subfamily": "strain"
+}

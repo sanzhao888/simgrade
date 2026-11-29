@@ -48,6 +48,8 @@ extend-exclude = [
   "scibench/gb/tiers.py", "scibench/gb/potentials.py", "scibench/gb/search.py",
   "scibench/twod/twodv", "scibench/twod/solvers.py", "scibench/twod/search.py",
   "scibench/twod/mutants.py", "scibench/twod/gates.py",
+  "scibench/pucker/qe.py", "scibench/pucker/strain.py", "scibench/pucker/defects.py", "scibench/pucker/cli.py",
+  "scibench/pucker/ladder.py", "scibench/pucker/solvers.py", "scibench/pucker/harbor_check.py",
 ]
 
 [tool.ruff.lint]
@@ -65,14 +67,16 @@ ignore = [
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["B011"]
 "scibench/twod/tests/*" = ["B011"]
+# Staged family, formatted and auto-fixed but not yet gone through by hand (17 hits on 2026-11-29):
+"scibench/pucker/*" = ["E402", "RUF015", "B008", "F841"]
 
 [tool.codespell]
-skip = "*.xyz,*.json,*.jsonl,*.csv,*.alloy,*.setfl,*.lock,./refs,./tasks,./lit/raw,./LICENSES,./.git"
-ignore-words-list = "mater,nd,mis,alo,grap,te,fo,ot,hist,ser,ba,als,ans,indx"
+skip = "*.xyz,*.upf,*.UPF,*.reax*,*.json,*.jsonl,*.csv,*.alloy,*.setfl,*.lock,./refs,./tasks,./lit/raw,./LICENSES,./.git"
+ignore-words-list = "mater,ges,nd,mis,alo,grap,te,fo,ot,hist,ser,ba,als,ans,indx"
 
 [tool.deptry]
 extend_exclude = ["tasks"]   # byte copies of the verifiers
 
 [tool.deptry.per_rule_ignores]
-DEP001 = ["lammps", "indep_score"]   # LAMMPS comes from the Docker image; indep_score is a sibling script
+DEP001 = ["lammps", "indep_score", "gpaw", "spglib"]   # LAMMPS comes from the Docker image; indep_score is a sibling script
 DEP004 = ["pytest"]

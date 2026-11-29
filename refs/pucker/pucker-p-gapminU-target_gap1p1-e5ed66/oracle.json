@@ -1,0 +1,25 @@
+{
+ "eps": [
+  0.02,
+  0.0226,
+  0.0
+ ],
+ "value": -2.2421,
+ "source": "model trial claude-haiku-5-5-base-2 (recomputed)",
+ "eps_main": [
+  0.018482,
+  0.023661,
+  0.0
+ ],
+ "history": [
+  {
+   "eps": [
+    0.02,
+    0.022775,
+    0.0
+   ],
+   "value": -2.3327,
+   "source": "gate/pucker-p-gapminU-target_gap1p1-e5ed66/probe"
+  }
+ ]
+}

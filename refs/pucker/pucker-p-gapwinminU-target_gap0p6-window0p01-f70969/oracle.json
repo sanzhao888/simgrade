@@ -1,0 +1,25 @@
+{
+ "eps": [
+  -0.04,
+  -0.0147,
+  0.0
+ ],
+ "value": -2.7739,
+ "source": "model trial deepseek_deepseek-v4.1-flash-base-1 (recomputed)",
+ "eps_main": [
+  -0.04,
+  -0.014879,
+  0.0
+ ],
+ "history": [
+  {
+   "eps": [
+    -0.04,
+    -0.014704,
+    0.0
+   ],
+   "value": -2.801,
+   "source": "gate/pucker-p-gapwinminU-target_gap0p6-window0p01-f70969/probe"
+  }
+ ]
+}

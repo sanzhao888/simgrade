@@ -1,0 +1,723 @@
+{
+ "_doc": "Anchor audit under the lead's 2026-10-16 rule: anchor registers only from a computation/measurement read in the source with table/figure cited; secondhand citations fail; unread paywalled primaries are UNVERIFIED and cannot gate. Audited 2026-10-16 by reading the full texts under lit/raw/. 'gating' = primary:true in repro_targets.json (B/A pass rules count it); the extra rows (fab_capture_*, doc_*) are not in repro_targets.",
+ "counts": {
+  "PASS": 39,
+  "FAIL-mismatch": 3,
+  "UNVERIFIED": 2
+ },
+ "counts_by_gating": {
+  "PASS gating=True": 28,
+  "PASS gating=False": 11,
+  "FAIL-mismatch gating=True": 2,
+  "FAIL-mismatch gating=False": 1,
+  "UNVERIFIED gating=False": 2
+ },
+ "entries": [
+  {
+   "key": "a_zz",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text (Calculation Details), 'relaxed lattice constants for a monolayer ... a = 3.298, b = 4.627'",
+   "value_claimed": 3.298,
+   "value_found": 3.298,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 350 eV 14x10x1 result, stated in body text, no table. x = zigzag. Same-text bulk a=3.308 b=4.536.",
+   "other_sources_checked": [
+    {
+     "src": "c2db 4P-1 page, crystal structure",
+     "found": "3.306 (y axis)",
+     "verdict": "PASS"
+    },
+    {
+     "src": "wang15 T.I (3.30)",
+     "verdict": "not audited, supporting cite only"
+    }
+   ]
+  },
+  {
+   "key": "b_ac",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, same sentence",
+   "value_claimed": 4.627,
+   "value_found": 4.627,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "As a_zz.",
+   "other_sources_checked": [
+    {
+     "src": "c2db 4P-1 page",
+     "found": "4.631 (x axis)",
+     "verdict": "PASS"
+    },
+    {
+     "src": "sa14 T.1 (4.626)",
+     "verdict": "not audited, supporting cite only"
+    }
+   ]
+  },
+  {
+   "key": "r_intra",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 1, row 'relaxed'",
+   "value_claimed": 2.22,
+   "value_found": 2.22,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 350 eV result; text on p.6 repeats the same numbers. Bond labels per Fig. 1 (r1 and alpha lie in the xy plane)."
+  },
+  {
+   "key": "r_inter",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 1, row 'relaxed'",
+   "value_claimed": 2.26,
+   "value_found": 2.26,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 350 eV result; text on p.6 repeats the same numbers. Bond labels per Fig. 1 (r1 and alpha lie in the xy plane)."
+  },
+  {
+   "key": "alpha",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 1, row 'relaxed'",
+   "value_claimed": 95.9,
+   "value_found": 95.9,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 350 eV result; text on p.6 repeats the same numbers. Bond labels per Fig. 1 (r1 and alpha lie in the xy plane)."
+  },
+  {
+   "key": "beta",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 1, row 'relaxed'",
+   "value_claimed": 104.1,
+   "value_found": 104.1,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 350 eV result; text on p.6 repeats the same numbers. Bond labels per Fig. 1 (r1 and alpha lie in the xy plane)."
+  },
+  {
+   "key": "gap0",
+   "source": "huyang15 (arXiv:1411.6986), lit/raw/huyang15.txt",
+   "claimed_location": "Table I, row 'Perfect', Eg",
+   "value_claimed": 0.905,
+   "value_found": 0.905,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE VASP 500 eV 5x7 result. Caveat: Hu & Yang take the unit cell lattice constants (4.62, 3.30) from Guo et al. [7], not their own relaxation; the gap is theirs.",
+   "other_sources_checked": [
+    {
+     "src": "peng14 text, 'Our DFT predicted band gap ... 0.91 eV'",
+     "found": 0.91,
+     "verdict": "PASS"
+    },
+    {
+     "src": "c2db 4P-1 page, Band gap (PBE) and Band structure and DOS (PBE)",
+     "found": 0.903,
+     "verdict": "PASS"
+    },
+    {
+     "src": "gomes15 (arXiv:1504.05627) Table III, P monolayer, GGA QE",
+     "found": 0.9,
+     "verdict": "PASS",
+     "note": "no '*' on the P entry, which their legend uses for direct gaps; the 0.90 is not labelled direct there"
+    },
+    {
+     "src": "cakir14 text p.3",
+     "found": "0.9 (SIESTA)",
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "C11_ac",
+   "source": "c2db entry 4P-1, https://c2db.fysik.dtu.dk/material/4P-1 (fetched 2026-10-16), lit/raw/c2db_4P-1.txt",
+   "claimed_location": "page section 'Stiffness tensor' C_xx",
+   "value_claimed": 23.59,
+   "value_found": 23.59,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "x axis is 4.631 A = armchair, so C_xx is armchair. PBE GPAW. Values identical to the 2026-10-13 access."
+  },
+  {
+   "key": "C22_zz",
+   "source": "c2db entry 4P-1, https://c2db.fysik.dtu.dk/material/4P-1 (fetched 2026-10-16), lit/raw/c2db_4P-1.txt",
+   "claimed_location": "'Stiffness tensor' C_yy",
+   "value_claimed": 101.96,
+   "value_found": 101.96,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "y axis 3.306 A = zigzag."
+  },
+  {
+   "key": "C12",
+   "source": "c2db entry 4P-1, https://c2db.fysik.dtu.dk/material/4P-1 (fetched 2026-10-16), lit/raw/c2db_4P-1.txt",
+   "claimed_location": "'Stiffness tensor' C_xy",
+   "value_claimed": 17.0,
+   "value_found": 17.0,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Page lists C_xy 17.00 and C_yx 16.92 (slightly non-symmetric)."
+  },
+  {
+   "key": "Y_zz",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 2, 1-layer [100] Young's modulus 166 GPa; thickness d0 = 5.55 A from text p.5",
+   "value_claimed": 92.13,
+   "value_found": "166 GPa x 5.55 A = 92.13 N/m",
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Paper states GPa only; N/m is our arithmetic with the paper's own d0, so the number 92.13 does not appear in the source. elahi15 (named in the target src) was not needed or audited. Weak point already in the design doc: 2D modulus depends on the thickness convention.",
+   "derived_from_source": true
+  },
+  {
+   "key": "Y_ac",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 2, 1-layer [010] 44 GPa; d0 = 5.55 A",
+   "value_claimed": 24.42,
+   "value_found": "44 GPa x 5.55 A = 24.42 N/m",
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Derived as for Y_zz. The design doc already notes the 44 GPa matches C11 (C2DB 23.59) rather than C11 - C12^2/C22 (about 20.8 from C2DB); that is a property of the source number, not a misread.",
+   "derived_from_source": true
+  },
+  {
+   "key": "nu_zz",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 2, 1-layer Poisson [100]",
+   "value_claimed": 0.62,
+   "value_found": 0.62,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Load along zigzag ([100], x). peng14 gives 0.7 for the same quantity (Fig. 2a text p.6); ours 0.7094 is in tolerance of 0.62 only by 0.09.",
+   "other_sources_checked": [
+    {
+     "src": "peng14 text p.6 (Poisson ratio from Fig. 2a)",
+     "found": 0.7,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "nu_ac",
+   "source": "weipeng14 (arXiv:1403.7882), lit/raw/weipeng14.txt",
+   "claimed_location": "Table 2, 1-layer Poisson [010]",
+   "value_claimed": 0.17,
+   "value_found": 0.17,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Load along armchair.",
+   "other_sources_checked": [
+    {
+     "src": "peng14 text p.6",
+     "found": 0.2,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "me_ac",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, section 'Strain Effect on the Effective Masses' (relaxed phosphorene); strain dependence in Fig. 8",
+   "value_claimed": 0.16,
+   "value_found": 0.16,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own computed values stated in text (electron 1.24 zigzag / 0.16 armchair, hole 4.92 zigzag / 0.15 armchair). No table.",
+   "other_sources_checked": [
+    {
+     "src": "c2db 4P-1 'Effective masses (PBE)'",
+     "found": "min/max masses: VBM 0.13/8.16, CBM 0.13/1.24",
+     "verdict": "PASS",
+     "note": "c2db lists extremal masses, not axis-labelled; 1.24 CBM max matches me_zz"
+    }
+   ]
+  },
+  {
+   "key": "me_zz",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, section 'Strain Effect on the Effective Masses' (relaxed phosphorene); strain dependence in Fig. 8",
+   "value_claimed": 1.24,
+   "value_found": 1.24,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own computed values stated in text (electron 1.24 zigzag / 0.16 armchair, hole 4.92 zigzag / 0.15 armchair). No table.",
+   "other_sources_checked": [
+    {
+     "src": "c2db 4P-1 'Effective masses (PBE)'",
+     "found": "min/max masses: VBM 0.13/8.16, CBM 0.13/1.24",
+     "verdict": "PASS",
+     "note": "c2db lists extremal masses, not axis-labelled; 1.24 CBM max matches me_zz"
+    }
+   ]
+  },
+  {
+   "key": "mh_ac",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, section 'Strain Effect on the Effective Masses' (relaxed phosphorene); strain dependence in Fig. 8",
+   "value_claimed": 0.15,
+   "value_found": 0.15,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own computed values stated in text (electron 1.24 zigzag / 0.16 armchair, hole 4.92 zigzag / 0.15 armchair). No table."
+  },
+  {
+   "key": "mh_zz",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, same paragraph",
+   "value_claimed": 4.92,
+   "value_found": 4.92,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Reported only (primary:false). C2DB max VBM mass is 8.16; sources disagree, consistent with the registered note."
+  },
+  {
+   "key": "vbm_vac",
+   "source": "c2db entry 4P-1, https://c2db.fysik.dtu.dk/material/4P-1 (fetched 2026-10-16), lit/raw/c2db_4P-1.txt",
+   "claimed_location": "'Band structure and DOS (PBE)', VBM wrt. vacuum",
+   "value_claimed": -5.053,
+   "value_found": -5.053,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "PBE GPAW; vacuum level shift 0.000."
+  },
+  {
+   "key": "cbm_vac",
+   "source": "c2db entry 4P-1, https://c2db.fysik.dtu.dk/material/4P-1 (fetched 2026-10-16), lit/raw/c2db_4P-1.txt",
+   "claimed_location": "'Band structure and DOS (PBE)', CBM wrt. vacuum",
+   "value_claimed": -4.151,
+   "value_found": -4.151,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "As vbm_vac."
+  },
+  {
+   "key": "gap_zz+4",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, section 'Strain Effect on the Band Gap'; Fig. 5(a)",
+   "value_claimed": 0.99,
+   "value_found": 0.99,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "'reaches the maximal value of 0.99 eV at +4% strain'. Own result, strain on zigzag with transverse lattice relaxed, matching the registered convention. Value read from text only; Fig. 5a is a plot."
+  },
+  {
+   "key": "gap_zz+12",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, same paragraph; Fig. 5(a)",
+   "value_claimed": 0.22,
+   "value_found": 0.22,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "'At eps_x = +12%, the band gap is reduced to 0.22 eV.'"
+  },
+  {
+   "key": "gap_zz-10",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "text, section 'Strain Effect on the Band Gap'; Fig. 5(a)",
+   "value_claimed": 0.55,
+   "value_found": 0.55,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "'the value of 0.55 eV at -10% strain'. Reported only."
+  },
+  {
+   "key": "trans_zz_tens",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "Fig. 5 caption, Fig. 6 caption, text p.9/12 ('+8%')",
+   "value_claimed": 8.0,
+   "value_found": 8.0,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Paper locates boundaries by the zero-threshold crossing of band-edge energies (Fig. 6). Our registered operational definition uses a 10 meV indirectness threshold, so a gap between the two is expected from the definition alone, independent of any error in our numbers."
+  },
+  {
+   "key": "trans_zz_comp",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "Fig. 5 caption, text p.9 ('at eps_x = -2% ... equal energy with A')",
+   "value_claimed": -2.0,
+   "value_found": -2.0,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Paper locates boundaries by the zero-threshold crossing of band-edge energies (Fig. 6). Our registered operational definition uses a 10 meV indirectness threshold, so a gap between the two is expected from the definition alone, independent of any error in our numbers. This is the target that currently fails (ours -3.25%); the source value itself is as claimed."
+  },
+  {
+   "key": "trans_ac_tens",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "Fig. 5 caption, text p.12 ('+6.8%')",
+   "value_claimed": 6.8,
+   "value_found": 6.8,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Paper locates boundaries by the zero-threshold crossing of band-edge energies (Fig. 6). Our registered operational definition uses a 10 meV indirectness threshold, so a gap between the two is expected from the definition alone, independent of any error in our numbers."
+  },
+  {
+   "key": "trans_ac_comp",
+   "source": "peng14 (arXiv:1403.3771), lit/raw/peng14.txt",
+   "claimed_location": "Fig. 5 caption, text p.12 ('-9%')",
+   "value_claimed": -9.0,
+   "value_found": -9.0,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Reported only. Paper locates boundaries by the zero-threshold crossing of band-edge energies (Fig. 6). Our registered operational definition uses a 10 meV indirectness threshold, so a gap between the two is expected from the definition alone, independent of any error in our numbers."
+  },
+  {
+   "key": "gap_bi+4",
+   "source": "cakir14 (arXiv:1411.1344), lit/raw/cakir14.txt",
+   "claimed_location": "Table I, PBE Egap, column +4%",
+   "value_claimed": 1.19,
+   "value_found": 1.19,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Table I PBE row; text p.3 gives the same numbers in the SIESTA (TranSIESTA, DZP, PBE) band-structure section, so SIESTA attribution is inferred from the text, the Table I caption does not name the code. Biaxial strain eps_xy applied to both axes."
+  },
+  {
+   "key": "gap_bi-4",
+   "source": "cakir14 (arXiv:1411.1344), lit/raw/cakir14.txt",
+   "claimed_location": "Table I, PBE Egap, column -4%",
+   "value_claimed": 0.47,
+   "value_found": 0.47,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Table I PBE row; text p.3 gives the same numbers in the SIESTA (TranSIESTA, DZP, PBE) band-structure section, so SIESTA attribution is inferred from the text, the Table I caption does not name the code. Biaxial strain eps_xy applied to both axes."
+  },
+  {
+   "key": "gap_bi+5.5",
+   "source": "cakir14 (arXiv:1411.1344), lit/raw/cakir14.txt",
+   "claimed_location": "Table I, PBE Egap, column +5.5%",
+   "value_claimed": 1.03,
+   "value_found": 1.03,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Table I PBE row; text p.3 gives the same numbers in the SIESTA (TranSIESTA, DZP, PBE) band-structure section, so SIESTA attribution is inferred from the text, the Table I caption does not name the code. Biaxial strain eps_xy applied to both axes."
+  },
+  {
+   "key": "Ef_SV59",
+   "source": "huyang15 (arXiv:1411.6986), lit/raw/huyang15.txt",
+   "claimed_location": "Table I, SV59 Ef (also Table II)",
+   "value_claimed": 1.63,
+   "value_found": 1.626,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "mu = per-atom energy of perfect sheet, as the target states. Spread across sources 1.59-1.68. Cai16 lattice (a=3.335, b=4.571) is ~1-1.2% off the usual PBE values; authors say this changes barriers < 0.05 eV.",
+   "other_sources_checked": [
+    {
+     "src": "cai16 (arXiv:1607.04523) text 'The value of Ef for MV in phosphorene is 1.65 eV', Fig. 1b",
+     "found": 1.65,
+     "verdict": "PASS",
+     "note": "Ef formula garbled in text extraction, so mu not confirmed there"
+    },
+    {
+     "src": "babar16 (arXiv:1607.00521) text, Fig. 1(b), Ef = Ed - Ep + N mu with mu from pristine sheet",
+     "found": 1.66,
+     "verdict": "PASS"
+    },
+    {
+     "src": "rijal21 (arXiv:2107.04849) Table II PBE 9-5 = 1.64 (96 atoms); text 1.59 (140 atoms)",
+     "found": "1.64 / 1.59",
+     "verdict": "PASS"
+    },
+    {
+     "src": "babar19 (arXiv:1904.08822) Table I SV(5|9)",
+     "found": 1.68,
+     "verdict": "PASS",
+     "note": "not in target src; extra data point"
+    }
+   ]
+  },
+  {
+   "key": "dE_SV5566",
+   "source": "kundu20 (arXiv:2001.04181), lit/raw/kundu20.txt",
+   "claimed_location": "text p.11 and Fig. 4(e): 'MV-(5|9) is lower than MV-(55|66) by 330 meV per defect'",
+   "value_claimed": 0.33,
+   "value_found": 0.33,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own PBE 7x5 calculation. Kundu also finds a 5 meV barrier from 55|66 to 5|9, so 55|66 is not a stable minimum there.",
+   "other_sources_checked": [
+    {
+     "src": "babar16 text: 0.29 eV lower",
+     "found": 0.29,
+     "verdict": "PASS"
+    },
+    {
+     "src": "rijal21 Table II PBE 1.95 - 1.64",
+     "found": 0.31,
+     "verdict": "PASS",
+     "note": "derived by subtraction within the same table"
+    },
+    {
+     "src": "huyang15 Table I 2.025 - 1.626",
+     "found": 0.399,
+     "verdict": "PASS",
+     "note": "derived by subtraction"
+    },
+    {
+     "src": "babar19 Table I 2.03 - 1.68",
+     "found": 0.35,
+     "verdict": "PASS",
+     "note": "derived; not in target src"
+    }
+   ]
+  },
+  {
+   "key": "Ef_DV585",
+   "source": "none: no single source states 1.37",
+   "claimed_location": "babar16 text/Fig. 1(d) DV1(5|8|5) 1.33; cai16 text/Fig. 2a 585-A 1.41",
+   "value_claimed": 1.37,
+   "value_found": "1.33 (babar16), 1.41 (cai16); 1.37 is their mean",
+   "verdict": "FAIL-mismatch",
+   "gating": true,
+   "note": "The registered 1.37 is not any paper's value; it is the mean of two. Each underlying value is a PASS own computation and lies inside +-0.15 of 1.37. Other sources: huyang15 Table I DV585-1 1.906 (outside tolerance, target note says 'disagrees'); babar19 Table I DV(5|8|5) 1.56 from the same authors as babar16 (outside tolerance: |1.56-1.37| = 0.19), so the Babar group itself moved by 0.23 eV between 2016 and 2019. Suggest registering the anchor as a range or as babar16 1.33 alone. Our 1.25 eV (Gamma) passes against 1.37 but is 0.31 below babar19 and 0.66 below huyang15.",
+   "other_sources_checked": [
+    {
+     "src": "babar16",
+     "found": 1.33,
+     "verdict": "PASS"
+    },
+    {
+     "src": "cai16",
+     "found": 1.41,
+     "verdict": "PASS"
+    },
+    {
+     "src": "huyang15 Table I",
+     "found": 1.906,
+     "verdict": "PASS"
+    },
+    {
+     "src": "babar19 Table I",
+     "found": 1.56,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "Eb_SV_zz",
+   "source": "cai16 (arXiv:1607.04523), lit/raw/cai16.txt",
+   "claimed_location": "text p.3 and Fig. 1(e): 'The values of Eb are 0.18 and 0.30 eV' (neighbouring-site hop, on-site reorganisation)",
+   "value_claimed": 0.3,
+   "value_found": 0.3,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Value and location correct (CI-NEB, VASP PBE 500 eV, 8x7). Label problem: the target text says 'lowest migration barrier along zigzag', but the lowest zigzag barrier in this paper is 0.18 (neighbour hop); 0.30 is the on-site step, i.e. the rate-limiting one, as the design doc says. babar19 Table I gives 0.12 eV for zigzag, outside +-0.1 of 0.30.",
+   "other_sources_checked": [
+    {
+     "src": "li16 abstract (OpenAlex)",
+     "found": 0.4,
+     "verdict": "UNVERIFIED",
+     "note": "abstract only; 'lowest migration energy barriers are ... 0.40 ... eV for SV in zigzag'"
+    },
+    {
+     "src": "cai19 (arXiv:1910.03780) kMC input EMV-D-ZZ=0.3",
+     "found": 0.3,
+     "verdict": "FAIL-secondhand",
+     "note": "paper says all barriers 'obtained from first-principles calculations' and cites Ref. 18 (= cai16); an input, not a new computation"
+    },
+    {
+     "src": "babar19 Table I SV(5|9) zigzag",
+     "found": 0.12,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "Eb_SV_ac",
+   "source": "none: no single source states 0.45",
+   "claimed_location": "cai16 text p.3 and Fig. 1(f) inter-chain 0.40; li16 abstract 0.49",
+   "value_claimed": 0.45,
+   "value_found": "0.40 (cai16); 0.49 (li16 abstract only); 0.45 is their mean",
+   "verdict": "FAIL-mismatch",
+   "gating": true,
+   "note": "The registered 0.45 is not in any paper; it is the mean of 0.40 and 0.49 (0.445). Cai16 0.40 is a PASS own computation; Li16 0.49 is UNVERIFIED (full text paywalled, abstract only); cai19 0.5 is FAIL-secondhand (kMC input citing cai16, and not equal to cai16's 0.40); babar19 Table I gives 0.38 for armchair. Consequence: the fab simulator's armchair barrier is calibrated to this number (pucker-fab-design.md line 64, 'plus 0.06 eV so zero strain gives 0.45'), so a number with no single source sets the armchair timescale. Our own armchair barrier is open (across-valley hop timed out), so nothing currently tests it.",
+   "other_sources_checked": [
+    {
+     "src": "cai16",
+     "found": 0.4,
+     "verdict": "PASS"
+    },
+    {
+     "src": "li16 abstract via OpenAlex, lit/raw/li16_abstract.txt",
+     "found": 0.49,
+     "verdict": "UNVERIFIED"
+    },
+    {
+     "src": "cai19",
+     "found": 0.5,
+     "verdict": "FAIL-secondhand"
+    },
+    {
+     "src": "babar19 Table I",
+     "found": 0.38,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  {
+   "key": "Eb_SV_zz_strain",
+   "source": "cai16 (arXiv:1607.04523), lit/raw/cai16.txt",
+   "claimed_location": "text p.6: 'A 2% strain leads to a 17% decrease in the on-site hopping barrier'; Fig. 5",
+   "value_claimed": -0.17,
+   "value_found": -0.17,
+   "verdict": "PASS",
+   "gating": true,
+   "note": "Own result; uniaxial tensile strain along zigzag, normal lattice relaxed (stated in Computational Details), matching the registered convention. The 17% is in the text only; Fig. 5 is a plot, no table."
+  },
+  {
+   "key": "Ef_SV59_SW2015",
+   "source": "xiao17 (arXiv:1702.01910), lit/raw/xiao17.txt",
+   "claimed_location": "Table 11, row SV, column 'SW 1'",
+   "value_claimed": 0.54,
+   "value_found": 0.54,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Xiao's own evaluation of the Jiang 2015 SW potential (ref 1 in the paper), not a number from Jiang. Reported only."
+  },
+  {
+   "key": "Ef_SV59_ReaxFF",
+   "source": "xiao17",
+   "claimed_location": "Table 11, row SV, column ReaxFF",
+   "value_claimed": 1.8,
+   "value_found": 1.8,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Xiao's own ReaxFF; DFT column 1.66. Reported only."
+  },
+  {
+   "key": "fab_capture_forward",
+   "source": "babar19 (arXiv:1904.08822), lit/raw/babar19.txt",
+   "claimed_location": "Table I row 'SV(5|9)+SV(9|5) -> DV(5|8|5)'; text p.5; Fig. 4(a)",
+   "value_claimed": 0.68,
+   "value_found": 0.68,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Own PBE VASP 500 eV result (supercells 6x4 = 96 atoms and 9x5 = 180 atoms; which one the NEB used is not stated in text I could read). Not gating: fab_capture_prereg decides capture from our own computed barrier against a 0.30 eV threshold, and only cites 0.68 on the card. Open point: the text does not say which contact direction (zigzag or armchair) the 0.68 pair is in; that is in Fig. 4(b) and the Supplemental Material [69], neither of which I could read. The prereg treats the two directions separately, so 0.68 cannot be assigned to either direction from this text. Table I also gives SV+SV (adjacent) at 2.52 eV and DV at 1.56 eV, i.e. 0.96 eV exothermic, consistent with 1.64 - 0.68."
+  },
+  {
+   "key": "fab_capture_reverse",
+   "source": "babar19 (arXiv:1904.08822), lit/raw/babar19.txt",
+   "claimed_location": "Table I row 'DV(5|8|5) -> SV(5|9)+SV(9|5)'; text p.5",
+   "value_claimed": 1.64,
+   "value_found": 1.64,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Own result. For context, the text says an earlier estimate of 1.05 eV existed for this dissociation (their ref [26], not identified by me) and attributes the gap to that estimate using energy differences; I did not check ref [26]. The 1.64 eV figure also appears elsewhere in babar19 as an experimental estimate for a different process, unrelated."
+  },
+  {
+   "key": "doc_HuYang_moment",
+   "source": "hy",
+   "claimed_location": "Table I, SV59 mu = 0.980; text 'magnetic moment of 0.98 muB'",
+   "value_claimed": 0.98,
+   "value_found": 0.98,
+   "verdict": "PASS",
+   "gating": false,
+   "note": "Cited in docs/pucker-design.md line 240 as a cross-check, not a gate."
+  },
+  {
+   "key": "doc_dv_mobility",
+   "source": "cai16; babar19",
+   "claimed_location": "fab design doc line 66 'divacancy barriers are reported at about 1 eV or more' (cluster mobility = immobile)",
+   "value_claimed": "about 1 eV or more",
+   "value_found": "cai16 text p.5: DV transitions 0.44 to 1.83 eV, 'comparable to those of MV motion', DV rotation/migration 'can occur frequently around 600 K'; babar19: DV(5|8|5)->2SV 1.64",
+   "verdict": "FAIL-mismatch",
+   "gating": false,
+   "note": "Not an anchor in repro_targets, but a literature claim used to justify the 'clusters immobile' modelling choice. The lowest DV barrier in cai16 is 0.44 eV, not 1 eV. It does not gate any pre-registered check, but the claim as worded is not supported."
+  },
+  {
+   "key": "doc_vierimaa16",
+   "source": "Vierimaa, Krasheninnikov, Komsa, Nanoscale 2016",
+   "claimed_location": "fab design doc lines 49-50, qualitative: irradiation simulations report vacancies agglomerating into zigzag lines",
+   "value_claimed": "qualitative",
+   "value_found": "not fetched",
+   "verdict": "UNVERIFIED",
+   "gating": false,
+   "note": "No number is used; not read. Not audited for lack of time; no anchor depends on it."
+  },
+  {
+   "key": "supporting_cites_not_audited",
+   "source": "wang15 T.I, sa14 T.1, elahi15, qiao14, cai14",
+   "claimed_location": "named only as extra support in repro_targets src strings",
+   "value_claimed": "3.30, 4.626, 0.17, 0.15, 1.23, 13.09",
+   "value_found": "not fetched",
+   "verdict": "UNVERIFIED",
+   "gating": false,
+   "note": "None is the source of a registered value; each anchor's value comes from the primary source audited above. Not read."
+  }
+ ],
+ "texts": [
+  {
+   "file": "lit/raw/babar16.txt",
+   "sha256": "47dfb58dc75a05d47d301e1aa5c956c5d92b80c862b0e05b7f19de82847ed018",
+   "origin": "https://arxiv.org/pdf/1607.00521"
+  },
+  {
+   "file": "lit/raw/babar19.txt",
+   "sha256": "eebb3af1df03c2b9d004e8b522b5c5fccb806be7aea29438931535339b64cdcb",
+   "origin": "https://arxiv.org/pdf/1904.08822"
+  },
+  {
+   "file": "lit/raw/c2db_4P-1.txt",
+   "sha256": "e1d46fc945fd7ef54e9bbf196b67d21983bcb93e1cdaefb47492149a7a980645",
+   "origin": "https://c2db.fysik.dtu.dk/material/4P-1 (HTML stripped to text, 2026-10-16)"
+  },
+  {
+   "file": "lit/raw/cai16.txt",
+   "sha256": "079dda61f1e12986b18304fd867f64e32eb87180a5dd8f014a87c7c55e496dbe",
+   "origin": "https://arxiv.org/pdf/1607.04523 (pdftotext, no layout)"
+  },
+  {
+   "file": "lit/raw/cai19.txt",
+   "sha256": "e470724f0bccf9f9dad90320d253e2334c46b3a8a0f523d70e244b9b43a1d2ef",
+   "origin": "https://arxiv.org/pdf/1910.03780"
+  },
+  {
+   "file": "lit/raw/cakir14.txt",
+   "sha256": "5452c0b1482f84c8987c8fc375d5b28046b9b6b181054c90e74fada5d43d5830",
+   "origin": "https://arxiv.org/pdf/1411.1344"
+  },
+  {
+   "file": "lit/raw/gomes15.txt",
+   "sha256": "32fb92019ed17ab4a288c9dfcb6994bee9514ab9888ecc096c00d4a5d5a01b61",
+   "origin": "https://arxiv.org/pdf/1504.05627"
+  },
+  {
+   "file": "lit/raw/huyang15.txt",
+   "sha256": "a3a0c1dd07a431f01234dcc667a2af88e618d194fd733994c27400ab4ec93c51",
+   "origin": "https://arxiv.org/pdf/1411.6986"
+  },
+  {
+   "file": "lit/raw/kundu20.txt",
+   "sha256": "0eb115a8611be9cf3f73f4130fcf354f1830a1d2c77a15adb8405b483bd51d1e",
+   "origin": "https://arxiv.org/pdf/2001.04181"
+  },
+  {
+   "file": "lit/raw/li16_abstract.txt",
+   "sha256": "052eb876b2736a4dd8d961ed1dbc284f774b4f1039ebdaec4390abc78fbdfb3a",
+   "origin": "OpenAlex API abstract for doi 10.1039/c6nr05414e (full text paywalled)"
+  },
+  {
+   "file": "lit/raw/peng14.txt",
+   "sha256": "55d65bcbc5db5bb5543b8610fe76c8b3661ac3a0ab956d536fea140236986fa0",
+   "origin": "https://arxiv.org/pdf/1403.3771 (pdftotext -layout)"
+  },
+  {
+   "file": "lit/raw/rijal21.txt",
+   "sha256": "3773f2ef1efd5b57ff2a4fba048039bd60405f000cbc4c5f8c0204d14aa5efaa",
+   "origin": "https://arxiv.org/pdf/2107.04849"
+  },
+  {
+   "file": "lit/raw/weipeng14.txt",
+   "sha256": "a2135cc6d366092dc357e455f969906012a6c4bc42fb4daa58a1dd2b60a13416",
+   "origin": "https://arxiv.org/pdf/1403.7882"
+  },
+  {
+   "file": "lit/raw/xiao17.txt",
+   "sha256": "c1b8c8f013f7a82021e148e1315633107b279b75a57a451fb65dabd06c813fe3",
+   "origin": "https://arxiv.org/pdf/1702.01910"
+  }
+ ],
+ "caveats": [
+  "Figures were read only through captions and text; no plot was digitised.",
+  "Part A values with location 'text' have no table; the rule asks for table or figure, so these are PASS on the strength of an explicit statement in the body text of the paper's own calculation.",
+  "Supplemental materials were not available."
+ ]
+}
