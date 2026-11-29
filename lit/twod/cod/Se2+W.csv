@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-10-13T21:54:27+03:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Se2 W -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"9009146","3.29","","3.29","","12.97","","90","","90","","120","","121.58","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","","","- Se2 W -","- Se2 W -","- Se4 W2 -","2","0.0833333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York","Crystal Structures","1963","1","","280","281","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","08:06:30",""
+"9012193","3.282","","3.282","","12.96","","90","","90","","120","","120.896","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","","WSe2","- Se2 W -","- Se2 W -","- Se4 W2 -","2","0.0833333","","Schutte, W. J.; de Boer, J. L.; Jellinek, F.","Crystal structures of tungsten disulfide and diselenide","Journal of Solid State Chemistry","1987","70","","207","209","10.1016/0022-4596(87)90057-0","","","","","","","","","","","","","","","","","","","","","has coordinates","291877","2024-05-16","06:53:47",""

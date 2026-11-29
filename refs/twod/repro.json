@@ -1,0 +1,2289 @@
+{
+ "generated": "2026-10-16T08:12:55Z",
+ "r1": {
+  "name": "R1 commensurate TBG cells: exhaustive enumeration vs Lopes dos Santos 2012 formula",
+  "nmax": 3000,
+  "candidate_angles": 208,
+  "n_formula": 206,
+  "n_enumerated": 206,
+  "only_formula": [],
+  "only_enumerated": [],
+  "basis_check": "206/206",
+  "rows": [
+   {
+    "m": 15,
+    "r": 1,
+    "theta": 2.1339297,
+    "N_formula": 2884,
+    "N_ours": 2884,
+    "LdS_cell_det_x4": 2884
+   },
+   {
+    "m": 14,
+    "r": 1,
+    "theta": 2.2810596,
+    "N_formula": 2524,
+    "N_ours": 2524,
+    "LdS_cell_det_x4": 2524
+   },
+   {
+    "m": 13,
+    "r": 1,
+    "theta": 2.4499773,
+    "N_formula": 2188,
+    "N_ours": 2188,
+    "LdS_cell_det_x4": 2188
+   },
+   {
+    "m": 12,
+    "r": 1,
+    "theta": 2.6459084,
+    "N_formula": 1876,
+    "N_ours": 1876,
+    "LdS_cell_det_x4": 1876
+   },
+   {
+    "m": 11,
+    "r": 1,
+    "theta": 2.8758946,
+    "N_formula": 1588,
+    "N_ours": 1588,
+    "LdS_cell_det_x4": 1588
+   },
+   {
+    "m": 10,
+    "r": 1,
+    "theta": 3.1496574,
+    "N_formula": 1324,
+    "N_ours": 1324,
+    "LdS_cell_det_x4": 1324
+   },
+   {
+    "m": 9,
+    "r": 1,
+    "theta": 3.4810061,
+    "N_formula": 1084,
+    "N_ours": 1084,
+    "LdS_cell_det_x4": 1084
+   },
+   {
+    "m": 25,
+    "r": 3,
+    "theta": 3.7435432,
+    "N_formula": 2812,
+    "N_ours": 2812,
+    "LdS_cell_det_x4": 2812
+   },
+   {
+    "m": 8,
+    "r": 1,
+    "theta": 3.8902382,
+    "N_formula": 868,
+    "N_ours": 868,
+    "LdS_cell_det_x4": 868
+   },
+   {
+    "m": 23,
+    "r": 3,
+    "theta": 4.0488939,
+    "N_formula": 2404,
+    "N_ours": 2404,
+    "LdS_cell_det_x4": 2404
+   },
+   {
+    "m": 22,
+    "r": 3,
+    "theta": 4.2210346,
+    "N_formula": 2212,
+    "N_ours": 2212,
+    "LdS_cell_det_x4": 2212
+   },
+   {
+    "m": 7,
+    "r": 1,
+    "theta": 4.408455,
+    "N_formula": 676,
+    "N_ours": 676,
+    "LdS_cell_det_x4": 676
+   }
+  ],
+  "pass": true,
+  "wall_s": 10.4
+ },
+ "r2": {
+  "name": "R2 Cisternas & Correa 2012 Table 1 (a = 2.46 A as stated)",
+  "rows": [
+   {
+    "m": 2,
+    "n": 1,
+    "N_pub": 28,
+    "N_ours": 28,
+    "theta_pub": 21.8,
+    "theta_ours": 21.7868,
+    "D_pub": 0.65,
+    "D_ours": 0.6509,
+    "strain": 0.0,
+    "N_min_enumerated": 28,
+    "D_agree": true,
+    "D_from_paper_formula": 0.6509,
+    "agree": true
+   },
+   {
+    "m": 3,
+    "n": 2,
+    "N_pub": 76,
+    "N_ours": 76,
+    "theta_pub": 13.2,
+    "theta_ours": 13.1736,
+    "D_pub": 1.05,
+    "D_ours": 1.0723,
+    "strain": 1.1102230246251565e-16,
+    "N_min_enumerated": 76,
+    "D_agree": false,
+    "D_from_paper_formula": 1.0723,
+    "agree": true
+   },
+   {
+    "m": 4,
+    "n": 3,
+    "N_pub": 148,
+    "N_ours": 148,
+    "theta_pub": 9.4,
+    "theta_ours": 9.43,
+    "D_pub": 1.5,
+    "D_ours": 1.4964,
+    "strain": 2.220446049250313e-16,
+    "N_min_enumerated": 148,
+    "D_agree": true,
+    "D_from_paper_formula": 1.4964,
+    "agree": true
+   },
+   {
+    "m": 5,
+    "n": 4,
+    "N_pub": 244,
+    "N_ours": 244,
+    "theta_pub": 7.3,
+    "theta_ours": 7.341,
+    "D_pub": 1.91,
+    "D_ours": 1.9213,
+    "strain": 1.1102230246251565e-16,
+    "N_min_enumerated": 244,
+    "D_agree": false,
+    "D_from_paper_formula": 1.9213,
+    "agree": true
+   },
+   {
+    "m": 6,
+    "n": 5,
+    "N_pub": 364,
+    "N_ours": 364,
+    "theta_pub": 6.0,
+    "theta_ours": 6.009,
+    "D_pub": 2.3,
+    "D_ours": 2.3467,
+    "strain": 1.1102230246251565e-16,
+    "N_min_enumerated": 364,
+    "D_agree": false,
+    "D_from_paper_formula": 2.3467,
+    "agree": true
+   }
+  ],
+  "pass": true,
+  "unverified_not_gating": [
+   "D column and its consistency with D = a0/[2 sin(theta/2)] (formula cited from the paper's refs [12, 15])"
+  ],
+  "D_disagreements": 3,
+  "D_disagreements_explained": true,
+  "D_note": "Where our period D differs from the table, the paper's own formula D = a0/[2 sin(theta/2)] at its own angle gives our value, so the tabulated D is inconsistent with the paper. N and theta agree on every row.",
+  "note": "Their text gives t2 = -a1 + (m+n) a2, which spans a cell of det m*n + n^2 + m (5 for (2,1), not 7); the tabulated N = 4(m^2+mn+n^2) is the 60-degree-rotation cell we check against.",
+  "wall_s": 0.0
+ },
+ "r3": {
+  "name": "R3 Cantele et al. 2020 (N on all four cells; theta where stated once)",
+  "rows": [
+   {
+    "m": 31,
+    "n": 30,
+    "N_pub": 11164,
+    "N_ours": 11164,
+    "theta_pub": 1.08,
+    "theta_ours": 1.0845,
+    "D_pub": 129.75,
+    "D_ours": 129.7503,
+    "strain": 2.220446049250313e-16,
+    "N_min_enumerated": 11164,
+    "D_agree": true,
+    "D_from_paper_formula": 129.7503,
+    "agree": true,
+    "gated": true
+   },
+   {
+    "m": 21,
+    "n": 20,
+    "N_pub": 5044,
+    "N_ours": 5044,
+    "theta_pub": 1.61,
+    "theta_ours": 1.6135,
+    "D_pub": 87.21,
+    "D_ours": 87.2139,
+    "strain": 1.1102230246251565e-16,
+    "N_min_enumerated": 5044,
+    "D_agree": true,
+    "D_from_paper_formula": 87.2139,
+    "agree": true,
+    "gated": true
+   },
+   {
+    "m": 13,
+    "n": 12,
+    "N_pub": 1876,
+    "N_ours": 1876,
+    "theta_pub": 2.65,
+    "theta_ours": 2.6459,
+    "D_pub": 53.19,
+    "D_ours": 53.1881,
+    "strain": 2.220446049250313e-16,
+    "N_min_enumerated": 1876,
+    "D_agree": true,
+    "D_from_paper_formula": 53.1881,
+    "agree": true,
+    "gated": true
+   },
+   {
+    "m": 9,
+    "n": 8,
+    "N_pub": 868,
+    "N_ours": 868,
+    "theta_pub": 3.89,
+    "theta_ours": 3.8902,
+    "D_pub": 36.18,
+    "D_ours": 36.1791,
+    "strain": 0.0,
+    "N_min_enumerated": 868,
+    "D_agree": true,
+    "D_from_paper_formula": 36.1791,
+    "agree": true,
+    "note": "Methods text says 3.698 deg; abstract, figures and the (9,8) indices give 3.89",
+    "gated": true
+   }
+  ],
+  "pass": true,
+  "unverified_not_gating": [
+   "supercell constants 129.75/87.21/53.19/36.18 A (need a; 2.456 A inferred, not stated)",
+   "theta of (9,8): 3.698 deg in the methods, 3.89 deg in abstract and figures"
+  ],
+  "D_agree_with_inferred_a": true,
+  "wall_s": 0.3
+ },
+ "r4": {
+  "name": "R4 Naimer et al. 2021 Table I (graphene/TMDC; lattice constants from their Table II)",
+  "agree": "60/60",
+  "rows": [
+   {
+    "theta": 0.0,
+    "gr": [
+     4,
+     0
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoS2",
+    "eps_pub": -2.9,
+    "eps_ours": -2.896,
+    "_strain": 0.028963414634146423,
+    "theta_ours": 0.0,
+    "N_pub": 59,
+    "N_ours": 59,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     4,
+     0
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WS2",
+    "eps_pub": -3.05,
+    "eps_ours": -3.049,
+    "_strain": 0.03048780487804892,
+    "theta_ours": 0.0,
+    "N_pub": 59,
+    "N_ours": 59,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     4,
+     0
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoSe2",
+    "eps_pub": 1.19,
+    "eps_ours": 1.189,
+    "_strain": 0.011890243902438868,
+    "theta_ours": 0.0,
+    "N_pub": 59,
+    "N_ours": 59,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     4,
+     0
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WSe2",
+    "eps_pub": 1.19,
+    "eps_ours": 1.189,
+    "_strain": 0.011890243902438868,
+    "theta_ours": 0.0,
+    "N_pub": 59,
+    "N_ours": 59,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     0,
+     5
+    ],
+    "tmdc": [
+     0,
+     4
+    ],
+    "material": "MoS2",
+    "eps_pub": 3.58,
+    "eps_ours": 3.577,
+    "_strain": 0.03577235772357712,
+    "theta_ours": 0.0,
+    "N_pub": 98,
+    "N_ours": 98,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     0,
+     5
+    ],
+    "tmdc": [
+     0,
+     4
+    ],
+    "material": "WS2",
+    "eps_pub": 3.41,
+    "eps_ours": 3.415,
+    "_strain": 0.03414634146341444,
+    "theta_ours": 0.0,
+    "N_pub": 98,
+    "N_ours": 98,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     0,
+     5
+    ],
+    "tmdc": [
+     0,
+     4
+    ],
+    "material": "MoSe2",
+    "eps_pub": 7.93,
+    "eps_ours": 7.935,
+    "_strain": 0.07934959349593473,
+    "theta_ours": 0.0,
+    "N_pub": 98,
+    "N_ours": 98,
+    "agree": true
+   },
+   {
+    "theta": 0.0,
+    "gr": [
+     0,
+     5
+    ],
+    "tmdc": [
+     0,
+     4
+    ],
+    "material": "WSe2",
+    "eps_pub": 7.93,
+    "eps_ours": 7.935,
+    "_strain": 0.07934959349593473,
+    "theta_ours": 0.0,
+    "N_pub": 98,
+    "N_ours": 98,
+    "agree": true
+   },
+   {
+    "theta": 5.2,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     2,
+     1
+    ],
+    "material": "MoS2",
+    "eps_pub": -4.99,
+    "eps_ours": -4.994,
+    "_strain": 0.04993860021483054,
+    "theta_ours": 5.209,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 5.2,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     2,
+     1
+    ],
+    "material": "WS2",
+    "eps_pub": -5.14,
+    "eps_ours": -5.143,
+    "_strain": 0.05143006238089831,
+    "theta_ours": 5.209,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 5.2,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     2,
+     1
+    ],
+    "material": "MoSe2",
+    "eps_pub": -1.0,
+    "eps_ours": -0.997,
+    "_strain": 0.009967414164214206,
+    "theta_ours": 5.209,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 5.2,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     2,
+     1
+    ],
+    "material": "WSe2",
+    "eps_pub": -1.0,
+    "eps_ours": -0.997,
+    "_strain": 0.009967414164214206,
+    "theta_ours": 5.209,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 6.6,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "MoS2",
+    "eps_pub": 2.89,
+    "eps_ours": 2.894,
+    "_strain": 0.02893550176882065,
+    "theta_ours": 6.587,
+    "N_pub": 74,
+    "N_ours": 74,
+    "agree": true
+   },
+   {
+    "theta": 6.6,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "WS2",
+    "eps_pub": 2.73,
+    "eps_ours": 2.732,
+    "_strain": 0.027320218406546193,
+    "theta_ours": 6.587,
+    "N_pub": 74,
+    "N_ours": 74,
+    "agree": true
+   },
+   {
+    "theta": 6.6,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "MoSe2",
+    "eps_pub": 7.22,
+    "eps_ours": 7.223,
+    "_strain": 0.0722250958777757,
+    "theta_ours": 6.587,
+    "N_pub": 74,
+    "N_ours": 74,
+    "agree": true
+   },
+   {
+    "theta": 6.6,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "WSe2",
+    "eps_pub": 7.22,
+    "eps_ours": 7.223,
+    "_strain": 0.0722250958777757,
+    "theta_ours": 6.587,
+    "N_pub": 74,
+    "N_ours": 74,
+    "agree": true
+   },
+   {
+    "theta": 9.5,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "MoS2",
+    "eps_pub": 7.1,
+    "eps_ours": 7.095,
+    "_strain": 0.07095002483788959,
+    "theta_ours": 9.515,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 9.5,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "WS2",
+    "eps_pub": 6.93,
+    "eps_ours": 6.927,
+    "_strain": 0.06926878461051467,
+    "theta_ours": 9.515,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 9.5,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "MoSe2",
+    "eps_pub": 11.6,
+    "eps_ours": 11.601,
+    "_strain": 0.11600726293154029,
+    "theta_ours": 9.515,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 9.5,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "WSe2",
+    "eps_pub": 11.6,
+    "eps_ours": 11.601,
+    "_strain": 0.11600726293154029,
+    "theta_ours": 9.515,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 10.9,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "MoS2",
+    "eps_pub": -15.24,
+    "eps_ours": -15.241,
+    "_strain": 0.1524097799980051,
+    "theta_ours": 10.893,
+    "N_pub": 23,
+    "N_ours": 23,
+    "agree": true
+   },
+   {
+    "theta": 10.9,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "WS2",
+    "eps_pub": -15.37,
+    "eps_ours": -15.374,
+    "_strain": 0.1537403768896879,
+    "theta_ours": 10.893,
+    "N_pub": 23,
+    "N_ours": 23,
+    "agree": true
+   },
+   {
+    "theta": 10.9,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "MoSe2",
+    "eps_pub": -11.67,
+    "eps_ours": -11.675,
+    "_strain": 0.11674978330090391,
+    "theta_ours": 10.893,
+    "N_pub": 23,
+    "N_ours": 23,
+    "agree": true
+   },
+   {
+    "theta": 10.9,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "WSe2",
+    "eps_pub": -11.67,
+    "eps_ours": -11.675,
+    "_strain": 0.11674978330090391,
+    "theta_ours": 10.893,
+    "N_pub": 23,
+    "N_ours": 23,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoS2",
+    "eps_pub": 7.73,
+    "eps_ours": 7.727,
+    "_strain": 0.07726836888863109,
+    "theta_ours": 13.898,
+    "N_pub": 53,
+    "N_ours": 53,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WS2",
+    "eps_pub": 7.56,
+    "eps_ours": 7.558,
+    "_strain": 0.07557720975379811,
+    "theta_ours": 13.898,
+    "N_pub": 53,
+    "N_ours": 53,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoSe2",
+    "eps_pub": 12.26,
+    "eps_ours": 12.259,
+    "_strain": 0.12259143370215608,
+    "theta_ours": 13.898,
+    "N_pub": 53,
+    "N_ours": 53,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WSe2",
+    "eps_pub": 12.26,
+    "eps_ours": 12.259,
+    "_strain": 0.12259143370215608,
+    "theta_ours": 13.898,
+    "N_pub": 53,
+    "N_ours": 53,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     0,
+     4
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "MoS2",
+    "eps_pub": 16.7,
+    "eps_ours": 16.704,
+    "_strain": 0.1670407329626835,
+    "theta_ours": 13.898,
+    "N_pub": 71,
+    "N_ours": 71,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     0,
+     4
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "WS2",
+    "eps_pub": 16.52,
+    "eps_ours": 16.521,
+    "_strain": 0.16520864389994805,
+    "theta_ours": 13.898,
+    "N_pub": 71,
+    "N_ours": 71,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     0,
+     4
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "MoSe2",
+    "eps_pub": 21.61,
+    "eps_ours": 21.614,
+    "_strain": 0.21614071984400218,
+    "theta_ours": 13.898,
+    "N_pub": 71,
+    "N_ours": 71,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     0,
+     4
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "WSe2",
+    "eps_pub": 21.61,
+    "eps_ours": 21.614,
+    "_strain": 0.21614071984400218,
+    "theta_ours": 13.898,
+    "N_pub": 71,
+    "N_ours": 71,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "MoS2",
+    "eps_pub": -6.64,
+    "eps_ours": -6.637,
+    "_strain": 0.06636741362985343,
+    "theta_ours": 13.898,
+    "N_pub": 89,
+    "N_ours": 89,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "WS2",
+    "eps_pub": -6.78,
+    "eps_ours": -6.783,
+    "_strain": 0.06783308488004203,
+    "theta_ours": 13.898,
+    "N_pub": 89,
+    "N_ours": 89,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "MoSe2",
+    "eps_pub": -2.71,
+    "eps_ours": -2.709,
+    "_strain": 0.027087424124798587,
+    "theta_ours": 13.898,
+    "N_pub": 89,
+    "N_ours": 89,
+    "agree": true
+   },
+   {
+    "theta": 13.9,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "material": "WSe2",
+    "eps_pub": -2.71,
+    "eps_ours": -2.709,
+    "_strain": 0.027087424124798587,
+    "theta_ours": 13.898,
+    "N_pub": 89,
+    "N_ours": 89,
+    "agree": true
+   },
+   {
+    "theta": 19.1,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     2,
+     0
+    ],
+    "material": "MoS2",
+    "eps_pub": -2.13,
+    "eps_ours": -2.129,
+    "_strain": 0.021287116638708414,
+    "theta_ours": 19.107,
+    "N_pub": 26,
+    "N_ours": 26,
+    "agree": true
+   },
+   {
+    "theta": 19.1,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     2,
+     0
+    ],
+    "material": "WS2",
+    "eps_pub": -2.28,
+    "eps_ours": -2.282,
+    "_strain": 0.022823557585900156,
+    "theta_ours": 19.107,
+    "N_pub": 26,
+    "N_ours": 26,
+    "agree": true
+   },
+   {
+    "theta": 19.1,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     2,
+     0
+    ],
+    "material": "MoSe2",
+    "eps_pub": 1.99,
+    "eps_ours": 1.989,
+    "_strain": 0.01988950074603668,
+    "theta_ours": 19.107,
+    "N_pub": 26,
+    "N_ours": 26,
+    "agree": true
+   },
+   {
+    "theta": 19.1,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     2,
+     0
+    ],
+    "material": "WSe2",
+    "eps_pub": 1.99,
+    "eps_ours": 1.989,
+    "_strain": 0.01988950074603668,
+    "theta_ours": 19.107,
+    "N_pub": 26,
+    "N_ours": 26,
+    "agree": true
+   },
+   {
+    "theta": 22.7,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "MoS2",
+    "eps_pub": 7.1,
+    "eps_ours": 7.095,
+    "_strain": 0.07095002483788959,
+    "theta_ours": 22.689,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 22.7,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "WS2",
+    "eps_pub": 6.93,
+    "eps_ours": 6.927,
+    "_strain": 0.06926878461051467,
+    "theta_ours": 22.689,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 22.7,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "MoSe2",
+    "eps_pub": 11.6,
+    "eps_ours": 11.601,
+    "_strain": 0.11600726293153985,
+    "theta_ours": 22.689,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 22.7,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "material": "WSe2",
+    "eps_pub": 11.6,
+    "eps_ours": 11.601,
+    "_strain": 0.11600726293153985,
+    "theta_ours": 22.689,
+    "N_pub": 77,
+    "N_ours": 77,
+    "agree": true
+   },
+   {
+    "theta": 23.4,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoS2",
+    "eps_pub": -10.89,
+    "eps_ours": -10.892,
+    "_strain": 0.10891571661251331,
+    "theta_ours": 23.413,
+    "N_pub": 65,
+    "N_ours": 65,
+    "agree": true
+   },
+   {
+    "theta": 23.4,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WS2",
+    "eps_pub": -11.03,
+    "eps_ours": -11.031,
+    "_strain": 0.11031459303855329,
+    "theta_ours": 23.413,
+    "N_pub": 65,
+    "N_ours": 65,
+    "agree": true
+   },
+   {
+    "theta": 23.4,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "MoSe2",
+    "eps_pub": -7.14,
+    "eps_ours": -7.143,
+    "_strain": 0.07142582839464096,
+    "theta_ours": 23.413,
+    "N_pub": 65,
+    "N_ours": 65,
+    "agree": true
+   },
+   {
+    "theta": 23.4,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "material": "WSe2",
+    "eps_pub": -7.14,
+    "eps_ours": -7.143,
+    "_strain": 0.07142582839464096,
+    "theta_ours": 23.413,
+    "N_pub": 65,
+    "N_ours": 65,
+    "agree": true
+   },
+   {
+    "theta": 27.0,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     1,
+     2
+    ],
+    "material": "MoS2",
+    "eps_pub": -4.99,
+    "eps_ours": -4.994,
+    "_strain": 0.04993860021483054,
+    "theta_ours": 26.996,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 27.0,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     1,
+     2
+    ],
+    "material": "WS2",
+    "eps_pub": -5.14,
+    "eps_ours": -5.143,
+    "_strain": 0.05143006238089831,
+    "theta_ours": 26.996,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 27.0,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     1,
+     2
+    ],
+    "material": "MoSe2",
+    "eps_pub": -1.0,
+    "eps_ours": -0.997,
+    "_strain": 0.009967414164214317,
+    "theta_ours": 26.996,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 27.0,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     1,
+     2
+    ],
+    "material": "WSe2",
+    "eps_pub": -1.0,
+    "eps_ours": -0.997,
+    "_strain": 0.009967414164214317,
+    "theta_ours": 26.996,
+    "N_pub": 47,
+    "N_ours": 47,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     2,
+     0
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "MoS2",
+    "eps_pub": 12.13,
+    "eps_ours": 12.126,
+    "_strain": 0.12125646790790112,
+    "theta_ours": 30.0,
+    "N_pub": 17,
+    "N_ours": 17,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     2,
+     0
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "WS2",
+    "eps_pub": 11.95,
+    "eps_ours": 11.95,
+    "_strain": 0.11949625367256722,
+    "theta_ours": 30.0,
+    "N_pub": 17,
+    "N_ours": 17,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     2,
+     0
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "MoSe2",
+    "eps_pub": 16.84,
+    "eps_ours": 16.843,
+    "_strain": 0.16843020941485864,
+    "theta_ours": 30.0,
+    "N_pub": 17,
+    "N_ours": 17,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     2,
+     0
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "material": "WSe2",
+    "eps_pub": 16.84,
+    "eps_ours": 16.843,
+    "_strain": 0.16843020941485864,
+    "theta_ours": 30.0,
+    "N_pub": 17,
+    "N_ours": 17,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "MoS2",
+    "eps_pub": -10.3,
+    "eps_ours": -10.299,
+    "_strain": 0.10299482567367924,
+    "theta_ours": 30.0,
+    "N_pub": 86,
+    "N_ours": 86,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "WS2",
+    "eps_pub": -10.44,
+    "eps_ours": -10.44,
+    "_strain": 0.10440299706194667,
+    "theta_ours": 30.0,
+    "N_pub": 86,
+    "N_ours": 86,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "MoSe2",
+    "eps_pub": -6.53,
+    "eps_ours": -6.526,
+    "_strain": 0.0652558324681135,
+    "theta_ours": 30.0,
+    "N_pub": 86,
+    "N_ours": 86,
+    "agree": true
+   },
+   {
+    "theta": 30.0,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "material": "WSe2",
+    "eps_pub": -6.53,
+    "eps_ours": -6.526,
+    "_strain": 0.0652558324681135,
+    "theta_ours": 30.0,
+    "N_pub": 86,
+    "N_ours": 86,
+    "agree": true
+   }
+  ],
+  "pass": true,
+  "general_cells": [
+   {
+    "theta": 0.0,
+    "N_cap": 59,
+    "eps_pub_MoS2": -2.9,
+    "gr": [
+     4,
+     0
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "best_matrices": [
+     [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 2.8963,
+    "N_best": 59
+   },
+   {
+    "theta": 0.0,
+    "N_cap": 98,
+    "eps_pub_MoS2": 3.58,
+    "gr": [
+     0,
+     5
+    ],
+    "tmdc": [
+     0,
+     4
+    ],
+    "best_matrices": [
+     [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 2.8963,
+    "N_best": 59
+   },
+   {
+    "theta": 5.2,
+    "N_cap": 47,
+    "eps_pub_MoS2": -4.99,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     2,
+     1
+    ],
+    "best_matrices": [
+     [
+      [
+       9,
+       5
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 4.9939,
+    "N_best": 47
+   },
+   {
+    "theta": 6.6,
+    "N_cap": 74,
+    "eps_pub_MoS2": 2.89,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "best_matrices": [
+     [
+      [
+       7,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       6,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 2.8936,
+    "N_best": 74
+   },
+   {
+    "theta": 9.5,
+    "N_cap": 77,
+    "eps_pub_MoS2": 7.1,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "best_matrices": [
+     [
+      [
+       14,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      [
+       13,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 7.095,
+    "N_best": 77
+   },
+   {
+    "theta": 10.9,
+    "N_cap": 23,
+    "eps_pub_MoS2": -15.24,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "best_matrices": [
+     [
+      [
+       4,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 15.241,
+    "N_best": 23
+   },
+   {
+    "theta": 13.9,
+    "N_cap": 53,
+    "eps_pub_MoS2": 7.73,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "best_matrices": [
+     [
+      [
+       3,
+       -1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 7.7268,
+    "N_best": 53
+   },
+   {
+    "theta": 13.9,
+    "N_cap": 71,
+    "eps_pub_MoS2": 16.7,
+    "gr": [
+     0,
+     4
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "best_matrices": [
+     [
+      [
+       3,
+       -1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 7.7268,
+    "N_best": 53
+   },
+   {
+    "theta": 13.9,
+    "N_cap": 89,
+    "eps_pub_MoS2": -6.64,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     3,
+     1
+    ],
+    "best_matrices": [
+     [
+      [
+       15,
+       10
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     [
+      [
+       13,
+       9
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 6.6367,
+    "N_best": 89
+   },
+   {
+    "theta": 19.1,
+    "N_cap": 26,
+    "eps_pub_MoS2": -2.13,
+    "gr": [
+     2,
+     1
+    ],
+    "tmdc": [
+     2,
+     0
+    ],
+    "best_matrices": [
+     [
+      [
+       2,
+       -1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 2.1287,
+    "N_best": 26
+   },
+   {
+    "theta": 22.7,
+    "N_cap": 77,
+    "eps_pub_MoS2": 7.1,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     1,
+     3
+    ],
+    "best_matrices": [
+     [
+      [
+       11,
+       2
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     [
+      [
+       13,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 7.095,
+    "N_best": 77
+   },
+   {
+    "theta": 23.4,
+    "N_cap": 65,
+    "eps_pub_MoS2": -10.89,
+    "gr": [
+     3,
+     2
+    ],
+    "tmdc": [
+     3,
+     0
+    ],
+    "best_matrices": [
+     [
+      [
+       2,
+       -3
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       5
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 8.0242,
+    "N_best": 64
+   },
+   {
+    "theta": 27.0,
+    "N_cap": 47,
+    "eps_pub_MoS2": -4.99,
+    "gr": [
+     3,
+     1
+    ],
+    "tmdc": [
+     1,
+     2
+    ],
+    "best_matrices": [
+     [
+      [
+       6,
+       1
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     [
+      [
+       7,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 4.9939,
+    "N_best": 47
+   },
+   {
+    "theta": 30.0,
+    "N_cap": 17,
+    "eps_pub_MoS2": 12.13,
+    "gr": [
+     2,
+     0
+    ],
+    "tmdc": [
+     1,
+     1
+    ],
+    "best_matrices": [
+     [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 12.1256,
+    "N_best": 17
+   },
+   {
+    "theta": 30.0,
+    "N_cap": 86,
+    "eps_pub_MoS2": -10.3,
+    "gr": [
+     5,
+     0
+    ],
+    "tmdc": [
+     2,
+     2
+    ],
+    "best_matrices": [
+     [
+      [
+       11,
+       1
+      ],
+      [
+       10,
+       3
+      ]
+     ],
+     [
+      [
+       13,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "eps_best_general_cell": 8.1286,
+    "N_best": 85
+   }
+  ],
+  "wall_s": 0.1
+ },
+ "r5": {
+  "name": "R5 Necio & Birowska 2020 (supercell-core) Table I",
+  "rows": [
+   {
+    "theta_pub": 1.1,
+    "atoms_pub": 10920,
+    "atoms_ours": 10920,
+    "det_M": 2730,
+    "det_N": 2730,
+    "basis_60": {
+     "twist": 1.097,
+     "strain_pct": 0.0212
+    },
+    "basis_120": {
+     "twist": 1.811,
+     "strain_pct": 2.5483
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      30,
+      60
+     ],
+     [
+      -60,
+      -29
+     ]
+    ],
+    "N": [
+     [
+      29,
+      60
+     ],
+     [
+      -60,
+      -30
+     ]
+    ]
+   },
+   {
+    "theta_pub": 2.0,
+    "atoms_pub": 3268,
+    "atoms_ours": 3268,
+    "det_M": 817,
+    "det_N": 817,
+    "basis_60": {
+     "twist": 2.005,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 3.339,
+     "strain_pct": 4.7727
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      50,
+      33
+     ],
+     [
+      -49,
+      -16
+     ]
+    ],
+    "N": [
+     [
+      49,
+      33
+     ],
+     [
+      -50,
+      -17
+     ]
+    ]
+   },
+   {
+    "theta_pub": 3.9,
+    "atoms_pub": 868,
+    "atoms_ours": 868,
+    "det_M": 217,
+    "det_N": 217,
+    "basis_60": {
+     "twist": 3.89,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 6.466,
+     "strain_pct": 9.4544
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      9,
+      17
+     ],
+     [
+      -17,
+      -8
+     ]
+    ],
+    "N": [
+     [
+      8,
+      17
+     ],
+     [
+      -17,
+      -9
+     ]
+    ]
+   },
+   {
+    "theta_pub": 6.0,
+    "atoms_pub": 364,
+    "atoms_ours": 372,
+    "det_M": -93,
+    "det_N": -93,
+    "basis_60": {
+     "twist": 17.897,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 28.289,
+     "strain_pct": 49.0418
+    },
+    "atoms_agree": false,
+    "twist_agree": false,
+    "M": [
+     [
+      12,
+      37
+     ],
+     [
+      21,
+      57
+     ]
+    ],
+    "N": [
+     [
+      21,
+      62
+     ],
+     [
+      12,
+      31
+     ]
+    ],
+    "erratum": "matrices identical to the 17.9 deg row (372 atoms, twist 17.897 deg); the 364-atom cell at 6.0 deg is the (6,5) commensurate cell checked in R2, so this row's printed matrices are a copy error"
+   },
+   {
+    "theta_pub": 17.9,
+    "atoms_pub": 372,
+    "atoms_ours": 372,
+    "det_M": -93,
+    "det_N": -93,
+    "basis_60": {
+     "twist": 17.897,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 28.289,
+     "strain_pct": 49.0418
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      12,
+      37
+     ],
+     [
+      21,
+      57
+     ]
+    ],
+    "N": [
+     [
+      21,
+      62
+     ],
+     [
+      12,
+      31
+     ]
+    ]
+   },
+   {
+    "theta_pub": 21.8,
+    "atoms_pub": 28,
+    "atoms_ours": 28,
+    "det_M": -7,
+    "det_N": -7,
+    "basis_60": {
+     "twist": 21.787,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 33.67,
+     "strain_pct": 61.0622
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      59,
+      55
+     ],
+     [
+      13,
+      12
+     ]
+    ],
+    "N": [
+     [
+      73,
+      68
+     ],
+     [
+      -16,
+      -15
+     ]
+    ]
+   },
+   {
+    "theta_pub": 27.8,
+    "atoms_pub": 156,
+    "atoms_ours": 156,
+    "det_M": -39,
+    "det_N": -39,
+    "basis_60": {
+     "twist": 27.796,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 41.302,
+     "strain_pct": 79.9296
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      9,
+      11
+     ],
+     [
+      42,
+      47
+     ]
+    ],
+    "N": [
+     [
+      33,
+      38
+     ],
+     [
+      21,
+      23
+     ]
+    ]
+   },
+   {
+    "theta_pub": 29.4,
+    "atoms_pub": 388,
+    "atoms_ours": 388,
+    "det_M": 97,
+    "det_N": 97,
+    "basis_60": {
+     "twist": 29.409,
+     "strain_pct": 0.0
+    },
+    "basis_120": {
+     "twist": 43.213,
+     "strain_pct": 84.9996
+    },
+    "atoms_agree": true,
+    "twist_agree": true,
+    "M": [
+     [
+      19,
+      49
+     ],
+     [
+      -14,
+      -31
+     ]
+    ],
+    "N": [
+     [
+      14,
+      39
+     ],
+     [
+      -19,
+      -46
+     ]
+    ]
+   }
+  ],
+  "pass": true,
+  "note": "Atom counts checked exactly; twist with a 60-degree hexagonal basis agrees within their 0.1 deg grid. Their strain is defined at a fixed twist on a 0.1 deg grid (eq. 2 of the paper), so it includes residual rotation; ours removes rotation by polar decomposition. Compared qualitatively only.",
+  "wall_s": 0.0
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "best": {
+  "objective": 0.02601148775220863,
+  "matrices": [
+   [
+    [
+     31,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     27,
+     2
+    ],
+    [
+     -9,
+     0
+    ]
+   ]
+  ],
+  "eval": {
+   "strain": 0.02601148775220863,
+   "n_atoms": 116,
+   "atoms_per_layer": [
+    62,
+    54
+   ],
+   "twists_deg": [
+    17.78365116027273
+   ],
+   "theta_vs_reference_deg": [
+    0.0,
+    17.78365116027273
+   ],
+   "strain_per_layer": [
+    {
+     "principal": [
+      0.0,
+      0.0
+     ],
+     "tensor": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "principal": [
+      0.02601148775220863,
+      -0.022931544969984285
+     ],
+     "tensor": [
+      [
+       -0.005934207499866062,
+       0.023302183651260383
+      ],
+      [
+       0.023302183651260383,
+       0.009014150282090627
+      ]
+     ]
+    }
+   ],
+   "area_A2": 168.32844279774739,
+   "dets": [
+    31,
+    18
+   ],
+   "cell_shape": {
+    "short_A": 6.624934825392624,
+    "long_A": 25.412722990075263,
+    "aspect": 3.8359204520278714
+   }
+  }
+ },
+ "ties": [
+  [
+   [
+    [
+     31,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     27,
+     2
+    ],
+    [
+     -9,
+     0
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     31,
+     10
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     27,
+     9
+    ],
+    [
+     -8,
+     -2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     31,
+     14
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     26,
+     12
+    ],
+    [
+     -8,
+     -3
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     31,
+     4
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     27,
+     4
+    ],
+    [
+     -9,
+     0
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     31,
+     20
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     27,
+     18
+    ],
+    [
+     -8,
+     -4
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     62,
+     10
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     54,
+     9
+    ],
+    [
+     -16,
+     -2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     62,
+     14
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     52,
+     12
+    ],
+    [
+     -16,
+     -3
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     62,
+     33
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     54,
+     29
+    ],
+    [
+     -18,
+     -9
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     62,
+     45
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     52,
+     38
+    ],
+    [
+     -16,
+     -11
+    ]
+   ]
+  ]
+ ],
+ "stats": {
+  "index_bound_initial": 82,
+  "hnf_cells_bounded": 4717,
+  "col1_hits": 72,
+  "pairs_screened": 99686,
+  "candidates_exact": 6,
+  "improvements": [
+   {
+    "t": 0.004,
+    "objective": 0.04217500323181578,
+    "n_atoms": 234,
+    "hnf": [
+     7,
+     1,
+     9
+    ]
+   },
+   {
+    "t": 0.004,
+    "objective": 0.03883912786437471,
+    "n_atoms": 260,
+    "hnf": [
+     7,
+     3,
+     10
+    ]
+   },
+   {
+    "t": 0.005,
+    "objective": 0.03611748881827248,
+    "n_atoms": 286,
+    "hnf": [
+     7,
+     5,
+     11
+    ]
+   },
+   {
+    "t": 0.006,
+    "objective": 0.032036710581437644,
+    "n_atoms": 90,
+    "hnf": [
+     8,
+     7,
+     3
+    ]
+   },
+   {
+    "t": 0.035,
+    "objective": 0.031524744984787634,
+    "n_atoms": 294,
+    "hnf": [
+     26,
+     18,
+     3
+    ]
+   },
+   {
+    "t": 0.04,
+    "objective": 0.02601148775220863,
+    "n_atoms": 116,
+    "hnf": [
+     31,
+     2,
+     1
+    ]
+   }
+  ],
+  "shape_skipped": 10,
+  "index_bound_final": 81,
+  "n_ties_screened": 9,
+  "wall_s": 0.119
+ },
+ "complete": true,
+ "proof": "Why the search is finite and complete (recorded with every result as `proof`):\n\n1. Basis freedom. Replacing every M_i by M_i G with the same G in SL(2, Z) changes no scored\n   quantity: F_i = S_r G (S_i G)^-1 = S_r S_i^-1, and det(M_i G) = det(M_i). So the reference\n   layer's matrix can be taken in column Hermite normal form M_r = [[a, b], [0, d]], a, d >= 1,\n   0 <= b < a (every full-rank sublattice of Z^2 has exactly one such basis). Its columns are\n   a*a1 and b*a1 + d*a2 of the reference lattice.\n2. Index bound. det F_i = area(S_r) / area(S_i) = s1*s2 <= hi^2, where hi bounds the principal\n   stretches allowed by the strain bound, so det M_i >= ceil(a*d * Omega_r / (Omega_i * hi^2)) and\n   N >= LB(a*d) = n_r*a*d + sum_i n_i * ceil(a*d * Omega_r / (Omega_i * hi^2)), increasing in a*d.\n   Every a*d with LB(a*d) > N_cap (or > the incumbent atom count) is excluded.\n3. Column bound. Column k of S_i is F_i^-1 times column k of S_r. With singular values of F_i in\n   [lo, hi], |s_i,k| lies in [|s_r,k| / hi, |s_r,k| / lo], and its direction differs from that of\n   R(-theta_i) s_r,k by at most asin((hi - lo)/(hi + lo)) (largest angle a symmetric matrix with\n   eigenvalue ratio hi/lo can turn a vector). theta_i lies in a known union of intervals (the twist\n   windows summed along the stack, modulo the stacking periods). So each column of M_i is one of the\n   finitely many lattice vectors of layer i in an annular sector, all of which are enumerated.\n5. Sector replicates. theta_i is allowed modulo g, so the sector is searched at theta_c + m g for\n   each m. If (m - m') g is a rotation Q of layer i's lattice (60 deg hexagonal, 180 deg\n   rectangular) and a multiple of the stacking period of each adjacent pair containing layer i,\n   then M_i -> P_Q M_i (P_Q the integer matrix of Q) maps the solutions of sector m onto those of\n   sector m' with the same strain (Q is orthogonal), the same atom count and the same reduced\n   twists, so only one sector per equivalence class is searched.\n4. For min_strain the strain bound is the incumbent (initially the naive baseline), so a cell\n   better than the incumbent cannot be missed. For min_atoms the strain bound is the cap.\nCandidates pass the screen with a relative slack of 1e-7; the decision on each one is made by the\ngrader's own code (twodv.metric)."
+}

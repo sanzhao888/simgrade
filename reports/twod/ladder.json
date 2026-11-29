@@ -1,0 +1,1718 @@
+{
+ "twod-bp-gr-t00-n500": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.017878519114753244,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.17
+  },
+  "first_fit": {
+   "objective": 0.10270562770562774,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "random_local": {
+   "objective": 0.017878519114749802,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.01963009159252871,
+   "reward": 0.7537660443205518,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "textbook": {
+   "objective": 0.026132318937551524,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.017878519114748026,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 66.18
+  }
+ },
+ "twod-bp-mos2-t00-n600": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.004814078479534301,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.19
+  },
+  "first_fit": {
+   "objective": 0.0664937398975547,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "random_local": {
+   "objective": 0.00481407847953208,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.00481407847953208,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.12
+  },
+  "textbook": {
+   "objective": 0.025778460704117157,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.00481407847952986,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.75
+  }
+ },
+ "twod-gese-mos2-split-t15-n400": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.007265321404982039,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.14
+  },
+  "first_fit": {
+   "objective": 0.05777741088444466,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "random_local": {
+   "objective": 0.007265321404982039,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.007265321404982039,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "textbook": {
+   "objective": 0.017713072820995546,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.007265321404980263,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.23
+  }
+ },
+ "twod-gese-mos2-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 511.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.5
+  },
+  "first_fit": {
+   "objective": 2390.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 511.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 511.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.39
+  },
+  "textbook": {
+   "objective": 2390.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "vector_match": {
+   "objective": 511.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 912.25
+  }
+ },
+ "twod-gese-mos2-t22-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 832.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.82
+  },
+  "first_fit": {
+   "objective": 2685.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "random_local": {
+   "objective": 832.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 832.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.45
+  },
+  "textbook": {
+   "objective": 2685.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 832.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 913.06
+  }
+ },
+ "twod-hard-grap-phos-grap-t0-n6000": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.00035621788624817796,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 8.47
+  },
+  "first_fit": {
+   "objective": 0.10270562770562774,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.11
+  },
+  "random_local": {
+   "objective": 0.0012197465905201543,
+   "reward": 0.6067760603944862,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.0005708393017628266,
+   "reward": 0.8493481491357139,
+   "valid": true,
+   "wall_s": 2.34
+  },
+  "textbook": {
+   "objective": 0.00814946533638572,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "vector_match": {
+   "objective": 0.0003562178862489551,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1502.42
+  }
+ },
+ "twod-hard-hbn-mos2-phos-t10-n4000": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.0033545501672425093,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 483.62
+  },
+  "first_fit": {
+   "objective": 0.11858382008769341,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.18
+  },
+  "random_local": {
+   "objective": 0.007358519198623958,
+   "reward": 0.45799295463916956,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.004800640781369325,
+   "reward": 0.7526895345846775,
+   "valid": true,
+   "wall_s": 5.6
+  },
+  "textbook": {
+   "objective": 0.014291093969980517,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.22
+  },
+  "vector_match": {
+   "objective": 0.003354550167240733,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.36
+  }
+ },
+ "twod-hard-sns-grap-hbn-t5-n4000": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.004001741221338673,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 769.58
+  },
+  "first_fit": {
+   "objective": 0.11819580215991454,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.18
+  },
+  "random_local": {
+   "objective": 0.00825064676428644,
+   "reward": 0.5316089716989666,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.005713823098631887,
+   "reward": 0.769443988616293,
+   "valid": true,
+   "wall_s": 5.58
+  },
+  "textbook": {
+   "objective": 0.018755959728048333,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.21
+  },
+  "vector_match": {
+   "objective": 0.004001741221335564,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1501.72
+  }
+ },
+ "twod-hbn-gr-bp-n600": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.010940789085648328,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.87
+  },
+  "first_fit": {
+   "objective": 0.09038094684260067,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "random_local": {
+   "objective": 0.010940789085647884,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.010940789085647884,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.41
+  },
+  "textbook": {
+   "objective": 0.09038094684260067,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "vector_match": {
+   "objective": 0.010940789085641445,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 36.56
+  }
+ },
+ "twod-hbn-graphene-split-t13.9-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.0091810191675743,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.13
+  },
+  "first_fit": {
+   "objective": 0.10514981172909943,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "random_local": {
+   "objective": 0.009181019167573856,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.009181019167574078,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "textbook": {
+   "objective": 0.0448362078374025,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 0.009181019167571858,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.88
+  }
+ },
+ "twod-hbn-graphene-t10-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 244.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.03
+  },
+  "first_fit": {
+   "objective": 406.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.33
+  },
+  "random_local": {
+   "objective": 244.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 244.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.61
+  },
+  "textbook": {
+   "objective": 406.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.15
+  },
+  "vector_match": {
+   "objective": 244.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.09
+  }
+ },
+ "twod-hbn-graphene-t13.9-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.01844632944810387,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.12
+  },
+  "first_fit": {
+   "objective": 0.15444577251663294,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 0.018446329448102983,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.01844632944810365,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "textbook": {
+   "objective": 0.08398292022635223,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 0.018446329448098986,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.88
+  }
+ },
+ "twod-hbn-graphene-t22-e0.005": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 1158.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 4.37
+  },
+  "first_fit": {
+   "objective": 1276.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.29
+  },
+  "random_local": {
+   "objective": 1158.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 1158.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.53
+  },
+  "textbook": {
+   "objective": 1276.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.19
+  },
+  "vector_match": {
+   "objective": 1158.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.21
+  }
+ },
+ "twod-hbn-graphene-t27-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.018728140055466858,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.12
+  },
+  "first_fit": {
+   "objective": 0.19004925187410593,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "random_local": {
+   "objective": 0.018728140055463305,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.018728140055466858,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "textbook": {
+   "objective": 0.07696171313285616,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 0.018728140055463527,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.96
+  }
+ },
+ "twod-hbn-mos2-phos-n1500": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.010470495356326381,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 31.86
+  },
+  "first_fit": {
+   "objective": 0.11858382008769341,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "random_local": {
+   "objective": 0.014236784282911197,
+   "reward": 0.7684502831361217,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.014236784282911197,
+   "reward": 0.7684502831361217,
+   "valid": true,
+   "wall_s": 1.44
+  },
+  "textbook": {
+   "objective": 0.03947101969218847,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "vector_match": {
+   "objective": 0.010470495356326714,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1048.13
+  }
+ },
+ "twod-hbn-mos2-t13.9-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.017094354944287904,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.28
+  },
+  "first_fit": {
+   "objective": 0.04795272189717681,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.08
+  },
+  "random_local": {
+   "objective": 0.017094354944287904,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.017094354944287904,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.13
+  },
+  "textbook": {
+   "objective": 0.03213212721737024,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 0.01709435494428413,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.26
+  }
+ },
+ "twod-hbn-mos2-t27-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.012215686816051896,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.25
+  },
+  "first_fit": {
+   "objective": 0.11628211995161286,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.08
+  },
+  "random_local": {
+   "objective": 0.012215686816050786,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.012215686816051896,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.13
+  },
+  "textbook": {
+   "objective": 0.01833500146835243,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 0.012215686816047233,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.6
+  }
+ },
+ "twod-hbn-wse2-split-t10-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.011400025630528221,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.14
+  },
+  "first_fit": {
+   "objective": 0.13602361226645465,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.07
+  },
+  "random_local": {
+   "objective": 0.011400025630528221,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.011400025630528221,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.07
+  },
+  "textbook": {
+   "objective": 0.04123901132917318,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 0.011400025630526223,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.31
+  }
+ },
+ "twod-hbn-wse2-t10-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 644.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 2.4
+  },
+  "first_fit": {
+   "objective": 899.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.37
+  },
+  "random_local": {
+   "objective": 644.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 644.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.18
+  },
+  "textbook": {
+   "objective": 899.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.33
+  },
+  "vector_match": {
+   "objective": 644.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1266.89
+  }
+ },
+ "twod-hbn-wse2-t10-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.022930011845432974,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.11
+  },
+  "first_fit": {
+   "objective": 0.07764280959077907,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "random_local": {
+   "objective": 0.022930011845432974,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.022930011845432974,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "textbook": {
+   "objective": 0.07764280959077885,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "vector_match": {
+   "objective": 0.022930011845428977,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.24
+  }
+ },
+ "twod-hbn-wse2-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 438.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.42
+  },
+  "first_fit": {
+   "objective": 467.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.32
+  },
+  "random_local": {
+   "objective": 438.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 438.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.85
+  },
+  "textbook": {
+   "objective": 467.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.18
+  },
+  "vector_match": {
+   "objective": 438.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1308.77
+  }
+ },
+ "twod-hbn-wse2-t17.5-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.02601148775220863,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.31
+  },
+  "first_fit": {
+   "objective": 0.1579578065186107,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "random_local": {
+   "objective": 0.026011487752208406,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.02601148775220885,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.14
+  },
+  "textbook": {
+   "objective": 0.04582808944664629,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 0.026011487752198637,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.82
+  }
+ },
+ "twod-mos2-graphene-t10-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 547.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.89
+  },
+  "first_fit": {
+   "objective": 647.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.27
+  },
+  "random_local": {
+   "objective": 547.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 547.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.6
+  },
+  "textbook": {
+   "objective": 647.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "vector_match": {
+   "objective": 547.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.44
+  }
+ },
+ "twod-mos2-graphene-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 302.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.85
+  },
+  "first_fit": {
+   "objective": 575.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.22
+  },
+  "random_local": {
+   "objective": 302.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 302.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.5
+  },
+  "textbook": {
+   "objective": 575.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.17
+  },
+  "vector_match": {
+   "objective": 302.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1501.37
+  }
+ },
+ "twod-mos2-graphene-t27-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.01983651310770984,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.17
+  },
+  "first_fit": {
+   "objective": 0.05862830429602739,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.07
+  },
+  "random_local": {
+   "objective": 0.019836513107708953,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.01983651310770984,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "textbook": {
+   "objective": 0.03521028997902631,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 0.019836513107702736,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 7.75
+  }
+ },
+ "twod-mos2-phos-mos2-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 662.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.11
+  },
+  "first_fit": {
+   "objective": 1204.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "random_local": {
+   "objective": 662.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 662.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.86
+  },
+  "textbook": {
+   "objective": 1204.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "vector_match": {
+   "objective": 662.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.56
+  }
+ },
+ "twod-mote2-graphene-t17.5-n150": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.02408366939122819,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "first_fit": {
+   "objective": 0.13313636853540411,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "random_local": {
+   "objective": 0.024083669391227858,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.024083669391227858,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "textbook": {
+   "objective": 0.08379536457688297,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.02408366939122386,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.81
+  }
+ },
+ "twod-phos-grap-phos-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 720.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 4.16
+  },
+  "first_fit": {
+   "objective": 1096.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.14
+  },
+  "random_local": {
+   "objective": 824.0,
+   "reward": 0.6788944599755996,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 720.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 2.13
+  },
+  "textbook": {
+   "objective": 1096.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.18
+  },
+  "vector_match": {
+   "objective": 720.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.12
+  }
+ },
+ "twod-phos-grap-phos-n1500": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.0008983077013895446,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 4.75
+  },
+  "first_fit": {
+   "objective": 0.14208716482738026,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "random_local": {
+   "objective": 0.0036216158318690406,
+   "reward": 0.20493504863942982,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 0.0008983077013944296,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.68
+  },
+  "textbook": {
+   "objective": 0.005187636264366802,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.08
+  },
+  "vector_match": {
+   "objective": 0.0008983077013848817,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 5.15
+  }
+ },
+ "twod-phosphorene-graphene-t10-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 418.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.54
+  },
+  "first_fit": {
+   "objective": 1662.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 418.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 418.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.37
+  },
+  "textbook": {
+   "objective": 1662.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 418.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1501.18
+  }
+ },
+ "twod-phosphorene-graphene-t5-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 256.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.43
+  },
+  "first_fit": {
+   "objective": 2290.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "random_local": {
+   "objective": 256.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 256.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.37
+  },
+  "textbook": {
+   "objective": 2290.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 256.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.67
+  }
+ },
+ "twod-phosphorene-hbn-split-t15-n400": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.00494557760889669,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.11
+  },
+  "first_fit": {
+   "objective": 0.05145941857291603,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "random_local": {
+   "objective": 0.00494557760889669,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 0.00494557760889669,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.14
+  },
+  "textbook": {
+   "objective": 0.02273282994933923,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.004945577608895135,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 2.76
+  }
+ },
+ "twod-phosphorene-hbn-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 362.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.45
+  },
+  "first_fit": {
+   "objective": 2048.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.06
+  },
+  "random_local": {
+   "objective": 362.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 362.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.39
+  },
+  "textbook": {
+   "objective": 2048.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "vector_match": {
+   "objective": 362.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.88
+  }
+ },
+ "twod-phosphorene-hbn-t22-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 196.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.37
+  },
+  "first_fit": {
+   "objective": 1036.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "random_local": {
+   "objective": 196.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 196.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.3
+  },
+  "textbook": {
+   "objective": 1036.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 196.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.35
+  }
+ },
+ "twod-phosphorene-mos2-split-t0-n600": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.004378039133132505,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.19
+  },
+  "first_fit": {
+   "objective": 0.11812462696071169,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "random_local": {
+   "objective": 0.004378039133132505,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 0.004378039133132505,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.17
+  },
+  "textbook": {
+   "objective": 0.013143905652024168,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.004378039133130063,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 4.4
+  }
+ },
+ "twod-phosphorene-mos2-t30-e0.005": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 1174.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.0
+  },
+  "first_fit": {
+   "objective": 2708.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 1174.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 1174.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.7
+  },
+  "textbook": {
+   "objective": 2708.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 1174.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 344.05
+  }
+ },
+ "twod-sns-graphene-split-t10-n400": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.003243942648206266,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.15
+  },
+  "first_fit": {
+   "objective": 0.034103947346921126,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "random_local": {
+   "objective": 0.003243942648206266,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.003243942648206266,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "textbook": {
+   "objective": 0.013623420484770055,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.01
+  },
+  "vector_match": {
+   "objective": 0.0032439426482044897,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.83
+  }
+ },
+ "twod-sns-graphene-t10-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 222.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.42
+  },
+  "first_fit": {
+   "objective": 1182.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 222.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 222.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.31
+  },
+  "textbook": {
+   "objective": 1182.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 222.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.9
+  }
+ },
+ "twod-sns-graphene-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 436.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.48
+  },
+  "first_fit": {
+   "objective": 2420.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "random_local": {
+   "objective": 436.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 436.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.36
+  },
+  "textbook": {
+   "objective": 2420.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.05
+  },
+  "vector_match": {
+   "objective": 436.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1502.7
+  }
+ },
+ "twod-ws2-mose2-t17.5-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.020400498395208633,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.18
+  },
+  "first_fit": {
+   "objective": 0.09893853226720428,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.09
+  },
+  "random_local": {
+   "objective": 0.020400498395207745,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.020400498395207745,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "textbook": {
+   "objective": 0.03383938931043007,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "vector_match": {
+   "objective": 0.02040049839520175,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.36
+  }
+ },
+ "twod-ws2-mose2-t27-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.02367798738272464,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.19
+  },
+  "first_fit": {
+   "objective": 0.12303362054200906,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.11
+  },
+  "random_local": {
+   "objective": 0.02367798738272464,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.02367798738272464,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.13
+  },
+  "textbook": {
+   "objective": 0.03383938931043029,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.04
+  },
+  "vector_match": {
+   "objective": 0.02367798738272109,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.94
+  }
+ },
+ "twod-wse2-graphene-t15-e0.01": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 465.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.88
+  },
+  "first_fit": {
+   "objective": 599.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.22
+  },
+  "random_local": {
+   "objective": 465.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 465.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.6
+  },
+  "textbook": {
+   "objective": 599.0,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.1
+  },
+  "vector_match": {
+   "objective": 465.0,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1501.47
+  }
+ },
+ "twod-wse2-mos2-t17.5-n300": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.024194800603792643,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.17
+  },
+  "first_fit": {
+   "objective": 0.1880570545482252,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.07
+  },
+  "random_local": {
+   "objective": 0.024194800603792088,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 300.01
+  },
+  "rounding_all": {
+   "objective": 0.024194800603792088,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 0.11
+  },
+  "textbook": {
+   "objective": 0.03687930437177056,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "vector_match": {
+   "objective": 0.024194800603784428,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.83
+  }
+ },
+ "twod-wse2-phos-mos2-n1500": {
+  "exhaustive": {
+   "in_budget": true,
+   "objective": 0.017475300670099614,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1.47
+  },
+  "first_fit": {
+   "objective": 0.16396110881210557,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.03
+  },
+  "random_local": {
+   "objective": 0.02253730329693293,
+   "reward": 0.6567881830205107,
+   "valid": true,
+   "wall_s": 300.0
+  },
+  "rounding_all": {
+   "objective": 0.02253730329693293,
+   "reward": 0.6567881830205107,
+   "valid": true,
+   "wall_s": 0.48
+  },
+  "textbook": {
+   "objective": 0.03667052321378883,
+   "reward": 0.0,
+   "valid": true,
+   "wall_s": 0.02
+  },
+  "vector_match": {
+   "objective": 0.01747530067009695,
+   "reward": 1.0,
+   "valid": true,
+   "wall_s": 1500.69
+  }
+ }
+}

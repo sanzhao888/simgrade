@@ -1,0 +1,386 @@
+{
+ "best": {
+  "objective": 0.00035621788624817796,
+  "matrices": [
+   [
+    [
+     355,
+     55
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   [
+    [
+     266,
+     42
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     355,
+     55
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  ],
+  "eval": {
+   "strain": 0.00035621788624817796,
+   "n_atoms": 4004,
+   "atoms_per_layer": [
+    1470,
+    1064,
+    1470
+   ],
+   "twists_deg": [
+    0.8398466824457212,
+    -0.8398466824457212
+   ],
+   "theta_vs_reference_deg": [
+    -0.8398466824457212,
+    0.0,
+    -0.8398466824457212
+   ],
+   "strain_per_layer": [
+    {
+     "principal": [
+      1.9787519416114563e-05,
+      -0.00035621788624817796
+     ],
+     "tensor": [
+      [
+       -4.8156158882983746e-05,
+       0.00014467496984742981
+      ],
+      [
+       0.00014467496984742981,
+       -0.00028827420794907965
+      ]
+     ]
+    },
+    {
+     "principal": [
+      0.0,
+      0.0
+     ],
+     "tensor": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "principal": [
+      1.9787519416114563e-05,
+      -0.00035621788624817796
+     ],
+     "tensor": [
+      [
+       -4.8156158882983746e-05,
+       0.00014467496984742981
+      ],
+      [
+       0.00014467496984742981,
+       -0.00028827420794907965
+      ]
+     ]
+    }
+   ],
+   "area_A2": 3863.2537983199995,
+   "dets": [
+    735,
+    266,
+    735
+   ],
+   "cell_shape": {
+    "short_A": 53.349090168436845,
+    "long_A": 73.46315492115751,
+    "aspect": 1.3770273249124845
+   }
+  }
+ },
+ "ties": [
+  [
+   [
+    [
+     355,
+     55
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   [
+    [
+     266,
+     42
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     355,
+     55
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     361,
+     303
+    ],
+    [
+     -6,
+     -3
+    ]
+   ],
+   [
+    [
+     266,
+     224
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     361,
+     303
+    ],
+    [
+     -6,
+     -3
+    ]
+   ]
+  ]
+ ],
+ "stats": {
+  "index_bound_initial": 403,
+  "hnf_cells_bounded": 76329,
+  "col1_hits": 238,
+  "pairs_screened": 751919,
+  "candidates_exact": 19,
+  "improvements": [
+   {
+    "t": 0.011,
+    "objective": 0.007934824279891117,
+    "n_atoms": 3872,
+    "hnf": [
+     17,
+     4,
+     15
+    ]
+   },
+   {
+    "t": 0.012,
+    "objective": 0.007121049501356835,
+    "n_atoms": 3872,
+    "hnf": [
+     17,
+     7,
+     15
+    ]
+   },
+   {
+    "t": 0.013,
+    "objective": 0.00660628125835383,
+    "n_atoms": 4124,
+    "hnf": [
+     17,
+     4,
+     16
+    ]
+   },
+   {
+    "t": 0.013,
+    "objective": 0.005590655161502367,
+    "n_atoms": 4124,
+    "hnf": [
+     17,
+     7,
+     16
+    ]
+   },
+   {
+    "t": 0.014,
+    "objective": 0.005284506007203205,
+    "n_atoms": 4376,
+    "hnf": [
+     17,
+     7,
+     17
+    ]
+   },
+   {
+    "t": 0.015,
+    "objective": 0.005230950639126042,
+    "n_atoms": 4628,
+    "hnf": [
+     17,
+     7,
+     18
+    ]
+   },
+   {
+    "t": 0.016,
+    "objective": 0.005210821533396026,
+    "n_atoms": 4880,
+    "hnf": [
+     17,
+     7,
+     19
+    ]
+   },
+   {
+    "t": 0.017,
+    "objective": 0.005200469998714263,
+    "n_atoms": 5132,
+    "hnf": [
+     17,
+     7,
+     20
+    ]
+   },
+   {
+    "t": 0.018,
+    "objective": 0.005194233886794075,
+    "n_atoms": 5384,
+    "hnf": [
+     17,
+     7,
+     21
+    ]
+   },
+   {
+    "t": 0.019,
+    "objective": 0.005190101646515788,
+    "n_atoms": 5636,
+    "hnf": [
+     17,
+     7,
+     22
+    ]
+   },
+   {
+    "t": 0.021,
+    "objective": 0.00518718344202751,
+    "n_atoms": 5888,
+    "hnf": [
+     17,
+     7,
+     23
+    ]
+   },
+   {
+    "t": 0.03,
+    "objective": 0.004962599818131519,
+    "n_atoms": 4844,
+    "hnf": [
+     20,
+     10,
+     16
+    ]
+   },
+   {
+    "t": 0.031,
+    "objective": 0.004741703700646638,
+    "n_atoms": 5140,
+    "hnf": [
+     20,
+     4,
+     17
+    ]
+   },
+   {
+    "t": 0.031,
+    "objective": 0.003922850638783504,
+    "n_atoms": 5140,
+    "hnf": [
+     20,
+     7,
+     17
+    ]
+   },
+   {
+    "t": 0.032,
+    "objective": 0.003185747317806742,
+    "n_atoms": 5140,
+    "hnf": [
+     20,
+     10,
+     17
+    ]
+   },
+   {
+    "t": 0.033,
+    "objective": 0.0030062530062529014,
+    "n_atoms": 5436,
+    "hnf": [
+     20,
+     10,
+     18
+    ]
+   },
+   {
+    "t": 0.09,
+    "objective": 0.0012293830587577492,
+    "n_atoms": 3252,
+    "hnf": [
+     36,
+     11,
+     6
+    ]
+   },
+   {
+    "t": 0.345,
+    "objective": 0.0005708393017643809,
+    "n_atoms": 4832,
+    "hnf": [
+     107,
+     45,
+     3
+    ]
+   },
+   {
+    "t": 1.962,
+    "objective": 0.00035621788624817796,
+    "n_atoms": 4004,
+    "hnf": [
+     266,
+     42,
+     1
+    ]
+   }
+  ],
+  "index_bound_final": 398,
+  "n_ties_screened": 2,
+  "wall_s": 5.777
+ },
+ "complete": true,
+ "proof": "Why the search is finite and complete (recorded with every result as `proof`):\n\n1. Basis freedom. Replacing every M_i by M_i G with the same G in SL(2, Z) changes no scored\n   quantity: F_i = S_r G (S_i G)^-1 = S_r S_i^-1, and det(M_i G) = det(M_i). So the reference\n   layer's matrix can be taken in column Hermite normal form M_r = [[a, b], [0, d]], a, d >= 1,\n   0 <= b < a (every full-rank sublattice of Z^2 has exactly one such basis). Its columns are\n   a*a1 and b*a1 + d*a2 of the reference lattice.\n2. Index bound. det F_i = area(S_r) / area(S_i) = s1*s2 <= hi^2, where hi bounds the principal\n   stretches allowed by the strain bound, so det M_i >= ceil(a*d * Omega_r / (Omega_i * hi^2)) and\n   N >= LB(a*d) = n_r*a*d + sum_i n_i * ceil(a*d * Omega_r / (Omega_i * hi^2)), increasing in a*d.\n   Every a*d with LB(a*d) > N_cap (or > the incumbent atom count) is excluded.\n3. Column bound. Column k of S_i is F_i^-1 times column k of S_r. With singular values of F_i in\n   [lo, hi], |s_i,k| lies in [|s_r,k| / hi, |s_r,k| / lo], and its direction differs from that of\n   R(-theta_i) s_r,k by at most asin((hi - lo)/(hi + lo)) (largest angle a symmetric matrix with\n   eigenvalue ratio hi/lo can turn a vector). theta_i lies in a known union of intervals (the twist\n   windows summed along the stack, modulo the stacking periods). So each column of M_i is one of the\n   finitely many lattice vectors of layer i in an annular sector, all of which are enumerated.\n5. Sector replicates. theta_i is allowed modulo g, so the sector is searched at theta_c + m g for\n   each m. If (m - m') g is a rotation Q of layer i's lattice (60 deg hexagonal, 180 deg\n   rectangular) and a multiple of the stacking period of each adjacent pair containing layer i,\n   then M_i -> P_Q M_i (P_Q the integer matrix of Q) maps the solutions of sector m onto those of\n   sector m' with the same strain (Q is orthogonal), the same atom count and the same reduced\n   twists, so only one sector per equivalence class is searched.\n4. For min_strain the strain bound is the incumbent (initially the naive baseline), so a cell\n   better than the incumbent cannot be missed. For min_atoms the strain bound is the cap.\nCandidates pass the screen with a relative slack of 1e-7; the decision on each one is made by the\ngrader's own code (twodv.metric)."
+}

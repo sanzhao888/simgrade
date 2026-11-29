@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-10-13T21:54:24+03:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Mo Se2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1528933","3.292","","3.292","","19.392","","90","","90","","120","","182.001","","","","","","","","","","","","","2","R 3 m :H","R 3 -2""","160","","","","- Mo Se2 -","- Mo Se2 -","- Mo3 Se6 -","3","0.166667","","Towle, L.C.; Oberbeck, V.; Stajdohar, R.E.; Brown, B.E.","Molybdenum Diselenide: Rhombohedral High Pressure - High Temperature Polymorph","Science","1966","154","","895","896","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"2310945","3.288","","3.288","","12.9","","90","","90","","120","","120.777","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","","","- Mo Se2 -","- Mo Se2 -","- Mo2 Se4 -","2","0.0833333","","James, P.B.; Lavik, M.T.","The crystal structure of Mo Se2","Acta Crystallographica (1,1948-23,1967)","1963","16","","1183","1183","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

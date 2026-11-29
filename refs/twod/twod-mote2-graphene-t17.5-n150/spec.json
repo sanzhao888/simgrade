@@ -1,0 +1,34 @@
+{
+ "family": "twod",
+ "id": "twod-mote2-graphene-t17.5-n150",
+ "layers": [
+  {
+   "a": 3.519,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoTe2",
+   "rot_order": 3,
+   "source": "2H-MoTe2, Puotinen & Newnham, Acta Cryst. (1961); COD 2310465"
+  },
+  {
+   "a": 2.464,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "graphene",
+   "rot_order": 6,
+   "source": "graphite, Trucano & Chen, Nature (1975), doi:10.1038/258136a0; COD 9011577"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 150,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   17.0,
+   18.0
+  ]
+ ]
+}

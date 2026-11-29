@@ -1,0 +1,35 @@
+{
+ "family": "twod",
+ "id": "twod-gese-mos2-t15-e0.01",
+ "layers": [
+  {
+   "a": 3.8355,
+   "atoms_per_cell": 4,
+   "b": 4.3954,
+   "lattice": "rectangular",
+   "name": "GeSe",
+   "rot_order": 1,
+   "source": "GeSe, Murgatroyd et al., Chem. Mater. (2020), doi:10.1021/acs.chemmater.0c00453; COD 4003515"
+  },
+  {
+   "a": 3.161,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoS2",
+   "rot_order": 3,
+   "source": "2H-MoS2, Schonfeld, Huang & Moss, Acta Cryst. B (1983), doi:10.1107/S0108768183002645; COD 9007660"
+  }
+ ],
+ "max_atoms": 3000,
+ "max_strain": 0.01,
+ "objective": "min_atoms",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   14.5,
+   15.5
+  ]
+ ],
+ "max_aspect": 4.0
+}

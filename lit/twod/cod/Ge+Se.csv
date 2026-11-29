@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-10-13T21:54:30+03:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ge Se -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1528768","4.38","","3.82","","10.79","","90","","90","","90","","180.534","","","","","","","","","","","","","2","P c m n","-P 2n 2ac","62","","","","- Ge Se -","- Ge Se -","- Ge4 Se4 -","4","0.5","","Okazaki, A.","The crystal structure of germanium selenide = Ge Se","Journal of the Physical Society of Japan","1958","13","","1151","1155","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"4003515","10.833","0.002","3.8355","0.0007","4.3954","0.0009","90","","90","","90","","182.63","0.06","250.72","","250.72","","","","","","","","","2","P n m a","-P 2ac 2n","62","","","","- Ge Se -","- Ge Se -","- Ge4 Se4 -","4","0.5","","Murgatroyd, Philip A. E.; Smiles, Matthew J.; Savory, Christopher N.; Shalvey, Thomas P.; Swallow, Jack E. N.; Fleck, Nicole; Robertson, Craig M.; Jäckel, Frank; Alaria, Jonathan; Major, Jonathan D.; Scanlon, David O.; Veal, Tim D.","GeSe: Optical Spectroscopy and Theoretical Study of a van der Waals Solar Absorber","Chemistry of Materials","2020","","","","","10.1021/acs.chemmater.0c00453","","","0.71073","MoKα","","0.0652","0.0578","","","0.193","0.2015","","","","","","1.224","","","","has coordinates","249629","2020-10-21","18:00:00",""
+"9008783","4.4","","10.82","","3.85","","90","","90","","90","","183.291","","","","","","","","","","","","","2","P b n m","-P 2c 2ab","62","","","","- Ge Se -","- Ge Se -","- Ge4 Se4 -","4","0.5","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:56:00",""

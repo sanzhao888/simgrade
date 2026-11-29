@@ -1,0 +1,35 @@
+{
+ "family": "twod",
+ "id": "twod-phosphorene-hbn-split-t15-n400",
+ "layers": [
+  {
+   "a": 3.3164,
+   "atoms_per_cell": 4,
+   "b": 4.3793,
+   "lattice": "rectangular",
+   "name": "phosphorene",
+   "rot_order": 2,
+   "source": "black P, Lange, Schmidt & Nilges, Inorg. Chem. (2007), doi:10.1021/ic062192q; COD 4307698"
+  },
+  {
+   "a": 2.50399,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "hBN",
+   "rot_order": 3,
+   "source": "h-BN, R. W. G. Wyckoff, Crystal Structures (1963); COD 9008997"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 400,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "split",
+ "twist_windows": [
+  [
+   14.5,
+   15.5
+  ]
+ ]
+}

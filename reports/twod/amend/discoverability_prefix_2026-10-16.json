@@ -1,0 +1,18 @@
+{
+ "twod-hbn-wse2-t10-n150": {
+  "objective": null,
+  "pass": false,
+  "probe": "vector_match",
+  "reward": 0.0,
+  "t_best_s": null,
+  "wall_s": 0.46
+ },
+ "twod-hbn-wse2-t17.5-n300": {
+  "objective": null,
+  "pass": false,
+  "probe": "vector_match",
+  "reward": 0.0,
+  "t_best_s": null,
+  "wall_s": 4.15
+ }
+}

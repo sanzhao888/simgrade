@@ -1,0 +1,244 @@
+{
+ "best": {
+  "objective": 0.017475300670099614,
+  "matrices": [
+   [
+    [
+     85,
+     5
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   [
+    [
+     87,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     97,
+     6
+    ],
+    [
+     -9,
+     1
+    ]
+   ]
+  ],
+  "eval": {
+   "strain": 0.017475300670099614,
+   "n_atoms": 1206,
+   "atoms_per_layer": [
+    405,
+    348,
+    453
+   ],
+   "twists_deg": [
+    4.206985533690903,
+    4.8655737607519765
+   ],
+   "theta_vs_reference_deg": [
+    -4.206985533690903,
+    0.0,
+    4.8655737607519765
+   ],
+   "strain_per_layer": [
+    {
+     "principal": [
+      0.013563489572044451,
+      -0.010083998276139705
+     ],
+     "tensor": [
+      [
+       -0.008929495162610102,
+       0.005095902364520774
+      ],
+      [
+       0.005095902364520774,
+       0.012408986458515292
+      ]
+     ]
+    },
+    {
+     "principal": [
+      0.0,
+      0.0
+     ],
+     "tensor": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "principal": [
+      -0.015783120863636535,
+      -0.017475300670099614
+     ],
+     "tensor": [
+      [
+       -0.016704401380953304,
+       -0.00084274224760824
+      ],
+      [
+       -0.00084274224760824,
+       -0.016554020152783067
+      ]
+     ]
+    }
+   ],
+   "area_A2": 1263.5454152399998,
+   "dets": [
+    135,
+    87,
+    151
+   ],
+   "cell_shape": {
+    "short_A": 20.374606525035027,
+    "long_A": 62.112214617416434,
+    "aspect": 3.0485111229557673
+   }
+  }
+ },
+ "ties": [
+  [
+   [
+    [
+     85,
+     5
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   [
+    [
+     87,
+     6
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     97,
+     6
+    ],
+    [
+     -9,
+     1
+    ]
+   ]
+  ]
+ ],
+ "stats": {
+  "index_bound_initial": 114,
+  "hnf_cells_bounded": 9199,
+  "col1_hits": 101,
+  "pairs_screened": 1960731,
+  "candidates_exact": 8,
+  "improvements": [
+   {
+    "t": 0.006,
+    "objective": 0.036311484357111734,
+    "n_atoms": 1219,
+    "hnf": [
+     11,
+     6,
+     8
+    ]
+   },
+   {
+    "t": 0.006,
+    "objective": 0.03629273058436078,
+    "n_atoms": 1368,
+    "hnf": [
+     11,
+     10,
+     9
+    ]
+   },
+   {
+    "t": 0.011,
+    "objective": 0.03412366214711482,
+    "n_atoms": 1488,
+    "hnf": [
+     12,
+     0,
+     9
+    ]
+   },
+   {
+    "t": 0.012,
+    "objective": 0.03356157043431185,
+    "n_atoms": 1488,
+    "hnf": [
+     12,
+     11,
+     9
+    ]
+   },
+   {
+    "t": 0.043,
+    "objective": 0.02253730329693293,
+    "n_atoms": 1496,
+    "hnf": [
+     22,
+     15,
+     5
+    ]
+   },
+   {
+    "t": 0.115,
+    "objective": 0.020397747998033067,
+    "n_atoms": 718,
+    "hnf": [
+     52,
+     6,
+     1
+    ]
+   },
+   {
+    "t": 0.119,
+    "objective": 0.01892768643988718,
+    "n_atoms": 731,
+    "hnf": [
+     53,
+     6,
+     1
+    ]
+   },
+   {
+    "t": 0.325,
+    "objective": 0.017475300670099614,
+    "n_atoms": 1206,
+    "hnf": [
+     87,
+     6,
+     1
+    ]
+   }
+  ],
+  "index_bound_final": 111,
+  "n_ties_screened": 1,
+  "wall_s": 0.817
+ },
+ "complete": true,
+ "proof": "Why the search is finite and complete (recorded with every result as `proof`):\n\n1. Basis freedom. Replacing every M_i by M_i G with the same G in SL(2, Z) changes no scored\n   quantity: F_i = S_r G (S_i G)^-1 = S_r S_i^-1, and det(M_i G) = det(M_i). So the reference\n   layer's matrix can be taken in column Hermite normal form M_r = [[a, b], [0, d]], a, d >= 1,\n   0 <= b < a (every full-rank sublattice of Z^2 has exactly one such basis). Its columns are\n   a*a1 and b*a1 + d*a2 of the reference lattice.\n2. Index bound. det F_i = area(S_r) / area(S_i) = s1*s2 <= hi^2, where hi bounds the principal\n   stretches allowed by the strain bound, so det M_i >= ceil(a*d * Omega_r / (Omega_i * hi^2)) and\n   N >= LB(a*d) = n_r*a*d + sum_i n_i * ceil(a*d * Omega_r / (Omega_i * hi^2)), increasing in a*d.\n   Every a*d with LB(a*d) > N_cap (or > the incumbent atom count) is excluded.\n3. Column bound. Column k of S_i is F_i^-1 times column k of S_r. With singular values of F_i in\n   [lo, hi], |s_i,k| lies in [|s_r,k| / hi, |s_r,k| / lo], and its direction differs from that of\n   R(-theta_i) s_r,k by at most asin((hi - lo)/(hi + lo)) (largest angle a symmetric matrix with\n   eigenvalue ratio hi/lo can turn a vector). theta_i lies in a known union of intervals (the twist\n   windows summed along the stack, modulo the stacking periods). So each column of M_i is one of the\n   finitely many lattice vectors of layer i in an annular sector, all of which are enumerated.\n5. Sector replicates. theta_i is allowed modulo g, so the sector is searched at theta_c + m g for\n   each m. If (m - m') g is a rotation Q of layer i's lattice (60 deg hexagonal, 180 deg\n   rectangular) and a multiple of the stacking period of each adjacent pair containing layer i,\n   then M_i -> P_Q M_i (P_Q the integer matrix of Q) maps the solutions of sector m onto those of\n   sector m' with the same strain (Q is orthogonal), the same atom count and the same reduced\n   twists, so only one sector per equivalence class is searched.\n4. For min_strain the strain bound is the incumbent (initially the naive baseline), so a cell\n   better than the incumbent cannot be missed. For min_atoms the strain bound is the cap.\nCandidates pass the screen with a relative slack of 1e-7; the decision on each one is made by the\ngrader's own code (twodv.metric)."
+}

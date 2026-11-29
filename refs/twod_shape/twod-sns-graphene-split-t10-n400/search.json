@@ -1,0 +1,184 @@
+{
+ "best": {
+  "objective": 0.003243942648206266,
+  "matrices": [
+   [
+    [
+     30,
+     27
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     53,
+     47
+    ],
+    [
+     -10,
+     -7
+    ]
+   ]
+  ],
+  "eval": {
+   "strain": 0.003243942648206266,
+   "n_atoms": 318,
+   "atoms_per_layer": [
+    120,
+    198
+   ],
+   "twists_deg": [
+    10.027449737635077
+   ],
+   "theta_vs_reference_deg": [
+    0.0,
+    10.027449737635077
+   ],
+   "strain_per_layer": [
+    {
+     "principal": [
+      0.003243942648206266,
+      -0.0011762240851705963
+     ],
+     "tensor": [
+      [
+       0.002381937047690519,
+       -0.001751329444754281
+      ],
+      [
+       -0.001751329444754281,
+       -0.00031421848465496005
+      ]
+     ]
+    },
+    {
+     "principal": [
+      0.0011776092174951014,
+      -0.0032334535104627804
+     ],
+     "tensor": [
+      [
+       -0.002373223341538777,
+       0.0017477223154948643
+      ],
+      [
+       0.0017477223154948643,
+       0.00031737904857087607
+      ]
+     ]
+    }
+   ],
+   "area_A2": 518.38974,
+   "dets": [
+    30,
+    99
+   ],
+   "cell_shape": {
+    "short_A": 12.721991864484114,
+    "long_A": 40.79869553061716,
+    "aspect": 3.2069424320663624
+   }
+  }
+ },
+ "ties": [
+  [
+   [
+    [
+     30,
+     27
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     53,
+     47
+    ],
+    [
+     -10,
+     -7
+    ]
+   ]
+  ]
+ ],
+ "stats": {
+  "index_bound_initial": 39,
+  "hnf_cells_bounded": 894,
+  "col1_hits": 29,
+  "pairs_screened": 642,
+  "candidates_exact": 6,
+  "improvements": [
+   {
+    "t": 0.002,
+    "objective": 0.013623420484770055,
+    "n_atoms": 220,
+    "hnf": [
+     7,
+     0,
+     3
+    ]
+   },
+   {
+    "t": 0.006,
+    "objective": 0.012029817841833657,
+    "n_atoms": 348,
+    "hnf": [
+     11,
+     0,
+     3
+    ]
+   },
+   {
+    "t": 0.008,
+    "objective": 0.01110401302924724,
+    "n_atoms": 274,
+    "hnf": [
+     13,
+     3,
+     2
+    ]
+   },
+   {
+    "t": 0.01,
+    "objective": 0.008715247674138338,
+    "n_atoms": 314,
+    "hnf": [
+     15,
+     6,
+     2
+    ]
+   },
+   {
+    "t": 0.015,
+    "objective": 0.004064490947196742,
+    "n_atoms": 222,
+    "hnf": [
+     21,
+     18,
+     1
+    ]
+   },
+   {
+    "t": 0.019,
+    "objective": 0.003243942648206266,
+    "n_atoms": 318,
+    "hnf": [
+     30,
+     27,
+     1
+    ]
+   }
+  ],
+  "index_bound_final": 38,
+  "n_ties_screened": 1,
+  "wall_s": 0.022
+ },
+ "complete": true,
+ "proof": "Why the search is finite and complete (recorded with every result as `proof`):\n\n1. Basis freedom. Replacing every M_i by M_i G with the same G in SL(2, Z) changes no scored\n   quantity: F_i = S_r G (S_i G)^-1 = S_r S_i^-1, and det(M_i G) = det(M_i). So the reference\n   layer's matrix can be taken in column Hermite normal form M_r = [[a, b], [0, d]], a, d >= 1,\n   0 <= b < a (every full-rank sublattice of Z^2 has exactly one such basis). Its columns are\n   a*a1 and b*a1 + d*a2 of the reference lattice.\n2. Index bound. det F_i = area(S_r) / area(S_i) = s1*s2 <= hi^2, where hi bounds the principal\n   stretches allowed by the strain bound, so det M_i >= ceil(a*d * Omega_r / (Omega_i * hi^2)) and\n   N >= LB(a*d) = n_r*a*d + sum_i n_i * ceil(a*d * Omega_r / (Omega_i * hi^2)), increasing in a*d.\n   Every a*d with LB(a*d) > N_cap (or > the incumbent atom count) is excluded.\n3. Column bound. Column k of S_i is F_i^-1 times column k of S_r. With singular values of F_i in\n   [lo, hi], |s_i,k| lies in [|s_r,k| / hi, |s_r,k| / lo], and its direction differs from that of\n   R(-theta_i) s_r,k by at most asin((hi - lo)/(hi + lo)) (largest angle a symmetric matrix with\n   eigenvalue ratio hi/lo can turn a vector). theta_i lies in a known union of intervals (the twist\n   windows summed along the stack, modulo the stacking periods). So each column of M_i is one of the\n   finitely many lattice vectors of layer i in an annular sector, all of which are enumerated.\n5. Sector replicates. theta_i is allowed modulo g, so the sector is searched at theta_c + m g for\n   each m. If (m - m') g is a rotation Q of layer i's lattice (60 deg hexagonal, 180 deg\n   rectangular) and a multiple of the stacking period of each adjacent pair containing layer i,\n   then M_i -> P_Q M_i (P_Q the integer matrix of Q) maps the solutions of sector m onto those of\n   sector m' with the same strain (Q is orthogonal), the same atom count and the same reduced\n   twists, so only one sector per equivalence class is searched.\n4. For min_strain the strain bound is the incumbent (initially the naive baseline), so a cell\n   better than the incumbent cannot be missed. For min_atoms the strain bound is the cap.\nCandidates pass the screen with a relative slack of 1e-7; the decision on each one is made by the\ngrader's own code (twodv.metric)."
+}

@@ -1,0 +1,34 @@
+{
+ "family": "twod",
+ "id": "twod-hbn-wse2-t17.5-n300",
+ "layers": [
+  {
+   "a": 2.50399,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "hBN",
+   "rot_order": 3,
+   "source": "h-BN, R. W. G. Wyckoff, Crystal Structures (1963); COD 9008997"
+  },
+  {
+   "a": 3.282,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "WSe2",
+   "rot_order": 3,
+   "source": "2H-WSe2, Schutte, de Boer & Jellinek, J. Solid State Chem. (1987); COD 9012193"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 300,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   17.0,
+   18.0
+  ]
+ ]
+}

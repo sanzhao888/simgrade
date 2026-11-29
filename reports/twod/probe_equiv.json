@@ -1,0 +1,710 @@
+{
+ "generated": "2026-10-16T11:33:31Z",
+ "budget_s": 600,
+ "rows": [
+  {
+   "id": "twod-bp-gr-t00-n500",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.017878519114749025,
+    "wall_s": 601.1,
+    "t_best_s": 43.61
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.017878519114748026,
+    "wall_s": 140.58,
+    "t_best_s": 96.9
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-bp-mos2-t00-n600",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.00481407847952986,
+    "wall_s": 85.68,
+    "t_best_s": 46.15
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.00481407847952986,
+    "wall_s": 4.08,
+    "t_best_s": 2.38
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-gese-mos2-split-t15-n400",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.007265321404980263,
+    "wall_s": 74.94,
+    "t_best_s": 32.77
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.007265321404980263,
+    "wall_s": 3.01,
+    "t_best_s": 1.52
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-gese-mos2-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 511.0,
+    "wall_s": 600.22,
+    "t_best_s": 0.27
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 511.0,
+    "wall_s": 600.14,
+    "t_best_s": 0.04
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-gese-mos2-t22-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 832.0,
+    "wall_s": 600.13,
+    "t_best_s": 0.49
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 832.0,
+    "wall_s": 600.08,
+    "t_best_s": 0.04
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hard-grap-phos-grap-t0-n6000",
+   "efd18d7": {
+    "reward": 0.0,
+    "objective": 0.02948204943273347,
+    "wall_s": 3405.38,
+    "t_best_s": 2657.31
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.00035621788624917716,
+    "wall_s": 603.57,
+    "t_best_s": 398.22
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hard-hbn-mos2-phos-t10-n4000",
+   "efd18d7": {
+    "reward": 0.19602660906589506,
+    "objective": 0.010756728676928118,
+    "wall_s": 636.03,
+    "t_best_s": 554.98
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.003354550167240733,
+    "wall_s": 600.03,
+    "t_best_s": 285.03
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hard-sns-grap-hbn-t5-n4000",
+   "efd18d7": {
+    "reward": 0.39208310714044625,
+    "objective": 0.010235157778569759,
+    "wall_s": 918.78,
+    "t_best_s": 893.7
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.00400174122133623,
+    "wall_s": 600.08,
+    "t_best_s": 517.35
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-gr-bp-n600",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.010940789085646774,
+    "wall_s": 600.85,
+    "t_best_s": 52.15
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.010940789085641445,
+    "wall_s": 76.2,
+    "t_best_s": 35.64
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-graphene-split-t13.9-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.009181019167571858,
+    "wall_s": 42.08,
+    "t_best_s": 30.29
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.009181019167571858,
+    "wall_s": 2.3,
+    "t_best_s": 1.78
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-graphene-t10-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 244.0,
+    "wall_s": 600.06,
+    "t_best_s": 5.15
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 244.0,
+    "wall_s": 600.06,
+    "t_best_s": 0.23
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-graphene-t13.9-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.018446329448098986,
+    "wall_s": 46.15,
+    "t_best_s": 34.94
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.018446329448098986,
+    "wall_s": 2.31,
+    "t_best_s": 1.75
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-graphene-t22-e0.005",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 1158.0,
+    "wall_s": 600.26,
+    "t_best_s": 16.93
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 1158.0,
+    "wall_s": 600.15,
+    "t_best_s": 0.51
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-graphene-t27-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.018728140055463527,
+    "wall_s": 43.37,
+    "t_best_s": 21.02
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.018728140055463527,
+    "wall_s": 1.71,
+    "t_best_s": 0.89
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-mos2-phos-n1500",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.010470495356330378,
+    "wall_s": 601.52,
+    "t_best_s": 359.02
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.010470495356326714,
+    "wall_s": 600.06,
+    "t_best_s": 413.43
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-mos2-t13.9-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.01709435494428413,
+    "wall_s": 53.33,
+    "t_best_s": 11.67
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.01709435494428413,
+    "wall_s": 2.17,
+    "t_best_s": 0.58
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-mos2-t27-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.012215686816047233,
+    "wall_s": 18.75,
+    "t_best_s": 13.9
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.012215686816047233,
+    "wall_s": 0.88,
+    "t_best_s": 0.69
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-wse2-split-t10-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.011400025630526223,
+    "wall_s": 8.92,
+    "t_best_s": 8.89
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.011400025630526223,
+    "wall_s": 0.52,
+    "t_best_s": 0.52
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-wse2-t10-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 644.0,
+    "wall_s": 600.2,
+    "t_best_s": 1.82
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 644.0,
+    "wall_s": 600.01,
+    "t_best_s": 0.14
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-wse2-t10-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.022930011845428977,
+    "wall_s": 5.67,
+    "t_best_s": 5.66
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.022930011845428977,
+    "wall_s": 0.38,
+    "t_best_s": 0.38
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-wse2-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 438.0,
+    "wall_s": 600.14,
+    "t_best_s": 0.18
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 438.0,
+    "wall_s": 600.05,
+    "t_best_s": 0.05
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-hbn-wse2-t17.5-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.026011487752198637,
+    "wall_s": 92.4,
+    "t_best_s": 20.02
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.026011487752198637,
+    "wall_s": 3.96,
+    "t_best_s": 0.99
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-mos2-graphene-t10-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 547.0,
+    "wall_s": 600.79,
+    "t_best_s": 3.57
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 547.0,
+    "wall_s": 600.04,
+    "t_best_s": 0.22
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-mos2-graphene-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 302.0,
+    "wall_s": 600.42,
+    "t_best_s": 3.49
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 302.0,
+    "wall_s": 600.09,
+    "t_best_s": 0.17
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-mos2-graphene-t27-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.019836513107702736,
+    "wall_s": 356.29,
+    "t_best_s": 94.4
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.019836513107702736,
+    "wall_s": 14.42,
+    "t_best_s": 4.28
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-mos2-phos-mos2-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 662.0,
+    "wall_s": 604.08,
+    "t_best_s": 24.77
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 662.0,
+    "wall_s": 600.11,
+    "t_best_s": 0.09
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-mote2-graphene-t17.5-n150",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.02408366939122386,
+    "wall_s": 36.13,
+    "t_best_s": 23.59
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.02408366939122386,
+    "wall_s": 1.71,
+    "t_best_s": 1.13
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phos-grap-phos-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 720.0,
+    "wall_s": 602.53,
+    "t_best_s": 127.82
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 720.0,
+    "wall_s": 600.09,
+    "t_best_s": 0.55
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phos-grap-phos-n1500",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.0008983077013893226,
+    "wall_s": 600.01,
+    "t_best_s": 443.14
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.0008983077013848817,
+    "wall_s": 9.76,
+    "t_best_s": 6.45
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-graphene-t10-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 418.0,
+    "wall_s": 601.29,
+    "t_best_s": 6.69
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 418.0,
+    "wall_s": 600.14,
+    "t_best_s": 0.24
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-graphene-t5-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 256.0,
+    "wall_s": 600.31,
+    "t_best_s": 0.07
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 256.0,
+    "wall_s": 600.11,
+    "t_best_s": 0.07
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-hbn-split-t15-n400",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.004945577608895135,
+    "wall_s": 159.11,
+    "t_best_s": 65.38
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.004945577608895135,
+    "wall_s": 7.18,
+    "t_best_s": 3.11
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-hbn-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 362.0,
+    "wall_s": 600.55,
+    "t_best_s": 5.64
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 362.0,
+    "wall_s": 600.2,
+    "t_best_s": 0.23
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-hbn-t22-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 196.0,
+    "wall_s": 601.1,
+    "t_best_s": 3.07
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 196.0,
+    "wall_s": 600.04,
+    "t_best_s": 0.2
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-mos2-split-t0-n600",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.004378039133130063,
+    "wall_s": 309.35,
+    "t_best_s": 60.11
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.004378039133130063,
+    "wall_s": 11.01,
+    "t_best_s": 2.7
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-phosphorene-mos2-t30-e0.005",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 1174.0,
+    "wall_s": 600.24,
+    "t_best_s": 1.38
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 1174.0,
+    "wall_s": 600.03,
+    "t_best_s": 0.08
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-sns-graphene-split-t10-n400",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.0032439426482044897,
+    "wall_s": 93.27,
+    "t_best_s": 64.02
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.0032439426482044897,
+    "wall_s": 3.64,
+    "t_best_s": 2.45
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-sns-graphene-t10-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 222.0,
+    "wall_s": 600.0,
+    "t_best_s": 0.04
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 222.0,
+    "wall_s": 600.01,
+    "t_best_s": 0.03
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-sns-graphene-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 436.0,
+    "wall_s": 600.78,
+    "t_best_s": 6.2
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 436.0,
+    "wall_s": 600.4,
+    "t_best_s": 0.28
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-ws2-mose2-t17.5-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.02040049839520175,
+    "wall_s": 55.44,
+    "t_best_s": 19.43
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.02040049839520175,
+    "wall_s": 1.88,
+    "t_best_s": 0.75
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-ws2-mose2-t27-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.02367798738272109,
+    "wall_s": 50.96,
+    "t_best_s": 32.14
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.02367798738272109,
+    "wall_s": 2.26,
+    "t_best_s": 1.48
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-wse2-graphene-t15-e0.01",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 465.0,
+    "wall_s": 602.1,
+    "t_best_s": 3.57
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 465.0,
+    "wall_s": 600.05,
+    "t_best_s": 0.25
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-wse2-mos2-t17.5-n300",
+   "efd18d7": {
+    "reward": 1.0,
+    "objective": 0.024194800603784428,
+    "wall_s": 67.63,
+    "t_best_s": 21.88
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.024194800603784428,
+    "wall_s": 3.9,
+    "t_best_s": 1.44
+   },
+   "ok": true
+  },
+  {
+   "id": "twod-wse2-phos-mos2-n1500",
+   "efd18d7": {
+    "reward": 0.8996227559337198,
+    "objective": 0.01882501512044521,
+    "wall_s": 607.04,
+    "t_best_s": 394.75
+   },
+   "vectorized": {
+    "reward": 1.0,
+    "objective": 0.01747530067009806,
+    "wall_s": 600.0,
+    "t_best_s": 113.57
+   },
+   "ok": true
+  }
+ ]
+}

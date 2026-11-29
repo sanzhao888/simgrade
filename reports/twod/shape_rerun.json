@@ -1,0 +1,6703 @@
+{
+ "twod-bp-gr-t00-n500": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.026132318937551524,
+   "new_shape": {
+    "aspect": 2.271869933551024,
+    "long_A": 9.9492,
+    "short_A": 4.3793
+   },
+   "old": 0.013623199393408836,
+   "old_shape": {
+    "aspect": 7.482822739516745,
+    "long_A": 74.4481,
+    "short_A": 9.9492
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 1.4616601503637567,
+  "id": "twod-bp-gr-t00-n500",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       47,
+       25
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       64,
+       33
+      ],
+      [
+       -2,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.017878519114749802,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       23,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       31,
+       2
+      ],
+      [
+       -1,
+       4
+      ]
+     ]
+    ],
+    "objective": 0.01963009159252871,
+    "reward": 0.7537660443205518,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.017878519114753244,
+   "new_shape": {
+    "aspect": 3.8860372469611595,
+    "long_A": 51.51010234594758,
+    "short_A": 13.255174634836026
+   },
+   "old": 0.010038232053108054,
+   "old_shape": {
+    "aspect": 7.050540720331083,
+    "long_A": 70.147239734718,
+    "short_A": 9.9492
+   }
+  },
+  "search_wall_s": 0.08,
+  "stats": {
+   "candidates_exact": 5,
+   "col1_hits": 46,
+   "hnf_cells_bounded": 1964,
+   "improvements": [
+    {
+     "hnf": [
+      3,
+      0,
+      1
+     ],
+     "n_atoms": 28,
+     "objective": 0.026132318937551524,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      16,
+      3,
+      3
+     ],
+     "n_atoms": 458,
+     "objective": 0.02448622338501738,
+     "t": 0.031
+    },
+    {
+     "hnf": [
+      22,
+      3,
+      2
+     ],
+     "n_atoms": 420,
+     "objective": 0.020374155384524806,
+     "t": 0.037
+    },
+    {
+     "hnf": [
+      23,
+      3,
+      2
+     ],
+     "n_atoms": 436,
+     "objective": 0.01963009159252871,
+     "t": 0.038
+    },
+    {
+     "hnf": [
+      47,
+      22,
+      1
+     ],
+     "n_atoms": 448,
+     "objective": 0.017878519114753244,
+     "t": 0.067
+    }
+   ],
+   "index_bound_final": 53,
+   "index_bound_initial": 54,
+   "n_ties_screened": 2,
+   "pairs_screened": 40961,
+   "shape_skipped": 77,
+   "wall_s": 0.081
+  }
+ },
+ "twod-bp-mos2-t00-n600": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.025778460704117157,
+   "new_shape": {
+    "aspect": 1.9689539424108875,
+    "long_A": 43.1132,
+    "short_A": 21.8965
+   },
+   "old": 0.025778460704117157,
+   "old_shape": {
+    "aspect": 1.9689539424108875,
+    "long_A": 43.1132,
+    "short_A": 21.8965
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 5.354806909298846,
+  "id": "twod-bp-mos2-t00-n600",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       54,
+       32
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       57,
+       33
+      ],
+      [
+       -1,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.00481407847953208,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       54,
+       32
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       57,
+       33
+      ],
+      [
+       -1,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.00481407847953208,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.004814078479534301,
+   "new_shape": {
+    "aspect": 1.499235509628284,
+    "long_A": 34.30107826235206,
+    "short_A": 22.879046048513462
+   },
+   "old": 0.004814078479534301,
+   "old_shape": {
+    "aspect": 1.499235509628284,
+    "long_A": 34.30107826235206,
+    "short_A": 22.879046048513462
+   }
+  },
+  "search_wall_s": 0.09,
+  "stats": {
+   "candidates_exact": 7,
+   "col1_hits": 54,
+   "hnf_cells_bounded": 2913,
+   "improvements": [
+    {
+     "hnf": [
+      13,
+      0,
+      5
+     ],
+     "n_atoms": 596,
+     "objective": 0.025778460704117157,
+     "t": 0.01
+    },
+    {
+     "hnf": [
+      37,
+      15,
+      1
+     ],
+     "n_atoms": 337,
+     "objective": 0.01905165184254387,
+     "t": 0.059
+    },
+    {
+     "hnf": [
+      40,
+      16,
+      1
+     ],
+     "n_atoms": 364,
+     "objective": 0.018228821661146588,
+     "t": 0.063
+    },
+    {
+     "hnf": [
+      42,
+      17,
+      1
+     ],
+     "n_atoms": 381,
+     "objective": 0.01190424417270286,
+     "t": 0.066
+    },
+    {
+     "hnf": [
+      47,
+      19,
+      1
+     ],
+     "n_atoms": 425,
+     "objective": 0.0065785455194291576,
+     "t": 0.072
+    },
+    {
+     "hnf": [
+      49,
+      20,
+      1
+     ],
+     "n_atoms": 442,
+     "objective": 0.005003486610895669,
+     "t": 0.073
+    },
+    {
+     "hnf": [
+      54,
+      22,
+      1
+     ],
+     "n_atoms": 486,
+     "objective": 0.004814078479534301,
+     "t": 0.08
+    }
+   ],
+   "index_bound_final": 66,
+   "index_bound_initial": 68,
+   "n_ties_screened": 2,
+   "pairs_screened": 10743,
+   "wall_s": 0.093
+  }
+ },
+ "twod-gese-mos2-split-t15-n400": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.017713072820995546,
+   "new_shape": {
+    "aspect": 1.6043697040803024,
+    "long_A": 30.7678,
+    "short_A": 19.177500000000002
+   },
+   "old": 0.01310523481907988,
+   "old_shape": {
+    "aspect": 4.965906226915222,
+    "long_A": 57.14020000000001,
+    "short_A": 11.5065
+   }
+  },
+  "baseline_wall_s": 0.01,
+  "gap_ratio": 2.438030175629833,
+  "id": "twod-gese-mos2-split-t15-n400",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       31,
+       4
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       42,
+       5
+      ],
+      [
+       -12,
+       0
+      ]
+     ]
+    ],
+    "objective": 0.007265321404982039,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       31,
+       4
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       42,
+       5
+      ],
+      [
+       -12,
+       0
+      ]
+     ]
+    ],
+    "objective": 0.007265321404982039,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.007265321404982039,
+   "new_shape": {
+    "aspect": 2.05830965968202,
+    "long_A": 32.84900392842986,
+    "short_A": 15.959213801437715
+   },
+   "old": 0.007265321404982039,
+   "old_shape": {
+    "aspect": 2.05830965968202,
+    "long_A": 32.84900392842986,
+    "short_A": 15.959213801437715
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 35,
+   "hnf_cells_bounded": 1148,
+   "improvements": [
+    {
+     "hnf": [
+      3,
+      1,
+      6
+     ],
+     "n_atoms": 177,
+     "objective": 0.011157979918936967,
+     "t": 0.002
+    },
+    {
+     "hnf": [
+      31,
+      4,
+      1
+     ],
+     "n_atoms": 304,
+     "objective": 0.007265321404982039,
+     "t": 0.022
+    }
+   ],
+   "index_bound_final": 41,
+   "index_bound_initial": 42,
+   "n_ties_screened": 1,
+   "pairs_screened": 2603,
+   "shape_skipped": 2,
+   "wall_s": 0.028
+  }
+ },
+ "twod-gese-mos2-t15-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2390.0,
+   "new_shape": {
+    "aspect": 2.291956720114718,
+    "long_A": 96.6988,
+    "short_A": 42.1905
+   },
+   "old": 2390.0,
+   "old_shape": {
+    "aspect": 2.291956720114718,
+    "long_A": 96.6988,
+    "short_A": 42.1905
+   }
+  },
+  "baseline_wall_s": 0.05,
+  "gap_ratio": 4.677103718199609,
+  "id": "twod-gese-mos2-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       52,
+       7
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       70,
+       9
+      ],
+      [
+       -19,
+       -1
+      ]
+     ]
+    ],
+    "objective": 511.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       52,
+       7
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       70,
+       9
+      ],
+      [
+       -19,
+       -1
+      ]
+     ]
+    ],
+    "objective": 511.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.5
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 511.0,
+   "new_shape": {
+    "aspect": 1.207421657224333,
+    "long_A": 32.84900392842985,
+    "short_A": 27.205909163451974
+   },
+   "old": 511.0,
+   "old_shape": {
+    "aspect": 1.207421657224333,
+    "long_A": 32.84900392842985,
+    "short_A": 27.205909163451974
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 33,
+   "hnf_cells_bounded": 1965,
+   "improvements": [
+    {
+     "hnf": [
+      11,
+      5,
+      7
+     ],
+     "n_atoms": 761,
+     "objective": 761.0,
+     "t": 0.003
+    },
+    {
+     "hnf": [
+      52,
+      7,
+      1
+     ],
+     "n_atoms": 511,
+     "objective": 511.0,
+     "t": 0.03
+    }
+   ],
+   "index_bound_final": 52,
+   "index_bound_initial": 245,
+   "n_ties_screened": 1,
+   "pairs_screened": 2412,
+   "wall_s": 0.03
+  }
+ },
+ "twod-gese-mos2-t22-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2685.0,
+   "new_shape": {
+    "aspect": 1.3751740320688308,
+    "long_A": 79.11720000000001,
+    "short_A": 57.5325
+   },
+   "old": 2244.0,
+   "old_shape": {
+    "aspect": 12.43478978022478,
+    "long_A": 218.6235,
+    "short_A": 17.5816
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 3.2271634615384617,
+  "id": "twod-gese-mos2-t22-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       85,
+       16
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       118,
+       22
+      ],
+      [
+       -45,
+       -7
+      ]
+     ]
+    ],
+    "objective": 832.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       85,
+       16
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       118,
+       22
+      ],
+      [
+       -45,
+       -7
+      ]
+     ]
+    ],
+    "objective": 832.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.6
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 832.0,
+   "new_shape": {
+    "aspect": 1.7058086525762364,
+    "long_A": 49.754816570961296,
+    "short_A": 29.167876769658747
+   },
+   "old": 521.0,
+   "old_shape": {
+    "aspect": 4.746665076652415,
+    "long_A": 65.18450700128065,
+    "short_A": 13.73269568183901
+   }
+  },
+  "search_wall_s": 0.08,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 67,
+   "hnf_cells_bounded": 4937,
+   "improvements": [
+    {
+     "hnf": [
+      13,
+      12,
+      7
+     ],
+     "n_atoms": 895,
+     "objective": 895.0,
+     "t": 0.011
+    },
+    {
+     "hnf": [
+      85,
+      16,
+      1
+     ],
+     "n_atoms": 832,
+     "objective": 832.0,
+     "t": 0.079
+    }
+   ],
+   "index_bound_final": 85,
+   "index_bound_initial": 275,
+   "n_ties_screened": 1,
+   "pairs_screened": 35774,
+   "shape_skipped": 4,
+   "wall_s": 0.079
+  }
+ },
+ "twod-hard-grap-phos-grap-t0-n6000": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.00814946533638572,
+   "new_shape": {
+    "aspect": 1.7865562942098803,
+    "long_A": 100.7239,
+    "short_A": 56.3788
+   },
+   "old": 0.00814946533638572,
+   "old_shape": {
+    "aspect": 1.7865562942098803,
+    "long_A": 100.7239,
+    "short_A": 56.3788
+   }
+  },
+  "baseline_wall_s": 0.11,
+  "gap_ratio": 22.877754461515064,
+  "id": "twod-hard-grap-phos-grap-t0-n6000",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       165,
+       93
+      ],
+      [
+       -2,
+       5
+      ]
+     ],
+     [
+      [
+       122,
+       71
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       165,
+       93
+      ],
+      [
+       -2,
+       5
+      ]
+     ]
+    ],
+    "objective": 0.0012197465905201543,
+    "reward": 0.6067760603944862,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       145,
+       81
+      ],
+      [
+       -2,
+       5
+      ]
+     ],
+     [
+      [
+       107,
+       62
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       145,
+       81
+      ],
+      [
+       -2,
+       5
+      ]
+     ]
+    ],
+    "objective": 0.0005708393017628266,
+    "reward": 0.8493481491357139,
+    "valid": true,
+    "wall_s": 3.5
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.00035621788624817796,
+   "new_shape": {
+    "aspect": 1.3770273249124845,
+    "long_A": 73.46315492115751,
+    "short_A": 53.349090168436845
+   },
+   "old": 0.00035621788624817796,
+   "old_shape": {
+    "aspect": 1.3770273249124845,
+    "long_A": 73.46315492115751,
+    "short_A": 53.349090168436845
+   }
+  },
+  "search_wall_s": 5.78,
+  "stats": {
+   "candidates_exact": 19,
+   "col1_hits": 238,
+   "hnf_cells_bounded": 76329,
+   "improvements": [
+    {
+     "hnf": [
+      17,
+      4,
+      15
+     ],
+     "n_atoms": 3872,
+     "objective": 0.007934824279891117,
+     "t": 0.011
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      15
+     ],
+     "n_atoms": 3872,
+     "objective": 0.007121049501356835,
+     "t": 0.012
+    },
+    {
+     "hnf": [
+      17,
+      4,
+      16
+     ],
+     "n_atoms": 4124,
+     "objective": 0.00660628125835383,
+     "t": 0.013
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      16
+     ],
+     "n_atoms": 4124,
+     "objective": 0.005590655161502367,
+     "t": 0.013
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      17
+     ],
+     "n_atoms": 4376,
+     "objective": 0.005284506007203205,
+     "t": 0.014
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      18
+     ],
+     "n_atoms": 4628,
+     "objective": 0.005230950639126042,
+     "t": 0.015
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      19
+     ],
+     "n_atoms": 4880,
+     "objective": 0.005210821533396026,
+     "t": 0.016
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      20
+     ],
+     "n_atoms": 5132,
+     "objective": 0.005200469998714263,
+     "t": 0.017
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      21
+     ],
+     "n_atoms": 5384,
+     "objective": 0.005194233886794075,
+     "t": 0.018
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      22
+     ],
+     "n_atoms": 5636,
+     "objective": 0.005190101646515788,
+     "t": 0.019
+    },
+    {
+     "hnf": [
+      17,
+      7,
+      23
+     ],
+     "n_atoms": 5888,
+     "objective": 0.00518718344202751,
+     "t": 0.021
+    },
+    {
+     "hnf": [
+      20,
+      10,
+      16
+     ],
+     "n_atoms": 4844,
+     "objective": 0.004962599818131519,
+     "t": 0.03
+    },
+    {
+     "hnf": [
+      20,
+      4,
+      17
+     ],
+     "n_atoms": 5140,
+     "objective": 0.004741703700646638,
+     "t": 0.031
+    },
+    {
+     "hnf": [
+      20,
+      7,
+      17
+     ],
+     "n_atoms": 5140,
+     "objective": 0.003922850638783504,
+     "t": 0.031
+    },
+    {
+     "hnf": [
+      20,
+      10,
+      17
+     ],
+     "n_atoms": 5140,
+     "objective": 0.003185747317806742,
+     "t": 0.032
+    },
+    {
+     "hnf": [
+      20,
+      10,
+      18
+     ],
+     "n_atoms": 5436,
+     "objective": 0.0030062530062529014,
+     "t": 0.033
+    },
+    {
+     "hnf": [
+      36,
+      11,
+      6
+     ],
+     "n_atoms": 3252,
+     "objective": 0.0012293830587577492,
+     "t": 0.09
+    },
+    {
+     "hnf": [
+      107,
+      45,
+      3
+     ],
+     "n_atoms": 4832,
+     "objective": 0.0005708393017643809,
+     "t": 0.345
+    },
+    {
+     "hnf": [
+      266,
+      42,
+      1
+     ],
+     "n_atoms": 4004,
+     "objective": 0.00035621788624817796,
+     "t": 1.962
+    }
+   ],
+   "index_bound_final": 398,
+   "index_bound_initial": 403,
+   "n_ties_screened": 2,
+   "pairs_screened": 751919,
+   "wall_s": 5.777
+  }
+ },
+ "twod-hard-hbn-mos2-phos-t10-n4000": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.014291093969980517,
+   "new_shape": {
+    "aspect": 1.1819371494841902,
+    "long_A": 68.0698524675491,
+    "short_A": 57.59177
+   },
+   "old": 0.014291093969980517,
+   "old_shape": {
+    "aspect": 1.1819371494841902,
+    "long_A": 68.0698524675491,
+    "short_A": 57.59177
+   }
+  },
+  "baseline_wall_s": 0.21,
+  "gap_ratio": 4.2602117295887725,
+  "id": "twod-hard-hbn-mos2-phos-t10-n4000",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       80,
+       9
+      ],
+      [
+       0,
+       9
+      ]
+     ],
+     [
+      [
+       68,
+       9
+      ],
+      [
+       -12,
+       5
+      ]
+     ],
+     [
+      [
+       59,
+       11
+      ],
+      [
+       -8,
+       3
+      ]
+     ]
+    ],
+    "objective": 0.009174842258714344,
+    "reward": 0.30577904879299733,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       193,
+       175
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       166,
+       151
+      ],
+      [
+       -31,
+       -26
+      ]
+     ],
+     [
+      [
+       144,
+       132
+      ],
+      [
+       -18,
+       -15
+      ]
+     ]
+    ],
+    "objective": 0.004800640781369325,
+    "reward": 0.7526895345846775,
+    "valid": true,
+    "wall_s": 7.4
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.0033545501672425093,
+   "new_shape": {
+    "aspect": 2.234464486452769,
+    "long_A": 93.45620646430766,
+    "short_A": 41.82487886064824
+   },
+   "old": 0.0033545501672425093,
+   "old_shape": {
+    "aspect": 2.234464486452769,
+    "long_A": 93.45620646430766,
+    "short_A": 41.82487886064824
+   }
+  },
+  "search_wall_s": 550.29,
+  "stats": {
+   "candidates_exact": 5,
+   "col1_hits": 719,
+   "hnf_cells_bounded": 438246,
+   "improvements": [
+    {
+     "hnf": [
+      20,
+      18,
+      11
+     ],
+     "n_atoms": 1180,
+     "objective": 0.014236784282911197,
+     "t": 0.102
+    },
+    {
+     "hnf": [
+      20,
+      7,
+      20
+     ],
+     "n_atoms": 2144,
+     "objective": 0.00923228170948831,
+     "t": 0.114
+    },
+    {
+     "hnf": [
+      27,
+      12,
+      18
+     ],
+     "n_atoms": 2619,
+     "objective": 0.00781584369343613,
+     "t": 0.213
+    },
+    {
+     "hnf": [
+      62,
+      23,
+      9
+     ],
+     "n_atoms": 2992,
+     "objective": 0.0065631282066693775,
+     "t": 0.832
+    },
+    {
+     "hnf": [
+      79,
+      32,
+      9
+     ],
+     "n_atoms": 3825,
+     "objective": 0.0033545501672425093,
+     "t": 1.22
+    }
+   ],
+   "index_bound_final": 746,
+   "index_bound_initial": 756,
+   "n_ties_screened": 3,
+   "pairs_screened": 1797340666,
+   "shape_skipped": 2,
+   "wall_s": 550.289
+  }
+ },
+ "twod-hard-sns-grap-hbn-t5-n4000": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.018755959728048333,
+   "new_shape": {
+    "aspect": 1.2119443360666395,
+    "long_A": 68.6833094135686,
+    "short_A": 56.672
+   },
+   "old": 0.018755959728048333,
+   "old_shape": {
+    "aspect": 1.2119443360666395,
+    "long_A": 68.6833094135686,
+    "short_A": 56.672
+   }
+  },
+  "baseline_wall_s": 0.26,
+  "gap_ratio": 4.68694967781401,
+  "id": "twod-hard-sns-grap-hbn-t5-n4000",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       34,
+       12
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     [
+      [
+       55,
+       16
+      ],
+      [
+       0,
+       8
+      ]
+     ],
+     [
+      [
+       56,
+       17
+      ],
+      [
+       -5,
+       6
+      ]
+     ]
+    ],
+    "objective": 0.008329475381296358,
+    "reward": 0.525453487026646,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       158,
+       65
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     [
+      [
+       256,
+       104
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       265,
+       108
+      ],
+      [
+       -29,
+       -9
+      ]
+     ]
+    ],
+    "objective": 0.005713823098631887,
+    "reward": 0.769443988616293,
+    "valid": true,
+    "wall_s": 8.9
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.004001741221338673,
+   "new_shape": {
+    "aspect": 1.5208255272922964,
+    "long_A": 80.10842572413965,
+    "short_A": 52.67430371632837
+   },
+   "old": 0.004001741221338673,
+   "old_shape": {
+    "aspect": 1.5208255272922964,
+    "long_A": 80.10842572413965,
+    "short_A": 52.67430371632837
+   }
+  },
+  "search_wall_s": 781.21,
+  "stats": {
+   "candidates_exact": 8,
+   "col1_hits": 741,
+   "hnf_cells_bounded": 469753,
+   "improvements": [
+    {
+     "hnf": [
+      23,
+      4,
+      17
+     ],
+     "n_atoms": 2018,
+     "objective": 0.014425902027937143,
+     "t": 0.193
+    },
+    {
+     "hnf": [
+      23,
+      19,
+      28
+     ],
+     "n_atoms": 3322,
+     "objective": 0.013240089455787807,
+     "t": 0.205
+    },
+    {
+     "hnf": [
+      23,
+      9,
+      32
+     ],
+     "n_atoms": 3790,
+     "objective": 0.012843345023351271,
+     "t": 0.209
+    },
+    {
+     "hnf": [
+      26,
+      23,
+      18
+     ],
+     "n_atoms": 2412,
+     "objective": 0.008790606606209783,
+     "t": 0.229
+    },
+    {
+     "hnf": [
+      27,
+      19,
+      11
+     ],
+     "n_atoms": 1532,
+     "objective": 0.006127949678499944,
+     "t": 0.252
+    },
+    {
+     "hnf": [
+      27,
+      0,
+      28
+     ],
+     "n_atoms": 3910,
+     "objective": 0.005404428958101448,
+     "t": 0.264
+    },
+    {
+     "hnf": [
+      31,
+      8,
+      17
+     ],
+     "n_atoms": 2714,
+     "objective": 0.004320116126842022,
+     "t": 0.296
+    },
+    {
+     "hnf": [
+      775,
+      32,
+      1
+     ],
+     "n_atoms": 3992,
+     "objective": 0.004001741221338673,
+     "t": 764.853
+    }
+   ],
+   "index_bound_final": 779,
+   "index_bound_initial": 793,
+   "n_ties_screened": 3,
+   "pairs_screened": 3232753939,
+   "wall_s": 781.214
+  }
+ },
+ "twod-hbn-gr-bp-n600": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.09038094684260067,
+   "new_shape": {
+    "aspect": 1.377664394427565,
+    "long_A": 24.14760506901875,
+    "short_A": 17.527929999999998
+   },
+   "old": 0.09038094684260067,
+   "old_shape": {
+    "aspect": 1.377664394427565,
+    "long_A": 24.14760506901875,
+    "short_A": 17.527929999999998
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 8.260916661044005,
+  "id": "twod-hbn-gr-bp-n600",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       40,
+       23
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       43,
+       25
+      ],
+      [
+       -5,
+       -1
+      ]
+     ],
+     [
+      [
+       30,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.010940789085647884,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       40,
+       23
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       43,
+       25
+      ],
+      [
+       -5,
+       -1
+      ]
+     ],
+     [
+      [
+       30,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.010940789085647884,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.6
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.010940789085648328,
+   "new_shape": {
+    "aspect": 1.0066445913694333,
+    "long_A": 21.829278731272822,
+    "short_A": 21.685189508221963
+   },
+   "old": 0.010940789085648328,
+   "old_shape": {
+    "aspect": 1.0066445913694333,
+    "long_A": 21.829278731272822,
+    "short_A": 21.685189508221963
+   }
+  },
+  "search_wall_s": 0.36,
+  "stats": {
+   "candidates_exact": 11,
+   "col1_hits": 96,
+   "hnf_cells_bounded": 8514,
+   "improvements": [
+    {
+     "hnf": [
+      6,
+      0,
+      7
+     ],
+     "n_atoms": 244,
+     "objective": 0.0802705811217348,
+     "t": 0.021
+    },
+    {
+     "hnf": [
+      6,
+      4,
+      8
+     ],
+     "n_atoms": 274,
+     "objective": 0.07173507805078538,
+     "t": 0.022
+    },
+    {
+     "hnf": [
+      6,
+      0,
+      11
+     ],
+     "n_atoms": 372,
+     "objective": 0.07134796764058438,
+     "t": 0.024
+    },
+    {
+     "hnf": [
+      6,
+      4,
+      12
+     ],
+     "n_atoms": 402,
+     "objective": 0.07073031297783161,
+     "t": 0.025
+    },
+    {
+     "hnf": [
+      7,
+      4,
+      8
+     ],
+     "n_atoms": 316,
+     "objective": 0.06802183349780844,
+     "t": 0.035
+    },
+    {
+     "hnf": [
+      7,
+      5,
+      12
+     ],
+     "n_atoms": 464,
+     "objective": 0.058424841264252514,
+     "t": 0.038
+    },
+    {
+     "hnf": [
+      7,
+      4,
+      14
+     ],
+     "n_atoms": 542,
+     "objective": 0.058080698220070226,
+     "t": 0.04
+    },
+    {
+     "hnf": [
+      8,
+      3,
+      9
+     ],
+     "n_atoms": 402,
+     "objective": 0.05161639965974785,
+     "t": 0.048
+    },
+    {
+     "hnf": [
+      10,
+      3,
+      9
+     ],
+     "n_atoms": 502,
+     "objective": 0.04846913921275986,
+     "t": 0.066
+    },
+    {
+     "hnf": [
+      14,
+      6,
+      5
+     ],
+     "n_atoms": 396,
+     "objective": 0.03718189312997511,
+     "t": 0.091
+    },
+    {
+     "hnf": [
+      16,
+      6,
+      5
+     ],
+     "n_atoms": 444,
+     "objective": 0.010940789085648328,
+     "t": 0.102
+    }
+   ],
+   "index_bound_final": 109,
+   "index_bound_initial": 119,
+   "n_ties_screened": 3,
+   "pairs_screened": 108277,
+   "wall_s": 0.361
+  }
+ },
+ "twod-hbn-graphene-split-t13.9-n150": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.0448362078374025,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 9.028264338249073,
+    "short_A": 9.028264338249073
+   },
+   "old": 0.0448362078374025,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 9.028264338249073,
+    "short_A": 9.028264338249073
+   }
+  },
+  "baseline_wall_s": 0.05,
+  "gap_ratio": 4.8835763240486285,
+  "id": "twod-hbn-graphene-split-t13.9-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       35,
+       15
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       39,
+       17
+      ],
+      [
+       -9,
+       -3
+      ]
+     ]
+    ],
+    "objective": 0.009181019167573856,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       35,
+       24
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       39,
+       27
+      ],
+      [
+       -10,
+       -6
+      ]
+     ]
+    ],
+    "objective": 0.009181019167574078,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.0091810191675743,
+   "new_shape": {
+    "aspect": 1.6059101370939324,
+    "long_A": 17.527929999999998,
+    "short_A": 10.91463936563641
+   },
+   "old": 0.0091810191675743,
+   "old_shape": {
+    "aspect": 1.6059101370939324,
+    "long_A": 17.527929999999998,
+    "short_A": 10.91463936563641
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 4,
+   "col1_hits": 27,
+   "hnf_cells_bounded": 797,
+   "improvements": [
+    {
+     "hnf": [
+      6,
+      1,
+      3
+     ],
+     "n_atoms": 72,
+     "objective": 0.0364622334135043,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      6,
+      4,
+      5
+     ],
+     "n_atoms": 126,
+     "objective": 0.032172915792741064,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      6,
+      3,
+      6
+     ],
+     "n_atoms": 148,
+     "objective": 0.029294065621436882,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      7,
+      4,
+      5
+     ],
+     "n_atoms": 142,
+     "objective": 0.0091810191675743,
+     "t": 0.007
+    }
+   ],
+   "index_bound_final": 37,
+   "index_bound_initial": 40,
+   "n_ties_screened": 3,
+   "pairs_screened": 1035,
+   "wall_s": 0.021
+  }
+ },
+ "twod-hbn-graphene-t10-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 406.0,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 25.0399,
+    "short_A": 25.0399
+   },
+   "old": 406.0,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 25.0399,
+    "short_A": 25.0399
+   }
+  },
+  "baseline_wall_s": 0.14,
+  "gap_ratio": 1.6639344262295082,
+  "id": "twod-hbn-graphene-t10-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       60,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       66,
+       20
+      ],
+      [
+       -13,
+       -3
+      ]
+     ]
+    ],
+    "objective": 244.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       10,
+       7
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     [
+      [
+       11,
+       9
+      ],
+      [
+       -2,
+       4
+      ]
+     ]
+    ],
+    "objective": 244.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.9
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 244.0,
+   "new_shape": {
+    "aspect": 1.924500897298753,
+    "long_A": 25.0399,
+    "short_A": 13.011113704933177
+   },
+   "old": 244.0,
+   "old_shape": {
+    "aspect": 1.924500897298753,
+    "long_A": 25.0399,
+    "short_A": 13.011113704933177
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 40,
+   "hnf_cells_bounded": 1995,
+   "improvements": [
+    {
+     "hnf": [
+      10,
+      7,
+      6
+     ],
+     "n_atoms": 244,
+     "objective": 244.0,
+     "t": 0.004
+    }
+   ],
+   "index_bound_final": 60,
+   "index_bound_initial": 100,
+   "n_ties_screened": 3,
+   "pairs_screened": 2277,
+   "wall_s": 0.026
+  }
+ },
+ "twod-hbn-graphene-t13.9-n150": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.08398292022635223,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 9.028264338249073,
+    "short_A": 9.028264338249073
+   },
+   "old": 0.08398292022635223,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 9.028264338249073,
+    "short_A": 9.028264338249073
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 4.552825561455261,
+  "id": "twod-hbn-graphene-t13.9-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       35,
+       15
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       39,
+       17
+      ],
+      [
+       -9,
+       -3
+      ]
+     ]
+    ],
+    "objective": 0.018446329448102983,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       35,
+       24
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       39,
+       27
+      ],
+      [
+       -10,
+       -6
+      ]
+     ]
+    ],
+    "objective": 0.01844632944810365,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.01844632944810387,
+   "new_shape": {
+    "aspect": 1.6059101370939324,
+    "long_A": 17.527929999999998,
+    "short_A": 10.91463936563641
+   },
+   "old": 0.01844632944810387,
+   "old_shape": {
+    "aspect": 1.6059101370939324,
+    "long_A": 17.527929999999998,
+    "short_A": 10.91463936563641
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 4,
+   "col1_hits": 27,
+   "hnf_cells_bounded": 792,
+   "improvements": [
+    {
+     "hnf": [
+      6,
+      1,
+      3
+     ],
+     "n_atoms": 72,
+     "objective": 0.0742539612925095,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      6,
+      4,
+      5
+     ],
+     "n_atoms": 126,
+     "objective": 0.06136859255865357,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      6,
+      3,
+      6
+     ],
+     "n_atoms": 148,
+     "objective": 0.05611070141933694,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      7,
+      4,
+      5
+     ],
+     "n_atoms": 142,
+     "objective": 0.01844632944810387,
+     "t": 0.007
+    }
+   ],
+   "index_bound_final": 37,
+   "index_bound_initial": 39,
+   "n_ties_screened": 3,
+   "pairs_screened": 1016,
+   "wall_s": 0.02
+  }
+ },
+ "twod-hbn-graphene-t22-e0.005": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 1276.0,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 44.300105338377016,
+    "short_A": 44.300105338377016
+   },
+   "old": 1276.0,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 44.300105338377016,
+    "short_A": 44.300105338377016
+   }
+  },
+  "baseline_wall_s": 0.22,
+  "gap_ratio": 1.1018998272884284,
+  "id": "twod-hbn-graphene-t22-e0.005",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       71,
+       13
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       83,
+       17
+      ],
+      [
+       -32,
+       -3
+      ]
+     ]
+    ],
+    "objective": 1158.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       71,
+       13
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       83,
+       17
+      ],
+      [
+       -32,
+       -3
+      ]
+     ]
+    ],
+    "objective": 1158.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 2.4
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 1158.0,
+   "new_shape": {
+    "aspect": 1.149206293702411,
+    "long_A": 44.300105338377016,
+    "short_A": 38.54843606508181
+   },
+   "old": 1158.0,
+   "old_shape": {
+    "aspect": 1.149206293702411,
+    "long_A": 44.300105338377016,
+    "short_A": 38.54843606508181
+   }
+  },
+  "search_wall_s": 1.43,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 242,
+   "hnf_cells_bounded": 56108,
+   "improvements": [
+    {
+     "hnf": [
+      71,
+      13,
+      4
+     ],
+     "n_atoms": 1158,
+     "objective": 1158.0,
+     "t": 0.074
+    }
+   ],
+   "index_bound_final": 286,
+   "index_bound_initial": 315,
+   "n_ties_screened": 3,
+   "pairs_screened": 3374033,
+   "wall_s": 1.427
+  }
+ },
+ "twod-hbn-graphene-t27-n150": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.07696171313285616,
+   "new_shape": {
+    "aspect": 1.1135528725660042,
+    "long_A": 13.941626286882745,
+    "short_A": 12.51995
+   },
+   "old": 0.07696171313285616,
+   "old_shape": {
+    "aspect": 1.1135528725660042,
+    "long_A": 13.941626286882745,
+    "short_A": 12.51995
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 4.109415719068727,
+  "id": "twod-hbn-graphene-t27-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       31,
+       23
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       37,
+       28
+      ],
+      [
+       -17,
+       -12
+      ]
+     ]
+    ],
+    "objective": 0.018728140055463305,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       31,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       36,
+       4
+      ],
+      [
+       -17,
+       -1
+      ]
+     ]
+    ],
+    "objective": 0.018728140055466858,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.018728140055466858,
+   "new_shape": {
+    "aspect": 2.093947321356339,
+    "long_A": 18.904709927573606,
+    "short_A": 9.028264338249073
+   },
+   "old": 0.018728140055466858,
+   "old_shape": {
+    "aspect": 2.093947321356339,
+    "long_A": 18.904709927573606,
+    "short_A": 9.028264338249073
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 33,
+   "hnf_cells_bounded": 1011,
+   "improvements": [
+    {
+     "hnf": [
+      5,
+      0,
+      6
+     ],
+     "n_atoms": 126,
+     "objective": 0.07696171313285616,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      6,
+      2,
+      3
+     ],
+     "n_atoms": 74,
+     "objective": 0.04127274920288404,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      31,
+      3,
+      1
+     ],
+     "n_atoms": 126,
+     "objective": 0.018728140055466858,
+     "t": 0.031
+    }
+   ],
+   "index_bound_final": 37,
+   "index_bound_initial": 39,
+   "n_ties_screened": 3,
+   "pairs_screened": 6758,
+   "wall_s": 0.035
+  }
+ },
+ "twod-hbn-mos2-phos-n1500": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.03947101969218847,
+   "new_shape": {
+    "aspect": 1.3521842947113034,
+    "long_A": 44.01612737748404,
+    "short_A": 32.55187
+   },
+   "old": 0.03947101969218847,
+   "old_shape": {
+    "aspect": 1.3521842947113034,
+    "long_A": 44.01612737748404,
+    "short_A": 32.55187
+   }
+  },
+  "baseline_wall_s": 0.07,
+  "gap_ratio": 3.7697375672240447,
+  "id": "twod-hbn-mos2-phos-n1500",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       20,
+       18
+      ],
+      [
+       0,
+       11
+      ]
+     ],
+     [
+      [
+       17,
+       17
+      ],
+      [
+       -3,
+       5
+      ]
+     ],
+     [
+      [
+       15,
+       19
+      ],
+      [
+       -2,
+       3
+      ]
+     ]
+    ],
+    "objective": 0.014236784282911197,
+    "reward": 0.7684502831361217,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       20,
+       18
+      ],
+      [
+       0,
+       11
+      ]
+     ],
+     [
+      [
+       17,
+       17
+      ],
+      [
+       -3,
+       5
+      ]
+     ],
+     [
+      [
+       15,
+       19
+      ],
+      [
+       -2,
+       3
+      ]
+     ]
+    ],
+    "objective": 0.014236784282911197,
+    "reward": 0.7684502831361217,
+    "valid": true,
+    "wall_s": 2.3
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.010470495356326381,
+   "new_shape": {
+    "aspect": 2.0360822841823394,
+    "long_A": 51.742395072925476,
+    "short_A": 25.412722990075256
+   },
+   "old": 0.010470495356326381,
+   "old_shape": {
+    "aspect": 2.0360822841823394,
+    "long_A": 51.742395072925476,
+    "short_A": 25.412722990075256
+   }
+  },
+  "search_wall_s": 32.79,
+  "stats": {
+   "candidates_exact": 10,
+   "col1_hits": 266,
+   "hnf_cells_bounded": 61230,
+   "improvements": [
+    {
+     "hnf": [
+      12,
+      2,
+      8
+     ],
+     "n_atoms": 500,
+     "objective": 0.0373375771693647,
+     "t": 0.062
+    },
+    {
+     "hnf": [
+      12,
+      6,
+      12
+     ],
+     "n_atoms": 756,
+     "objective": 0.03716940519839795,
+     "t": 0.066
+    },
+    {
+     "hnf": [
+      13,
+      8,
+      10
+     ],
+     "n_atoms": 710,
+     "objective": 0.033502218928717964,
+     "t": 0.088
+    },
+    {
+     "hnf": [
+      13,
+      10,
+      16
+     ],
+     "n_atoms": 1120,
+     "objective": 0.028079496205447252,
+     "t": 0.095
+    },
+    {
+     "hnf": [
+      13,
+      6,
+      17
+     ],
+     "n_atoms": 1185,
+     "objective": 0.023926230634751855,
+     "t": 0.097
+    },
+    {
+     "hnf": [
+      16,
+      3,
+      14
+     ],
+     "n_atoms": 1215,
+     "objective": 0.016312119017629856,
+     "t": 0.163
+    },
+    {
+     "hnf": [
+      20,
+      18,
+      11
+     ],
+     "n_atoms": 1180,
+     "objective": 0.014236784282911197,
+     "t": 0.177
+    },
+    {
+     "hnf": [
+      97,
+      9,
+      2
+     ],
+     "n_atoms": 1040,
+     "objective": 0.013828966569042755,
+     "t": 1.143
+    },
+    {
+     "hnf": [
+      122,
+      9,
+      2
+     ],
+     "n_atoms": 1316,
+     "objective": 0.01198412856319242,
+     "t": 1.827
+    },
+    {
+     "hnf": [
+      241,
+      125,
+      1
+     ],
+     "n_atoms": 1298,
+     "objective": 0.010470495356326381,
+     "t": 16.32
+    }
+   ],
+   "index_bound_final": 281,
+   "index_bound_initial": 291,
+   "n_ties_screened": 3,
+   "pairs_screened": 132496882,
+   "wall_s": 32.791
+  }
+ },
+ "twod-hbn-mos2-t13.9-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.03213212721737024,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 21.394099938237645,
+    "short_A": 21.39409993823764
+   },
+   "old": 0.03213212721737024,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 21.394099938237645,
+    "short_A": 21.39409993823764
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 1.879692291525,
+  "id": "twod-hbn-mos2-t13.9-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       38,
+       11
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       33,
+       10
+      ],
+      [
+       -8,
+       -1
+      ]
+     ]
+    ],
+    "objective": 0.017094354944287904,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       38,
+       11
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       33,
+       10
+      ],
+      [
+       -8,
+       -1
+      ]
+     ]
+    ],
+    "objective": 0.017094354944287904,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.017094354944287904,
+   "new_shape": {
+    "aspect": 2.177598558933894,
+    "long_A": 30.35926531151075,
+    "short_A": 13.941626286882741
+   },
+   "old": 0.017094354944287904,
+   "old_shape": {
+    "aspect": 2.177598558933894,
+    "long_A": 30.35926531151075,
+    "short_A": 13.941626286882741
+   }
+  },
+  "search_wall_s": 0.05,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 62,
+   "hnf_cells_bounded": 3875,
+   "improvements": [
+    {
+     "hnf": [
+      9,
+      1,
+      5
+     ],
+     "n_atoms": 174,
+     "objective": 0.020701667729070783,
+     "t": 0.003
+    },
+    {
+     "hnf": [
+      38,
+      11,
+      2
+     ],
+     "n_atoms": 293,
+     "objective": 0.017094354944287904,
+     "t": 0.017
+    }
+   ],
+   "index_bound_final": 78,
+   "index_bound_initial": 79,
+   "n_ties_screened": 3,
+   "pairs_screened": 22197,
+   "wall_s": 0.048
+  }
+ },
+ "twod-hbn-mos2-t27-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.01833500146835243,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 16.419760490466967,
+    "short_A": 16.419760490466963
+   },
+   "old": 0.01833500146835243,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 16.419760490466967,
+    "short_A": 16.419760490466963
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 1.5009390584784403,
+  "id": "twod-hbn-mos2-t27-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       72,
+       29
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       66,
+       27
+      ],
+      [
+       -31,
+       -12
+      ]
+     ]
+    ],
+    "objective": 0.012215686816050786,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       12,
+       7
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     [
+      [
+       11,
+       9
+      ],
+      [
+       -5,
+       0
+      ]
+     ]
+    ],
+    "objective": 0.012215686816051896,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.012215686816051896,
+   "new_shape": {
+    "aspect": 2.024048960264644,
+    "long_A": 28.21853419036325,
+    "short_A": 13.941626286882746
+   },
+   "old": 0.012215686816051896,
+   "old_shape": {
+    "aspect": 2.024048960264644,
+    "long_A": 28.21853419036325,
+    "short_A": 13.941626286882746
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 51,
+   "hnf_cells_bounded": 3208,
+   "improvements": [
+    {
+     "hnf": [
+      12,
+      7,
+      6
+     ],
+     "n_atoms": 279,
+     "objective": 0.012215686816051896,
+     "t": 0.003
+    }
+   ],
+   "index_bound_final": 78,
+   "index_bound_initial": 78,
+   "n_ties_screened": 3,
+   "pairs_screened": 7738,
+   "wall_s": 0.034
+  }
+ },
+ "twod-hbn-wse2-split-t10-n150": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.04123901132917318,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 10.914639365636411,
+    "short_A": 10.914639365636411
+   },
+   "old": 0.04123901132917318,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 10.914639365636411,
+    "short_A": 10.914639365636411
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 3.6174490010565323,
+  "id": "twod-hbn-wse2-split-t10-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       19,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       16,
+       2
+      ],
+      [
+       -3,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.011400025630528221,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       19,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       16,
+       2
+      ],
+      [
+       -3,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.011400025630528221,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.011400025630528221,
+   "new_shape": {
+    "aspect": 2.753785273643051,
+    "long_A": 23.886542209560176,
+    "short_A": 8.674075803288785
+   },
+   "old": 0.011400025630528221,
+   "old_shape": {
+    "aspect": 2.753785273643051,
+    "long_A": 23.886542209560176,
+    "short_A": 8.674075803288785
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 32,
+   "hnf_cells_bounded": 1043,
+   "improvements": [
+    {
+     "hnf": [
+      7,
+      5,
+      4
+     ],
+     "n_atoms": 107,
+     "objective": 0.024050492311921357,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      17,
+      13,
+      2
+     ],
+     "n_atoms": 125,
+     "objective": 0.021787367207645403,
+     "t": 0.015
+    },
+    {
+     "hnf": [
+      19,
+      2,
+      2
+     ],
+     "n_atoms": 142,
+     "objective": 0.011400025630528221,
+     "t": 0.017
+    }
+   ],
+   "index_bound_final": 40,
+   "index_bound_initial": 42,
+   "n_ties_screened": 3,
+   "pairs_screened": 1331,
+   "wall_s": 0.032
+  }
+ },
+ "twod-hbn-wse2-t10-e0.01": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 899.0,
+   "new_shape": {
+    "aspect": 0.9999999999999998,
+    "long_A": 38.87237819768813,
+    "short_A": 38.872378197688136
+   },
+   "old": 899.0,
+   "old_shape": {
+    "aspect": 0.9999999999999998,
+    "long_A": 38.87237819768813,
+    "short_A": 38.872378197688136
+   }
+  },
+  "baseline_wall_s": 0.32,
+  "gap_ratio": 1.3959627329192548,
+  "id": "twod-hbn-wse2-t10-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       172,
+       64
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       142,
+       53
+      ],
+      [
+       -26,
+       -9
+      ]
+     ]
+    ],
+    "objective": 644.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       43,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       36,
+       4
+      ],
+      [
+       -7,
+       2
+      ]
+     ]
+    ],
+    "objective": 644.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 1.8
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 644.0,
+   "new_shape": {
+    "aspect": 3.1258332222518423,
+    "long_A": 54.22742863650184,
+    "short_A": 17.34815160657757
+   },
+   "old": 322.0,
+   "old_shape": {
+    "aspect": 6.211548384528076,
+    "long_A": 53.87944154319252,
+    "short_A": 8.674075803288785
+   }
+  },
+  "search_wall_s": 0.34,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 147,
+   "hnf_cells_bounded": 21424,
+   "improvements": [
+    {
+     "hnf": [
+      43,
+      4,
+      4
+     ],
+     "n_atoms": 644,
+     "objective": 644.0,
+     "t": 0.054
+    }
+   ],
+   "index_bound_final": 173,
+   "index_bound_initial": 241,
+   "n_ties_screened": 6,
+   "pairs_screened": 400426,
+   "shape_skipped": 9,
+   "wall_s": 0.338
+  }
+ },
+ "twod-hbn-wse2-t10-n150": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.07764280959077885,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 10.914639365636411,
+    "short_A": 10.914639365636411
+   },
+   "old": 0.07764280959077885,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 10.914639365636411,
+    "short_A": 10.914639365636411
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 3.386078041047465,
+  "id": "twod-hbn-wse2-t10-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       19,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       16,
+       2
+      ],
+      [
+       -3,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.022930011845432974,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       19,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       16,
+       2
+      ],
+      [
+       -3,
+       1
+      ]
+     ]
+    ],
+    "objective": 0.022930011845432974,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.022930011845432974,
+   "new_shape": {
+    "aspect": 2.753785273643051,
+    "long_A": 23.886542209560176,
+    "short_A": 8.674075803288785
+   },
+   "old": 0.022930011845432974,
+   "old_shape": {
+    "aspect": 2.753785273643051,
+    "long_A": 23.886542209560176,
+    "short_A": 8.674075803288785
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 32,
+   "hnf_cells_bounded": 1033,
+   "improvements": [
+    {
+     "hnf": [
+      7,
+      5,
+      4
+     ],
+     "n_atoms": 107,
+     "objective": 0.04641972589788279,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      17,
+      13,
+      2
+     ],
+     "n_atoms": 125,
+     "objective": 0.044049423785131436,
+     "t": 0.014
+    },
+    {
+     "hnf": [
+      19,
+      2,
+      2
+     ],
+     "n_atoms": 142,
+     "objective": 0.022930011845432974,
+     "t": 0.016
+    }
+   ],
+   "index_bound_final": 40,
+   "index_bound_initial": 42,
+   "n_ties_screened": 3,
+   "pairs_screened": 1366,
+   "wall_s": 0.026
+  }
+ },
+ "twod-hbn-wse2-t15-e0.01": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 467.0,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 27.88325257376549,
+    "short_A": 27.88325257376549
+   },
+   "old": 467.0,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 27.88325257376549,
+    "short_A": 27.88325257376549
+   }
+  },
+  "baseline_wall_s": 0.18,
+  "gap_ratio": 1.0662100456621004,
+  "id": "twod-hbn-wse2-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       13,
+       7
+      ],
+      [
+       0,
+       9
+      ]
+     ],
+     [
+      [
+       11,
+       8
+      ],
+      [
+       -3,
+       4
+      ]
+     ]
+    ],
+    "objective": 438.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       13,
+       7
+      ],
+      [
+       0,
+       9
+      ]
+     ],
+     [
+      [
+       11,
+       8
+      ],
+      [
+       -3,
+       4
+      ]
+     ]
+    ],
+    "objective": 438.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 1.3
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 438.0,
+   "new_shape": {
+    "aspect": 1.6378460497066514,
+    "long_A": 32.55187,
+    "short_A": 19.87480447617787
+   },
+   "old": 438.0,
+   "old_shape": {
+    "aspect": 1.6378460497066514,
+    "long_A": 32.55187,
+    "short_A": 19.87480447617787
+   }
+  },
+  "search_wall_s": 0.1,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 84,
+   "hnf_cells_bounded": 7736,
+   "improvements": [
+    {
+     "hnf": [
+      13,
+      7,
+      9
+     ],
+     "n_atoms": 438,
+     "objective": 438.0,
+     "t": 0.004
+    }
+   ],
+   "index_bound_final": 117,
+   "index_bound_initial": 125,
+   "n_ties_screened": 3,
+   "pairs_screened": 35945,
+   "wall_s": 0.103
+  }
+ },
+ "twod-hbn-wse2-t17.5-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.04582808944664629,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 19.556787085973504,
+    "short_A": 19.5567870859735
+   },
+   "old": 0.04582808944664629,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 19.556787085973504,
+    "short_A": 19.5567870859735
+   }
+  },
+  "baseline_wall_s": 0.05,
+  "gap_ratio": 1.7618403792668507,
+  "id": "twod-hbn-wse2-t17.5-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       31,
+       14
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       26,
+       12
+      ],
+      [
+       -8,
+       -3
+      ]
+     ]
+    ],
+    "objective": 0.026011487752208406,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       31,
+       10
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       27,
+       9
+      ],
+      [
+       -8,
+       -2
+      ]
+     ]
+    ],
+    "objective": 0.02601148775220885,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.02601148775220863,
+   "new_shape": {
+    "aspect": 3.8359204520278714,
+    "long_A": 25.412722990075263,
+    "short_A": 6.624934825392624
+   },
+   "old": 0.024314462764356115,
+   "old_shape": {
+    "aspect": 8.544003745317532,
+    "long_A": 56.60346796063912,
+    "short_A": 6.624934825392623
+   }
+  },
+  "search_wall_s": 0.12,
+  "stats": {
+   "candidates_exact": 6,
+   "col1_hits": 72,
+   "hnf_cells_bounded": 4717,
+   "improvements": [
+    {
+     "hnf": [
+      7,
+      1,
+      9
+     ],
+     "n_atoms": 234,
+     "objective": 0.04217500323181578,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      7,
+      3,
+      10
+     ],
+     "n_atoms": 260,
+     "objective": 0.03883912786437471,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      7,
+      5,
+      11
+     ],
+     "n_atoms": 286,
+     "objective": 0.03611748881827248,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      8,
+      7,
+      3
+     ],
+     "n_atoms": 90,
+     "objective": 0.032036710581437644,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      26,
+      18,
+      3
+     ],
+     "n_atoms": 294,
+     "objective": 0.031524744984787634,
+     "t": 0.035
+    },
+    {
+     "hnf": [
+      31,
+      2,
+      1
+     ],
+     "n_atoms": 116,
+     "objective": 0.02601148775220863,
+     "t": 0.04
+    }
+   ],
+   "index_bound_final": 81,
+   "index_bound_initial": 82,
+   "n_ties_screened": 9,
+   "pairs_screened": 99686,
+   "shape_skipped": 10,
+   "wall_s": 0.119
+  }
+ },
+ "twod-mos2-graphene-t10-e0.01": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 647.0,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 32.08064623725651,
+    "short_A": 32.08064623725651
+   },
+   "old": 647.0,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 32.08064623725651,
+    "short_A": 32.08064623725651
+   }
+  },
+  "baseline_wall_s": 0.16,
+  "gap_ratio": 1.182815356489945,
+  "id": "twod-mos2-graphene-t10-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       87,
+       48
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       121,
+       67
+      ],
+      [
+       -22,
+       -11
+      ]
+     ]
+    ],
+    "objective": 547.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       29,
+       6
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       40,
+       9
+      ],
+      [
+       -7,
+       2
+      ]
+     ]
+    ],
+    "objective": 547.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.8
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 547.0,
+   "new_shape": {
+    "aspect": 1.278640150675957,
+    "long_A": 32.0806462372565,
+    "short_A": 25.089659682825516
+   },
+   "old": 547.0,
+   "old_shape": {
+    "aspect": 1.278640150675957,
+    "long_A": 32.0806462372565,
+    "short_A": 25.089659682825516
+   }
+  },
+  "search_wall_s": 0.08,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 69,
+   "hnf_cells_bounded": 4888,
+   "improvements": [
+    {
+     "hnf": [
+      29,
+      6,
+      3
+     ],
+     "n_atoms": 547,
+     "objective": 547.0,
+     "t": 0.017
+    }
+   ],
+   "index_bound_final": 87,
+   "index_bound_initial": 103,
+   "n_ties_screened": 3,
+   "pairs_screened": 51979,
+   "wall_s": 0.081
+  }
+ },
+ "twod-mos2-graphene-t15-e0.01": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 575.0,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 30.154018156789654,
+    "short_A": 30.15401815678965
+   },
+   "old": 575.0,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 30.154018156789654,
+    "short_A": 30.15401815678965
+   }
+  },
+  "baseline_wall_s": 0.16,
+  "gap_ratio": 1.903973509933775,
+  "id": "twod-mos2-graphene-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       16,
+       11
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       23,
+       17
+      ],
+      [
+       -6,
+       -1
+      ]
+     ]
+    ],
+    "objective": 302.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       16,
+       11
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       23,
+       17
+      ],
+      [
+       -6,
+       -1
+      ]
+     ]
+    ],
+    "objective": 302.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.7
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 302.0,
+   "new_shape": {
+    "aspect": 2.188486619609663,
+    "long_A": 30.154018156789657,
+    "short_A": 13.778479560532068
+   },
+   "old": 302.0,
+   "old_shape": {
+    "aspect": 2.188486619609663,
+    "long_A": 30.154018156789657,
+    "short_A": 13.778479560532068
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 29,
+   "hnf_cells_bounded": 1105,
+   "improvements": [
+    {
+     "hnf": [
+      16,
+      11,
+      3
+     ],
+     "n_atoms": 302,
+     "objective": 302.0,
+     "t": 0.002
+    }
+   ],
+   "index_bound_final": 48,
+   "index_bound_initial": 92,
+   "n_ties_screened": 3,
+   "pairs_screened": 1316,
+   "wall_s": 0.033
+  }
+ },
+ "twod-mos2-graphene-t27-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.03521028997902631,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 16.72643978855034,
+    "short_A": 16.72643978855034
+   },
+   "old": 0.03521028997902631,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 16.72643978855034,
+    "short_A": 16.72643978855034
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 1.775024158118856,
+  "id": "twod-mos2-graphene-t27-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       37,
+       16
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       54,
+       24
+      ],
+      [
+       -25,
+       -10
+      ]
+     ]
+    ],
+    "objective": 0.019836513107708953,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       37,
+       13
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       55,
+       20
+      ],
+      [
+       -25,
+       -8
+      ]
+     ]
+    ],
+    "objective": 0.01983651310770984,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.01983651310770984,
+   "new_shape": {
+    "aspect": 1.7320508075688739,
+    "long_A": 23.86502664989082,
+    "short_A": 13.778479560532084
+   },
+   "old": 0.01983651310770984,
+   "old_shape": {
+    "aspect": 1.7320508075688739,
+    "long_A": 23.86502664989082,
+    "short_A": 13.778479560532084
+   }
+  },
+  "search_wall_s": 0.04,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 40,
+   "hnf_cells_bounded": 1558,
+   "improvements": [
+    {
+     "hnf": [
+      6,
+      3,
+      5
+     ],
+     "n_atoms": 190,
+     "objective": 0.020993495168368792,
+     "t": 0.002
+    },
+    {
+     "hnf": [
+      37,
+      13,
+      1
+     ],
+     "n_atoms": 231,
+     "objective": 0.01983651310770984,
+     "t": 0.024
+    }
+   ],
+   "index_bound_final": 48,
+   "index_bound_initial": 49,
+   "n_ties_screened": 3,
+   "pairs_screened": 13703,
+   "wall_s": 0.035
+  }
+ },
+ "twod-mos2-phos-mos2-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 1204.0,
+   "new_shape": {
+    "aspect": 2.574785924691161,
+    "long_A": 56.3788,
+    "short_A": 21.8965
+   },
+   "old": 1204.0,
+   "old_shape": {
+    "aspect": 2.574785924691161,
+    "long_A": 56.3788,
+    "short_A": 21.8965
+   }
+  },
+  "baseline_wall_s": 0.06,
+  "gap_ratio": 1.8187311178247734,
+  "id": "twod-mos2-phos-mos2-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       49,
+       19
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       47,
+       19
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       49,
+       19
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "objective": 662.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       49,
+       19
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      [
+       47,
+       19
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       49,
+       19
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "objective": 662.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 1.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 662.0,
+   "new_shape": {
+    "aspect": 1.4045801309413486,
+    "long_A": 31.10614569052233,
+    "short_A": 22.146223633161473
+   },
+   "old": 662.0,
+   "old_shape": {
+    "aspect": 1.4045801309413486,
+    "long_A": 31.10614569052233,
+    "short_A": 22.146223633161473
+   }
+  },
+  "search_wall_s": 0.05,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 26,
+   "hnf_cells_bounded": 1823,
+   "improvements": [
+    {
+     "hnf": [
+      17,
+      0,
+      5
+     ],
+     "n_atoms": 1204,
+     "objective": 1204.0,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      47,
+      19,
+      1
+     ],
+     "n_atoms": 662,
+     "objective": 662.0,
+     "t": 0.048
+    }
+   ],
+   "index_bound_final": 47,
+   "index_bound_initial": 86,
+   "n_ties_screened": 2,
+   "pairs_screened": 2284,
+   "wall_s": 0.048
+  }
+ },
+ "twod-mote2-graphene-t17.5-n150": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.08379536457688297,
+   "new_shape": {
+    "aspect": 2.1794494717703365,
+    "long_A": 15.33896538231963,
+    "short_A": 7.038
+   },
+   "old": 0.08379536457688297,
+   "old_shape": {
+    "aspect": 2.1794494717703365,
+    "long_A": 15.33896538231963,
+    "short_A": 7.038
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 3.47934375014312,
+  "id": "twod-mote2-graphene-t17.5-n150",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       19,
+       15
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       31,
+       25
+      ],
+      [
+       -9,
+       -6
+      ]
+     ]
+    ],
+    "objective": 0.024083669391227858,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       19,
+       15
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       31,
+       25
+      ],
+      [
+       -9,
+       -6
+      ]
+     ]
+    ],
+    "objective": 0.024083669391227858,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.0
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.02408366939122819,
+   "new_shape": {
+    "aspect": 1.2709778186044849,
+    "long_A": 16.1260838705496,
+    "short_A": 12.68793493835778
+   },
+   "old": 0.02408366939122819,
+   "old_shape": {
+    "aspect": 1.2709778186044849,
+    "long_A": 16.1260838705496,
+    "short_A": 12.68793493835778
+   }
+  },
+  "search_wall_s": 0.04,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 19,
+   "hnf_cells_bounded": 342,
+   "improvements": [
+    {
+     "hnf": [
+      2,
+      0,
+      5
+     ],
+     "n_atoms": 70,
+     "objective": 0.08379536457688297,
+     "t": 0.002
+    },
+    {
+     "hnf": [
+      11,
+      2,
+      1
+     ],
+     "n_atoms": 81,
+     "objective": 0.06687344616909385,
+     "t": 0.018
+    },
+    {
+     "hnf": [
+      19,
+      4,
+      1
+     ],
+     "n_atoms": 135,
+     "objective": 0.02408366939122819,
+     "t": 0.036
+    }
+   ],
+   "index_bound_final": 21,
+   "index_bound_initial": 23,
+   "n_ties_screened": 3,
+   "pairs_screened": 8779,
+   "shape_skipped": 3,
+   "wall_s": 0.037
+  }
+ },
+ "twod-phos-grap-phos-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 1096.0,
+   "new_shape": {
+    "aspect": 1.07854777646725,
+    "long_A": 37.20558409701426,
+    "short_A": 34.496
+   },
+   "old": 1096.0,
+   "old_shape": {
+    "aspect": 1.07854777646725,
+    "long_A": 37.20558409701426,
+    "short_A": 34.496
+   }
+  },
+  "baseline_wall_s": 0.22,
+  "gap_ratio": 1.5222222222222221,
+  "id": "twod-phos-grap-phos-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       9,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ],
+     [
+      [
+       14,
+       8
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     [
+      [
+       9,
+       5
+      ],
+      [
+       4,
+       9
+      ]
+     ]
+    ],
+    "objective": 824.0,
+    "reward": 0.6788944599755996,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       47,
+       40
+      ],
+      [
+       21,
+       19
+      ]
+     ],
+     [
+      [
+       74,
+       63
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      [
+       47,
+       40
+      ],
+      [
+       21,
+       19
+      ]
+     ]
+    ],
+    "objective": 720.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 3.7
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 720.0,
+   "new_shape": {
+    "aspect": 1.2579842096960758,
+    "long_A": 31.458246104956327,
+    "short_A": 25.006868816387225
+   },
+   "old": 720.0,
+   "old_shape": {
+    "aspect": 1.2579842096960758,
+    "long_A": 31.458246104956327,
+    "short_A": 25.006868816387225
+   }
+  },
+  "search_wall_s": 1.28,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 123,
+   "hnf_cells_bounded": 15348,
+   "improvements": [
+    {
+     "hnf": [
+      14,
+      8,
+      12
+     ],
+     "n_atoms": 824,
+     "objective": 824.0,
+     "t": 0.02
+    },
+    {
+     "hnf": [
+      74,
+      9,
+      2
+     ],
+     "n_atoms": 720,
+     "objective": 720.0,
+     "t": 0.376
+    }
+   ],
+   "index_bound_final": 148,
+   "index_bound_initial": 225,
+   "n_ties_screened": 6,
+   "pairs_screened": 1197234,
+   "wall_s": 1.279
+  }
+ },
+ "twod-phos-grap-phos-n1500": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.005187636264366802,
+   "new_shape": {
+    "aspect": 1.07854777646725,
+    "long_A": 37.20558409701426,
+    "short_A": 34.496
+   },
+   "old": 0.005187636264366802,
+   "old_shape": {
+    "aspect": 1.07854777646725,
+    "long_A": 37.20558409701426,
+    "short_A": 34.496
+   }
+  },
+  "baseline_wall_s": 0.08,
+  "gap_ratio": 5.774899019948645,
+  "id": "twod-phos-grap-phos-n1500",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       9,
+       7
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     [
+      [
+       14,
+       11
+      ],
+      [
+       0,
+       14
+      ]
+     ],
+     [
+      [
+       9,
+       7
+      ],
+      [
+       4,
+       11
+      ]
+     ]
+    ],
+    "objective": 0.0036216158318690406,
+    "reward": 0.20493504863942982,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       144,
+       81
+      ],
+      [
+       63,
+       36
+      ]
+     ],
+     [
+      [
+       224,
+       126
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       144,
+       81
+      ],
+      [
+       63,
+       36
+      ]
+     ]
+    ],
+    "objective": 0.0008983077013944296,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 2.7
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.0008983077013895446,
+   "new_shape": {
+    "aspect": 1.319657758147716,
+    "long_A": 39.424,
+    "short_A": 29.874412328947997
+   },
+   "old": 0.0008983077013895446,
+   "old_shape": {
+    "aspect": 1.319657758147716,
+    "long_A": 39.424,
+    "short_A": 29.874412328947997
+   }
+  },
+  "search_wall_s": 2.07,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 191,
+   "hnf_cells_bounded": 45928,
+   "improvements": [
+    {
+     "hnf": [
+      14,
+      3,
+      14
+     ],
+     "n_atoms": 960,
+     "objective": 0.0036216158318685965,
+     "t": 0.017
+    },
+    {
+     "hnf": [
+      16,
+      9,
+      14
+     ],
+     "n_atoms": 1096,
+     "objective": 0.0008983077013895446,
+     "t": 0.034
+    }
+   ],
+   "index_bound_final": 306,
+   "index_bound_initial": 307,
+   "n_ties_screened": 3,
+   "pairs_screened": 312470,
+   "wall_s": 2.07
+  }
+ },
+ "twod-phosphorene-graphene-split-t0-n500": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.012981894674110928,
+   "new_shape": {
+    "aspect": 2.271869933551024,
+    "long_A": 9.9492,
+    "short_A": 4.3793
+   },
+   "old": 0.006788557440641885,
+   "old_shape": {
+    "aspect": 7.482822739516745,
+    "long_A": 74.4481,
+    "short_A": 9.9492
+   }
+  },
+  "baseline_wall_s": 0.01,
+  "gap_ratio": 1.0,
+  "id": "twod-phosphorene-graphene-split-t0-n500",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       4,
+       -1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.012981894674110928,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       4,
+       -1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.012981894674110928,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.012981894674110928,
+   "new_shape": {
+    "aspect": 2.271869933551024,
+    "long_A": 9.9492,
+    "short_A": 4.3793
+   },
+   "old": 0.0050065830894383545,
+   "old_shape": {
+    "aspect": 7.050540720331083,
+    "long_A": 70.147239734718,
+    "short_A": 9.9492
+   }
+  },
+  "search_wall_s": 0.1,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 47,
+   "hnf_cells_bounded": 2063,
+   "improvements": [
+    {
+     "hnf": [
+      3,
+      0,
+      1
+     ],
+     "n_atoms": 28,
+     "objective": 0.012981894674110928,
+     "t": 0.002
+    }
+   ],
+   "index_bound_final": 54,
+   "index_bound_initial": 54,
+   "n_ties_screened": 218,
+   "pairs_screened": 78966,
+   "shape_skipped": 152,
+   "wall_s": 0.1
+  }
+ },
+ "twod-phosphorene-graphene-t10-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 1662.0,
+   "new_shape": {
+    "aspect": 1.9207245534588437,
+    "long_A": 70.0688,
+    "short_A": 36.480399999999996
+   },
+   "old": 1662.0,
+   "old_shape": {
+    "aspect": 1.9207245534588437,
+    "long_A": 70.0688,
+    "short_A": 36.480399999999996
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 3.9760765550239237,
+  "id": "twod-phosphorene-graphene-t10-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       11,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       16,
+       3
+      ],
+      [
+       -3,
+       7
+      ]
+     ]
+    ],
+    "objective": 418.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       11,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       16,
+       3
+      ],
+      [
+       -3,
+       7
+      ]
+     ]
+    ],
+    "objective": 418.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.4
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 418.0,
+   "new_shape": {
+    "aspect": 1.3235248134044093,
+    "long_A": 29.082283866299083,
+    "short_A": 21.97335748582815
+   },
+   "old": 418.0,
+   "old_shape": {
+    "aspect": 1.3235248134044093,
+    "long_A": 29.082283866299083,
+    "short_A": 21.97335748582815
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 27,
+   "hnf_cells_bounded": 948,
+   "improvements": [
+    {
+     "hnf": [
+      11,
+      4,
+      4
+     ],
+     "n_atoms": 418,
+     "objective": 418.0,
+     "t": 0.003
+    }
+   ],
+   "index_bound_final": 44,
+   "index_bound_initial": 176,
+   "n_ties_screened": 1,
+   "pairs_screened": 1051,
+   "wall_s": 0.017
+  }
+ },
+ "twod-phosphorene-graphene-t5-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2290.0,
+   "new_shape": {
+    "aspect": 1.408531339203152,
+    "long_A": 70.0688,
+    "short_A": 49.745999999999995
+   },
+   "old": 2290.0,
+   "old_shape": {
+    "aspect": 1.408531339203152,
+    "long_A": 70.0688,
+    "short_A": 49.745999999999995
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 8.9453125,
+  "id": "twod-phosphorene-graphene-t5-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       27,
+       7
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       38,
+       9
+      ],
+      [
+       -4,
+       1
+      ]
+     ]
+    ],
+    "objective": 256.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       27,
+       7
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       38,
+       9
+      ],
+      [
+       -4,
+       1
+      ]
+     ]
+    ],
+    "objective": 256.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.3
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 256.0,
+   "new_shape": {
+    "aspect": 1.32509306086808,
+    "long_A": 23.624250412023656,
+    "short_A": 17.82837078366949
+   },
+   "old": 256.0,
+   "old_shape": {
+    "aspect": 1.32509306086808,
+    "long_A": 23.624250412023656,
+    "short_A": 17.82837078366949
+   }
+  },
+  "search_wall_s": 0.01,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 9,
+   "hnf_cells_bounded": 443,
+   "improvements": [
+    {
+     "hnf": [
+      15,
+      1,
+      4
+     ],
+     "n_atoms": 568,
+     "objective": 568.0,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      27,
+      7,
+      1
+     ],
+     "n_atoms": 256,
+     "objective": 256.0,
+     "t": 0.012
+    }
+   ],
+   "index_bound_final": 27,
+   "index_bound_initial": 243,
+   "n_ties_screened": 1,
+   "pairs_screened": 94,
+   "wall_s": 0.012
+  }
+ },
+ "twod-phosphorene-hbn-split-t15-n400": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.02273282994933923,
+   "new_shape": {
+    "aspect": 3.0291599114013654,
+    "long_A": 26.5312,
+    "short_A": 8.7586
+   },
+   "old": 0.016957901533489084,
+   "old_shape": {
+    "aspect": 4.922384856027219,
+    "long_A": 43.1132,
+    "short_A": 8.7586
+   }
+  },
+  "baseline_wall_s": 0.01,
+  "gap_ratio": 4.596597555853684,
+  "id": "twod-phosphorene-hbn-split-t15-n400",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       13,
+       10
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       19,
+       13
+      ],
+      [
+       -5,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.00494557760889669,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       13,
+       10
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       19,
+       13
+      ],
+      [
+       -5,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.00494557760889669,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.00494557760889669,
+   "new_shape": {
+    "aspect": 2.1275468633778036,
+    "long_A": 35.06201084763964,
+    "short_A": 16.48001811437111
+   },
+   "old": 0.00494557760889669,
+   "old_shape": {
+    "aspect": 2.1275468633778036,
+    "long_A": 35.06201084763964,
+    "short_A": 16.48001811437111
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 7,
+   "col1_hits": 31,
+   "hnf_cells_bounded": 1071,
+   "improvements": [
+    {
+     "hnf": [
+      8,
+      0,
+      2
+     ],
+     "n_atoms": 154,
+     "objective": 0.02273282994933923,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      8,
+      5,
+      3
+     ],
+     "n_atoms": 228,
+     "objective": 0.015885927431556812,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      8,
+      2,
+      4
+     ],
+     "n_atoms": 302,
+     "objective": 0.013838333983945628,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      8,
+      7,
+      5
+     ],
+     "n_atoms": 376,
+     "objective": 0.01298340503795492,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      10,
+      2,
+      2
+     ],
+     "n_atoms": 186,
+     "objective": 0.012679263401395025,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      10,
+      7,
+      3
+     ],
+     "n_atoms": 282,
+     "objective": 0.00855371858467091,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      13,
+      10,
+      3
+     ],
+     "n_atoms": 362,
+     "objective": 0.00494557760889669,
+     "t": 0.009
+    }
+   ],
+   "index_bound_final": 43,
+   "index_bound_initial": 44,
+   "n_ties_screened": 1,
+   "pairs_screened": 865,
+   "wall_s": 0.018
+  }
+ },
+ "twod-phosphorene-hbn-t15-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2048.0,
+   "new_shape": {
+    "aspect": 1.7268052475807874,
+    "long_A": 74.4481,
+    "short_A": 43.1132
+   },
+   "old": 2048.0,
+   "old_shape": {
+    "aspect": 1.7268052475807874,
+    "long_A": 74.4481,
+    "short_A": 43.1132
+   }
+  },
+  "baseline_wall_s": 0.05,
+  "gap_ratio": 5.657458563535911,
+  "id": "twod-phosphorene-hbn-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       13,
+       10
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       19,
+       13
+      ],
+      [
+       -5,
+       2
+      ]
+     ]
+    ],
+    "objective": 362.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       13,
+       10
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      [
+       19,
+       13
+      ],
+      [
+       -5,
+       2
+      ]
+     ]
+    ],
+    "objective": 362.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.5
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 362.0,
+   "new_shape": {
+    "aspect": 2.1275468633778036,
+    "long_A": 35.06201084763964,
+    "short_A": 16.48001811437111
+   },
+   "old": 362.0,
+   "old_shape": {
+    "aspect": 2.1275468633778036,
+    "long_A": 35.06201084763964,
+    "short_A": 16.48001811437111
+   }
+  },
+  "search_wall_s": 0.01,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 21,
+   "hnf_cells_bounded": 651,
+   "improvements": [
+    {
+     "hnf": [
+      13,
+      10,
+      3
+     ],
+     "n_atoms": 362,
+     "objective": 362.0,
+     "t": 0.003
+    }
+   ],
+   "index_bound_final": 39,
+   "index_bound_initial": 221,
+   "n_ties_screened": 1,
+   "pairs_screened": 385,
+   "wall_s": 0.014
+  }
+ },
+ "twod-phosphorene-hbn-t22-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 1036.0,
+   "new_shape": {
+    "aspect": 1.7309485208007804,
+    "long_A": 53.0624,
+    "short_A": 30.655099999999997
+   },
+   "old": 1036.0,
+   "old_shape": {
+    "aspect": 1.7309485208007804,
+    "long_A": 53.0624,
+    "short_A": 30.655099999999997
+   }
+  },
+  "baseline_wall_s": 0.03,
+  "gap_ratio": 5.285714285714286,
+  "id": "twod-phosphorene-hbn-t22-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       21,
+       12
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       32,
+       18
+      ],
+      [
+       -12,
+       -5
+      ]
+     ]
+    ],
+    "objective": 196.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       21,
+       12
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       32,
+       18
+      ],
+      [
+       -12,
+       -5
+      ]
+     ]
+    ],
+    "objective": 196.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.3
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 196.0,
+   "new_shape": {
+    "aspect": 1.7988674370580946,
+    "long_A": 23.84430202312493,
+    "short_A": 13.255174634836015
+   },
+   "old": 196.0,
+   "old_shape": {
+    "aspect": 1.7988674370580946,
+    "long_A": 23.84430202312493,
+    "short_A": 13.255174634836015
+   }
+  },
+  "search_wall_s": 0.01,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 6,
+   "hnf_cells_bounded": 299,
+   "improvements": [
+    {
+     "hnf": [
+      16,
+      15,
+      5
+     ],
+     "n_atoms": 746,
+     "objective": 746.0,
+     "t": 0.003
+    },
+    {
+     "hnf": [
+      19,
+      3,
+      2
+     ],
+     "n_atoms": 356,
+     "objective": 356.0,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      21,
+      12,
+      1
+     ],
+     "n_atoms": 196,
+     "objective": 196.0,
+     "t": 0.007
+    }
+   ],
+   "index_bound_final": 21,
+   "index_bound_initial": 112,
+   "n_ties_screened": 1,
+   "pairs_screened": 63,
+   "wall_s": 0.008
+  }
+ },
+ "twod-phosphorene-mos2-split-t0-n600": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.013143905652024168,
+   "new_shape": {
+    "aspect": 1.9689539424108875,
+    "long_A": 43.1132,
+    "short_A": 21.8965
+   },
+   "old": 0.013143905652024168,
+   "old_shape": {
+    "aspect": 1.9689539424108875,
+    "long_A": 43.1132,
+    "short_A": 21.8965
+   }
+  },
+  "baseline_wall_s": 0.01,
+  "gap_ratio": 3.002235761794036,
+  "id": "twod-phosphorene-mos2-split-t0-n600",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       50,
+       20
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       52,
+       20
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.004378039133132505,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       50,
+       20
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       52,
+       20
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.004378039133132505,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.2
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.004378039133132505,
+   "new_shape": {
+    "aspect": 1.5665096368073452,
+    "long_A": 34.301078262352036,
+    "short_A": 21.8965
+   },
+   "old": 0.004378039133132505,
+   "old_shape": {
+    "aspect": 1.5665096368073452,
+    "long_A": 34.301078262352036,
+    "short_A": 21.8965
+   }
+  },
+  "search_wall_s": 0.06,
+  "stats": {
+   "candidates_exact": 4,
+   "col1_hits": 54,
+   "hnf_cells_bounded": 2913,
+   "improvements": [
+    {
+     "hnf": [
+      13,
+      0,
+      5
+     ],
+     "n_atoms": 596,
+     "objective": 0.013143905652024168,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      43,
+      17,
+      1
+     ],
+     "n_atoms": 391,
+     "objective": 0.009897451616706743,
+     "t": 0.038
+    },
+    {
+     "hnf": [
+      48,
+      19,
+      1
+     ],
+     "n_atoms": 435,
+     "objective": 0.00754415230277572,
+     "t": 0.043
+    },
+    {
+     "hnf": [
+      50,
+      20,
+      1
+     ],
+     "n_atoms": 452,
+     "objective": 0.004378039133132505,
+     "t": 0.044
+    }
+   ],
+   "index_bound_final": 66,
+   "index_bound_initial": 68,
+   "n_ties_screened": 2,
+   "pairs_screened": 15181,
+   "wall_s": 0.057
+  }
+ },
+ "twod-phosphorene-mos2-t22-e0.01": {
+  "baseline": {
+   "construction": null,
+   "new": null,
+   "new_shape": null,
+   "old": 2965.0,
+   "old_shape": {
+    "aspect": 15.524444545931999,
+    "long_A": 271.9448,
+    "short_A": 17.5172
+   }
+  },
+  "baseline_wall_s": 0.05,
+  "gap_ratio": null,
+  "id": "twod-phosphorene-mos2-t22-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       15,
+       2
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     [
+      [
+       18,
+       1
+      ],
+      [
+       -7,
+       8
+      ]
+     ]
+    ],
+    "objective": 813.0,
+    "reward": null,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       15,
+       2
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     [
+      [
+       18,
+       1
+      ],
+      [
+       -7,
+       8
+      ]
+     ]
+    ],
+    "objective": 813.0,
+    "reward": null,
+    "valid": true,
+    "wall_s": 0.6
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 813.0,
+   "new_shape": {
+    "aspect": 1.835643630050575,
+    "long_A": 49.745999999999995,
+    "short_A": 27.10003139260174
+   },
+   "old": 388.0,
+   "old_shape": {
+    "aspect": 20.697680522284436,
+    "long_A": 113.69938331090455,
+    "short_A": 5.493339371457037
+   }
+  },
+  "search_wall_s": 0.07,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 68,
+   "hnf_cells_bounded": 4862,
+   "improvements": [
+    {
+     "hnf": [
+      15,
+      2,
+      6
+     ],
+     "n_atoms": 813,
+     "objective": 813.0,
+     "t": 0.005
+    }
+   ],
+   "index_bound_final": 90,
+   "index_bound_initial": 335,
+   "n_ties_screened": 1,
+   "pairs_screened": 27875,
+   "shape_skipped": 9,
+   "wall_s": 0.068
+  }
+ },
+ "twod-phosphorene-mos2-t30-e0.005": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2708.0,
+   "new_shape": {
+    "aspect": 1.3398207300429117,
+    "long_A": 76.2772,
+    "short_A": 56.930899999999994
+   },
+   "old": 2708.0,
+   "old_shape": {
+    "aspect": 1.3398207300429117,
+    "long_A": 76.2772,
+    "short_A": 56.930899999999994
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 2.3066439522998294,
+  "id": "twod-phosphorene-mos2-t30-e0.005",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       130,
+       53
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       157,
+       64
+      ],
+      [
+       -77,
+       -30
+      ]
+     ]
+    ],
+    "objective": 1174.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       130,
+       77
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       157,
+       93
+      ],
+      [
+       -80,
+       -46
+      ]
+     ]
+    ],
+    "objective": 1174.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.8
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 1174.0,
+   "new_shape": {
+    "aspect": 2.5511912642343795,
+    "long_A": 70.07279707967989,
+    "short_A": 27.4666968572852
+   },
+   "old": 1174.0,
+   "old_shape": {
+    "aspect": 2.5511912642343795,
+    "long_A": 70.07279707967989,
+    "short_A": 27.4666968572852
+   }
+  },
+  "search_wall_s": 0.15,
+  "stats": {
+   "candidates_exact": 5,
+   "col1_hits": 85,
+   "hnf_cells_bounded": 16439,
+   "improvements": [
+    {
+     "hnf": [
+      23,
+      0,
+      13
+     ],
+     "n_atoms": 2708,
+     "objective": 2708.0,
+     "t": 0.007
+    },
+    {
+     "hnf": [
+      28,
+      9,
+      9
+     ],
+     "n_atoms": 2283,
+     "objective": 2283.0,
+     "t": 0.011
+    },
+    {
+     "hnf": [
+      83,
+      23,
+      3
+     ],
+     "n_atoms": 2250,
+     "objective": 2250.0,
+     "t": 0.072
+    },
+    {
+     "hnf": [
+      111,
+      51,
+      2
+     ],
+     "n_atoms": 2010,
+     "objective": 2010.0,
+     "t": 0.123
+    },
+    {
+     "hnf": [
+      130,
+      53,
+      1
+     ],
+     "n_atoms": 1174,
+     "objective": 1174.0,
+     "t": 0.152
+    }
+   ],
+   "index_bound_final": 130,
+   "index_bound_initial": 301,
+   "n_ties_screened": 2,
+   "pairs_screened": 49867,
+   "wall_s": 0.152
+  }
+ },
+ "twod-sns-graphene-split-t10-n400": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.013623420484770055,
+   "new_shape": {
+    "aspect": 2.146515920627596,
+    "long_A": 27.909,
+    "short_A": 13.001999999999999
+   },
+   "old": 0.013623420484770055,
+   "old_shape": {
+    "aspect": 2.146515920627596,
+    "long_A": 27.909,
+    "short_A": 13.001999999999999
+   }
+  },
+  "baseline_wall_s": 0.01,
+  "gap_ratio": 4.1996489957376735,
+  "id": "twod-sns-graphene-split-t10-n400",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       30,
+       27
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       53,
+       47
+      ],
+      [
+       -10,
+       -7
+      ]
+     ]
+    ],
+    "objective": 0.003243942648206266,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       30,
+       27
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       53,
+       47
+      ],
+      [
+       -10,
+       -7
+      ]
+     ]
+    ],
+    "objective": 0.003243942648206266,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.003243942648206266,
+   "new_shape": {
+    "aspect": 3.2069424320663624,
+    "long_A": 40.79869553061716,
+    "short_A": 12.721991864484114
+   },
+   "old": 0.003243942648206266,
+   "old_shape": {
+    "aspect": 3.2069424320663624,
+    "long_A": 40.79869553061716,
+    "short_A": 12.721991864484114
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 6,
+   "col1_hits": 29,
+   "hnf_cells_bounded": 894,
+   "improvements": [
+    {
+     "hnf": [
+      7,
+      0,
+      3
+     ],
+     "n_atoms": 220,
+     "objective": 0.013623420484770055,
+     "t": 0.002
+    },
+    {
+     "hnf": [
+      11,
+      0,
+      3
+     ],
+     "n_atoms": 348,
+     "objective": 0.012029817841833657,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      13,
+      3,
+      2
+     ],
+     "n_atoms": 274,
+     "objective": 0.01110401302924724,
+     "t": 0.008
+    },
+    {
+     "hnf": [
+      15,
+      6,
+      2
+     ],
+     "n_atoms": 314,
+     "objective": 0.008715247674138338,
+     "t": 0.01
+    },
+    {
+     "hnf": [
+      21,
+      18,
+      1
+     ],
+     "n_atoms": 222,
+     "objective": 0.004064490947196742,
+     "t": 0.015
+    },
+    {
+     "hnf": [
+      30,
+      27,
+      1
+     ],
+     "n_atoms": 318,
+     "objective": 0.003243942648206266,
+     "t": 0.019
+    }
+   ],
+   "index_bound_final": 38,
+   "index_bound_initial": 39,
+   "n_ties_screened": 1,
+   "pairs_screened": 642,
+   "wall_s": 0.022
+  }
+ },
+ "twod-sns-graphene-t10-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 1182.0,
+   "new_shape": {
+    "aspect": 2.1027094732678493,
+    "long_A": 63.792,
+    "short_A": 30.337999999999997
+   },
+   "old": 888.0,
+   "old_shape": {
+    "aspect": 8.586063682510384,
+    "long_A": 111.636,
+    "short_A": 13.001999999999999
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 5.324324324324325,
+  "id": "twod-sns-graphene-t10-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       21,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       37,
+       31
+      ],
+      [
+       -7,
+       -4
+      ]
+     ]
+    ],
+    "objective": 222.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       21,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       37,
+       31
+      ],
+      [
+       -7,
+       -4
+      ]
+     ]
+    ],
+    "objective": 222.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.4
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 222.0,
+   "new_shape": {
+    "aspect": 2.249879973716848,
+    "long_A": 28.622954721691475,
+    "short_A": 12.721991864484114
+   },
+   "old": 222.0,
+   "old_shape": {
+    "aspect": 2.249879973716848,
+    "long_A": 28.622954721691475,
+    "short_A": 12.721991864484114
+   }
+  },
+  "search_wall_s": 0.01,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 6,
+   "hnf_cells_bounded": 229,
+   "improvements": [
+    {
+     "hnf": [
+      12,
+      9,
+      4
+     ],
+     "n_atoms": 506,
+     "objective": 506.0,
+     "t": 0.003
+    },
+    {
+     "hnf": [
+      21,
+      18,
+      1
+     ],
+     "n_atoms": 222,
+     "objective": 222.0,
+     "t": 0.008
+    }
+   ],
+   "index_bound_final": 21,
+   "index_bound_initial": 113,
+   "n_ties_screened": 1,
+   "pairs_screened": 51,
+   "wall_s": 0.008
+  }
+ },
+ "twod-sns-graphene-t15-e0.01": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 2420.0,
+   "new_shape": {
+    "aspect": 2.5001755706044637,
+    "long_A": 99.68199999999999,
+    "short_A": 39.870000000000005
+   },
+   "old": 2420.0,
+   "old_shape": {
+    "aspect": 2.5001755706044637,
+    "long_A": 99.68199999999999,
+    "short_A": 39.870000000000005
+   }
+  },
+  "baseline_wall_s": 0.04,
+  "gap_ratio": 5.5504587155963305,
+  "id": "twod-sns-graphene-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       41,
+       28
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       74,
+       50
+      ],
+      [
+       -19,
+       -11
+      ]
+     ]
+    ],
+    "objective": 436.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       41,
+       28
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       74,
+       50
+      ],
+      [
+       -19,
+       -11
+      ]
+     ]
+    ],
+    "objective": 436.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.4
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 436.0,
+   "new_shape": {
+    "aspect": 3.0807670361488255,
+    "long_A": 46.98918953333848,
+    "short_A": 15.25243193723543
+   },
+   "old": 436.0,
+   "old_shape": {
+    "aspect": 3.0807670361488255,
+    "long_A": 46.98918953333848,
+    "short_A": 15.25243193723543
+   }
+  },
+  "search_wall_s": 0.02,
+  "stats": {
+   "candidates_exact": 3,
+   "col1_hits": 25,
+   "hnf_cells_bounded": 916,
+   "improvements": [
+    {
+     "hnf": [
+      10,
+      7,
+      9
+     ],
+     "n_atoms": 944,
+     "objective": 944.0,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      15,
+      2,
+      3
+     ],
+     "n_atoms": 478,
+     "objective": 478.0,
+     "t": 0.005
+    },
+    {
+     "hnf": [
+      41,
+      28,
+      1
+     ],
+     "n_atoms": 436,
+     "objective": 436.0,
+     "t": 0.019
+    }
+   ],
+   "index_bound_final": 41,
+   "index_bound_initial": 231,
+   "n_ties_screened": 1,
+   "pairs_screened": 1354,
+   "wall_s": 0.019
+  }
+ },
+ "twod-ws2-mose2-t17.5-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.03383938931043007,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 20.67691515482907,
+    "short_A": 20.676915154829068
+   },
+   "old": 0.03383938931043007,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 20.67691515482907,
+    "short_A": 20.676915154829068
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 1.6587530684239442,
+  "id": "twod-ws2-mose2-t17.5-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       35,
+       31
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       38,
+       34
+      ],
+      [
+       -11,
+       -9
+      ]
+     ]
+    ],
+    "objective": 0.020400498395207745,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       35,
+       31
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       38,
+       34
+      ],
+      [
+       -11,
+       -9
+      ]
+     ]
+    ],
+    "objective": 0.020400498395207745,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.020400498395208633,
+   "new_shape": {
+    "aspect": 2.369680277038364,
+    "long_A": 26.940952609735238,
+    "short_A": 11.369024281793049
+   },
+   "old": 0.020400498395208633,
+   "old_shape": {
+    "aspect": 2.369680277038364,
+    "long_A": 26.940952609735238,
+    "short_A": 11.369024281793049
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 46,
+   "hnf_cells_bounded": 1949,
+   "improvements": [
+    {
+     "hnf": [
+      9,
+      2,
+      5
+     ],
+     "n_atoms": 261,
+     "objective": 0.02990899144150405,
+     "t": 0.003
+    },
+    {
+     "hnf": [
+      35,
+      8,
+      1
+     ],
+     "n_atoms": 201,
+     "objective": 0.020400498395208633,
+     "t": 0.02
+    }
+   ],
+   "index_bound_final": 53,
+   "index_bound_initial": 53,
+   "n_ties_screened": 3,
+   "pairs_screened": 10904,
+   "wall_s": 0.032
+  }
+ },
+ "twod-ws2-mose2-t27-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.03383938931043029,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 20.67691515482907,
+    "short_A": 20.676915154829068
+   },
+   "old": 0.03383938931043029,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 20.67691515482907,
+    "short_A": 20.676915154829068
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 1.4291497314978454,
+  "id": "twod-ws2-mose2-t27-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       12,
+       1
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      [
+       13,
+       3
+      ],
+      [
+       -6,
+       2
+      ]
+     ]
+    ],
+    "objective": 0.02367798738272464,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       8,
+       7
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     [
+      [
+       9,
+       11
+      ],
+      [
+       -4,
+       0
+      ]
+     ]
+    ],
+    "objective": 0.02367798738272464,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.02367798738272464,
+   "new_shape": {
+    "aspect": 1.4255728899344742,
+    "long_A": 25.027749102146597,
+    "short_A": 17.556274588875624
+   },
+   "old": 0.02367798738272464,
+   "old_shape": {
+    "aspect": 1.4255728899344742,
+    "long_A": 25.027749102146597,
+    "short_A": 17.556274588875624
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 42,
+   "hnf_cells_bounded": 1766,
+   "improvements": [
+    {
+     "hnf": [
+      8,
+      7,
+      6
+     ],
+     "n_atoms": 276,
+     "objective": 0.02367798738272464,
+     "t": 0.002
+    }
+   ],
+   "index_bound_final": 53,
+   "index_bound_initial": 53,
+   "n_ties_screened": 6,
+   "pairs_screened": 13460,
+   "wall_s": 0.034
+  }
+ },
+ "twod-wse2-graphene-t15-e0.01": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 599.0,
+   "new_shape": {
+    "aspect": 1.0,
+    "long_A": 31.308284590504154,
+    "short_A": 31.308284590504154
+   },
+   "old": 599.0,
+   "old_shape": {
+    "aspect": 1.0,
+    "long_A": 31.308284590504154,
+    "short_A": 31.308284590504154
+   }
+  },
+  "baseline_wall_s": 0.08,
+  "gap_ratio": 1.2881720430107526,
+  "id": "twod-wse2-graphene-t15-e0.01",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       71,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       105,
+       27
+      ],
+      [
+       -28,
+       -6
+      ]
+     ]
+    ],
+    "objective": 465.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       71,
+       18
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       105,
+       27
+      ],
+      [
+       -28,
+       -6
+      ]
+     ]
+    ],
+    "objective": 465.0,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.5
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 465.0,
+   "new_shape": {
+    "aspect": 2.935821455580638,
+    "long_A": 44.154794122495915,
+    "short_A": 15.040013430845068
+   },
+   "old": 465.0,
+   "old_shape": {
+    "aspect": 2.935821455580638,
+    "long_A": 44.154794122495915,
+    "short_A": 15.040013430845068
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 1,
+   "col1_hits": 53,
+   "hnf_cells_bounded": 3708,
+   "improvements": [
+    {
+     "hnf": [
+      71,
+      18,
+      1
+     ],
+     "n_atoms": 465,
+     "objective": 465.0,
+     "t": 0.034
+    }
+   ],
+   "index_bound_final": 71,
+   "index_bound_initial": 92,
+   "n_ties_screened": 3,
+   "pairs_screened": 17876,
+   "wall_s": 0.034
+  }
+ },
+ "twod-wse2-mos2-t17.5-n300": {
+  "baseline": {
+   "construction": "symmetric",
+   "new": 0.03687930437177056,
+   "new_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 19.96362662443876,
+    "short_A": 19.963626624438756
+   },
+   "old": 0.03687930437177056,
+   "old_shape": {
+    "aspect": 1.0000000000000002,
+    "long_A": 19.96362662443876,
+    "short_A": 19.963626624438756
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 1.5242656873142226,
+  "id": "twod-wse2-mos2-t17.5-n300",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       32,
+       17
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       37,
+       20
+      ],
+      [
+       -11,
+       -5
+      ]
+     ]
+    ],
+    "objective": 0.024194800603792088,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       32,
+       17
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      [
+       37,
+       20
+      ],
+      [
+       -11,
+       -5
+      ]
+     ]
+    ],
+    "objective": 0.024194800603792088,
+    "reward": 1.0,
+    "valid": true,
+    "wall_s": 0.1
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.024194800603792643,
+   "new_shape": {
+    "aspect": 2.3629078131263044,
+    "long_A": 26.86432779728538,
+    "short_A": 11.36918150088211
+   },
+   "old": 0.024194800603792643,
+   "old_shape": {
+    "aspect": 2.3629078131263044,
+    "long_A": 26.86432779728538,
+    "short_A": 11.36918150088211
+   }
+  },
+  "search_wall_s": 0.03,
+  "stats": {
+   "candidates_exact": 2,
+   "col1_hits": 42,
+   "hnf_cells_bounded": 1652,
+   "improvements": [
+    {
+     "hnf": [
+      6,
+      2,
+      7
+     ],
+     "n_atoms": 261,
+     "objective": 0.026411030528053825,
+     "t": 0.004
+    },
+    {
+     "hnf": [
+      16,
+      7,
+      2
+     ],
+     "n_atoms": 201,
+     "objective": 0.024194800603792643,
+     "t": 0.011
+    }
+   ],
+   "index_bound_final": 49,
+   "index_bound_initial": 49,
+   "n_ties_screened": 3,
+   "pairs_screened": 12381,
+   "wall_s": 0.035
+  }
+ },
+ "twod-wse2-phos-mos2-n1500": {
+  "baseline": {
+   "construction": "rounding",
+   "new": 0.03667052321378883,
+   "new_shape": {
+    "aspect": 1.0804075613205997,
+    "long_A": 39.4137,
+    "short_A": 36.480399999999996
+   },
+   "old": 0.03667052321378883,
+   "old_shape": {
+    "aspect": 1.0804075613205997,
+    "long_A": 39.4137,
+    "short_A": 36.480399999999996
+   }
+  },
+  "baseline_wall_s": 0.02,
+  "gap_ratio": 2.0984201591754243,
+  "id": "twod-wse2-phos-mos2-n1500",
+  "ladder": {
+   "random_local": {
+    "matrices": [
+     [
+      [
+       21,
+       10
+      ],
+      [
+       2,
+       9
+      ]
+     ],
+     [
+      [
+       22,
+       15
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     [
+      [
+       24,
+       13
+      ],
+      [
+       -3,
+       6
+      ]
+     ]
+    ],
+    "objective": 0.02253730329693293,
+    "reward": 0.6567881830205107,
+    "valid": true,
+    "wall_s": 300.0
+   },
+   "rounding_all": {
+    "matrices": [
+     [
+      [
+       21,
+       10
+      ],
+      [
+       2,
+       9
+      ]
+     ],
+     [
+      [
+       22,
+       15
+      ],
+      [
+       0,
+       5
+      ]
+     ],
+     [
+      [
+       24,
+       13
+      ],
+      [
+       -3,
+       6
+      ]
+     ]
+    ],
+    "objective": 0.02253730329693293,
+    "reward": 0.6567881830205107,
+    "valid": true,
+    "wall_s": 0.6
+   }
+  },
+  "max_aspect": 4.0,
+  "optimum": {
+   "new": 0.017475300670099614,
+   "new_shape": {
+    "aspect": 3.0485111229557673,
+    "long_A": 62.112214617416434,
+    "short_A": 20.374606525035027
+   },
+   "old": 0.017475300670099614,
+   "old_shape": {
+    "aspect": 3.0485111229557673,
+    "long_A": 62.112214617416434,
+    "short_A": 20.374606525035027
+   }
+  },
+  "search_wall_s": 0.82,
+  "stats": {
+   "candidates_exact": 8,
+   "col1_hits": 101,
+   "hnf_cells_bounded": 9199,
+   "improvements": [
+    {
+     "hnf": [
+      11,
+      6,
+      8
+     ],
+     "n_atoms": 1219,
+     "objective": 0.036311484357111734,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      11,
+      10,
+      9
+     ],
+     "n_atoms": 1368,
+     "objective": 0.03629273058436078,
+     "t": 0.006
+    },
+    {
+     "hnf": [
+      12,
+      0,
+      9
+     ],
+     "n_atoms": 1488,
+     "objective": 0.03412366214711482,
+     "t": 0.011
+    },
+    {
+     "hnf": [
+      12,
+      11,
+      9
+     ],
+     "n_atoms": 1488,
+     "objective": 0.03356157043431185,
+     "t": 0.012
+    },
+    {
+     "hnf": [
+      22,
+      15,
+      5
+     ],
+     "n_atoms": 1496,
+     "objective": 0.02253730329693293,
+     "t": 0.043
+    },
+    {
+     "hnf": [
+      52,
+      6,
+      1
+     ],
+     "n_atoms": 718,
+     "objective": 0.020397747998033067,
+     "t": 0.115
+    },
+    {
+     "hnf": [
+      53,
+      6,
+      1
+     ],
+     "n_atoms": 731,
+     "objective": 0.01892768643988718,
+     "t": 0.119
+    },
+    {
+     "hnf": [
+      87,
+      6,
+      1
+     ],
+     "n_atoms": 1206,
+     "objective": 0.017475300670099614,
+     "t": 0.325
+    }
+   ],
+   "index_bound_final": 111,
+   "index_bound_initial": 114,
+   "n_ties_screened": 1,
+   "pairs_screened": 1960731,
+   "wall_s": 0.817
+  }
+ }
+}

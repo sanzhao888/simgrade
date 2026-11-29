@@ -1,0 +1,34 @@
+{
+ "family": "twod",
+ "id": "twod-mos2-graphene-t10-e0.01",
+ "layers": [
+  {
+   "a": 3.161,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoS2",
+   "rot_order": 3,
+   "source": "2H-MoS2, Schonfeld, Huang & Moss, Acta Cryst. B (1983), doi:10.1107/S0108768183002645; COD 9007660"
+  },
+  {
+   "a": 2.464,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "graphene",
+   "rot_order": 6,
+   "source": "graphite, Trucano & Chen, Nature (1975), doi:10.1038/258136a0; COD 9011577"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 3000,
+ "max_strain": 0.01,
+ "objective": "min_atoms",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   9.5,
+   10.5
+  ]
+ ]
+}

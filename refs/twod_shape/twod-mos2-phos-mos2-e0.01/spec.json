@@ -1,0 +1,47 @@
+{
+ "family": "twod",
+ "id": "twod-mos2-phos-mos2-e0.01",
+ "layers": [
+  {
+   "a": 3.161,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoS2",
+   "rot_order": 3,
+   "source": "2H-MoS2, Schonfeld, Huang & Moss, Acta Cryst. B (1983), doi:10.1107/S0108768183002645; COD 9007660"
+  },
+  {
+   "a": 3.3164,
+   "atoms_per_cell": 4,
+   "b": 4.3793,
+   "lattice": "rectangular",
+   "name": "phosphorene",
+   "rot_order": 2,
+   "source": "black P, Lange, Schmidt & Nilges, Inorg. Chem. (2007), doi:10.1021/ic062192q; COD 4307698"
+  },
+  {
+   "a": 3.161,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoS2",
+   "rot_order": 3,
+   "source": "2H-MoS2, Schonfeld, Huang & Moss, Acta Cryst. B (1983), doi:10.1107/S0108768183002645; COD 9007660"
+  }
+ ],
+ "max_atoms": 4000,
+ "max_strain": 0.01,
+ "objective": "min_atoms",
+ "reference_layer": 1,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   -1.0,
+   1.0
+  ],
+  [
+   -1.0,
+   1.0
+  ]
+ ],
+ "max_aspect": 4.0
+}

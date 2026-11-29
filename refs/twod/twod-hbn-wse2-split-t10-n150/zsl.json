@@ -1,0 +1,33 @@
+{
+ "tool": "pymatgen ZSLGenerator",
+ "matches": 511,
+ "wall_s": 1.3,
+ "timed_out": false,
+ "best_objective": 0.011400025630527999,
+ "best_n_atoms": 142,
+ "best_matrices": [
+  [
+   [
+    4,
+    1
+   ],
+   [
+    -2,
+    9
+   ]
+  ],
+  [
+   [
+    3,
+    2
+   ],
+   [
+    -2,
+    6
+   ]
+  ]
+ ],
+ "optimum": 0.011400025630528221,
+ "never_better": true,
+ "agrees_with_optimum": true
+}

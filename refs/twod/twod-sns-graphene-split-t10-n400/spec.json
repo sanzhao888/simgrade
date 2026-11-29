@@ -1,0 +1,35 @@
+{
+ "family": "twod",
+ "id": "twod-sns-graphene-split-t10-n400",
+ "layers": [
+  {
+   "a": 3.987,
+   "atoms_per_cell": 4,
+   "b": 4.334,
+   "lattice": "rectangular",
+   "name": "SnS",
+   "rot_order": 1,
+   "source": "SnS, Wiedemeier & von Schnering, Z. Kristallogr. (1978); COD 8104281"
+  },
+  {
+   "a": 2.464,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "graphene",
+   "rot_order": 6,
+   "source": "graphite, Trucano & Chen, Nature (1975), doi:10.1038/258136a0; COD 9011577"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 400,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "split",
+ "twist_windows": [
+  [
+   9.5,
+   10.5
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "family": "twod",
+ "id": "twod-phosphorene-graphene-t5-e0.01",
+ "layers": [
+  {
+   "a": 3.3164,
+   "atoms_per_cell": 4,
+   "b": 4.3793,
+   "lattice": "rectangular",
+   "name": "phosphorene",
+   "rot_order": 2,
+   "source": "black P, Lange, Schmidt & Nilges, Inorg. Chem. (2007), doi:10.1021/ic062192q; COD 4307698"
+  },
+  {
+   "a": 2.464,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "graphene",
+   "rot_order": 6,
+   "source": "graphite, Trucano & Chen, Nature (1975), doi:10.1038/258136a0; COD 9011577"
+  }
+ ],
+ "max_atoms": 3000,
+ "max_strain": 0.01,
+ "objective": "min_atoms",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   4.5,
+   5.5
+  ]
+ ],
+ "max_aspect": 4.0
+}

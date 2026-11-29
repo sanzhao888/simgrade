@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-10-13T21:54:25+03:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Mo Te2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2310356","6.33","","3.469","","13.86","","90","","93.917","","90","","303.638","","","","","","","","","","","","","2","P 1 21/m 1","-P 2yb","11","","","","- Mo Te2 -","- Mo Te2 -","- Mo4 Te8 -","4","1","","Brown, B.E.","The crystal structures of W Te2 and high-temperature Mo Te2","Acta Crystallographica (1,1948-23,1967)","1966","20","","268","274","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"2310465","3.519","","3.519","","13.964","","90","","90","","120","","149.754","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","","","- Mo Te2 -","- Mo Te2 -","- Mo2 Te4 -","2","0.0833333","","Puotinen, D.; Newnham, R.E.","The crystal structure of Mo Te2","Acta Crystallographica (1,1948-23,1967)","1961","14","","691","692","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"9009147","3.5182","","3.5182","","13.9736","","90","","90","","120","","149.789","","","","","","","","","","","","","2","P 63/m m c","-P 6c 2c","194","","","","- Mo Te2 -","- Mo Te2 -","- Mo2 Te4 -","2","0.0833333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York","Crystal Structures","1963","1","","280","281","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","08:06:30",""

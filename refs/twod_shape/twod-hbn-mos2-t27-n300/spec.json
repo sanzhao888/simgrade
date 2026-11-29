@@ -1,0 +1,34 @@
+{
+ "family": "twod",
+ "id": "twod-hbn-mos2-t27-n300",
+ "layers": [
+  {
+   "a": 2.50399,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "hBN",
+   "rot_order": 3,
+   "source": "h-BN, R. W. G. Wyckoff, Crystal Structures (1963); COD 9008997"
+  },
+  {
+   "a": 3.161,
+   "atoms_per_cell": 3,
+   "lattice": "hexagonal",
+   "name": "MoS2",
+   "rot_order": 3,
+   "source": "2H-MoS2, Schonfeld, Huang & Moss, Acta Cryst. B (1983), doi:10.1107/S0108768183002645; COD 9007660"
+  }
+ ],
+ "max_atoms": 300,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   26.5,
+   27.5
+  ]
+ ],
+ "max_aspect": 4.0
+}

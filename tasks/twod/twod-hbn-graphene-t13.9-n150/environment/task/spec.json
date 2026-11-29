@@ -1,0 +1,34 @@
+{
+ "family": "twod",
+ "id": "twod-hbn-graphene-t13.9-n150",
+ "layers": [
+  {
+   "a": 2.50399,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "hBN",
+   "rot_order": 3,
+   "source": "h-BN, R. W. G. Wyckoff, Crystal Structures (1963); COD 9008997"
+  },
+  {
+   "a": 2.464,
+   "atoms_per_cell": 2,
+   "lattice": "hexagonal",
+   "name": "graphene",
+   "rot_order": 6,
+   "source": "graphite, Trucano & Chen, Nature (1975), doi:10.1038/258136a0; COD 9011577"
+  }
+ ],
+ "max_aspect": 4,
+ "max_atoms": 150,
+ "max_strain": null,
+ "objective": "min_strain",
+ "reference_layer": 0,
+ "strain_mode": "ref",
+ "twist_windows": [
+  [
+   13.4,
+   14.4
+  ]
+ ]
+}
