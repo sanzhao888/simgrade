@@ -1,0 +1,12 @@
+{
+ "solver": "grid",
+ "trials": 432,
+ "wall_s": 55.42627549171448,
+ "core_s": 110.85255289077759,
+ "gamma": 298.0255254024856,
+ "reward": 0.0,
+ "valid": true,
+ "beat_oracle": false,
+ "gamma_oracle_at_run": 289.4039088490225,
+ "gamma_baseline": 298.025525151548
+}

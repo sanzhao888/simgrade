@@ -1,0 +1,86 @@
+{
+ "adopted": [
+  "probe50-alt-gb-ni-fh-s41-833-t011-s0",
+  "probe50-combined-gb-ni-fh-s41-833-t011-s0"
+ ],
+ "alt_large": {
+  "core_s": 1455.60737991333,
+  "n_chains": 8,
+  "n_quench": 88,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 181.95092153549194,
+  "workers": 8
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 931.7310693969338,
+  "gamma_relaxed_file": 931.7310690334847,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 153.3483009338379,
+  "grid_points": 432,
+  "translation": [
+   1.244507957702307,
+   20.660747918197234,
+   0.0
+  ],
+  "wall_s": 19.168536901474
+ },
+ "gamma_asbuilt": 931.7310690334847,
+ "gamma_baseline": 736.7712901186078,
+ "gamma_oracle": 729.2678973537437,
+ "gamma_oracle_main": 729.5233739037355,
+ "id": "gb-ni-fh-s41-833-t011-s0",
+ "oracle_history": [
+  {
+   "gamma": 729.5233739037355,
+   "source": "main search",
+   "ts": "2026-10-13T15:56:12Z"
+  },
+  {
+   "gamma": 729.2678973537437,
+   "previous": 729.5233739037355,
+   "source": "alt_large (alternative method, 8 cores)",
+   "ts": "2026-10-13T15:59:14Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 4587.256631851196,
+  "grip_trials": 800,
+  "last_improvement_at": 55,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "valid": 1289,
+  "wall_s": 573.4070777893066,
+  "workers": 8
+ },
+ "probes": {
+  "alt50": {
+   "core_s": 5128.678500652313,
+   "file": "probe_alt50.xyz",
+   "gamma": 736.7712894407365,
+   "n_chains": 4,
+   "n_quench": 428,
+   "n_scan": 432,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2564.3392493724823,
+   "where": "modal gb-ok",
+   "workers": 2
+  },
+  "combined50": {
+   "core_s": 5120.198632240295,
+   "file": "probe_combined50.xyz",
+   "gamma": 735.8370463784465,
+   "grip": 296,
+   "quench": 294,
+   "refine": 294,
+   "seed0": 5,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2560.099313735962,
+   "where": "modal gb-ok",
+   "workers": 2
+  }
+ }
+}

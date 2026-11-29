@@ -1,0 +1,59 @@
+{
+ "adopted": [
+  "search-gb-al-ea-s315-o195-tilt-s0"
+ ],
+ "alt_large": {
+  "core_s": 739.7693014144897,
+  "n_chains": 8,
+  "n_quench": 28,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 184.94232439994812,
+  "workers": 4
+ },
+ "asbuilt": {
+  "reason": "atoms overlap: min distance 1.359 A",
+  "valid": false
+ },
+ "baseline": {
+  "core_s": 121.82168388366699,
+  "grid_points": 432,
+  "translation": [
+   12.75056274315472,
+   5.963529659181185,
+   1.0
+  ],
+  "wall_s": 30.45542025566101
+ },
+ "gamma_baseline": 510.8318057175996,
+ "gamma_oracle": 442.15357373310815,
+ "gamma_oracle_main": 446.5390085541122,
+ "id": "gb-al-ea-s315-o195-tilt-s0",
+ "oracle_history": [
+  {
+   "gamma": 446.5390085541122,
+   "source": "main search",
+   "ts": "2026-10-15T01:35:32Z"
+  },
+  {
+   "gamma": 442.15357373310815,
+   "previous": 446.5390085541122,
+   "source": "alt_large (alternative method, 8 cores)",
+   "ts": "2026-10-15T01:38:37Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 6969.28989982605,
+  "grip_trials": 800,
+  "last_improvement_at": 1335,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "stopped_early": null,
+  "trials_done": 1400,
+  "valid": 1399,
+  "wall_s": 1742.3224742412567,
+  "workers": 4
+ },
+ "reverify_max_diff": 0.0,
+ "where": "box1"
+}

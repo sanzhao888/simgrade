@@ -1,0 +1,12 @@
+{
+ "solver": "perturb",
+ "trials": 8002,
+ "wall_s": 1800.353202342987,
+ "core_s": 3600.7064085006714,
+ "gamma": 508.88162062142663,
+ "reward": 0.0,
+ "valid": true,
+ "beat_oracle": false,
+ "gamma_oracle_at_run": 418.9244320304703,
+ "gamma_baseline": 436.45006290142237
+}

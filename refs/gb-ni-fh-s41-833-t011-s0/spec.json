@@ -1,0 +1,51 @@
+{
+ "Lx": 9.956063661618456,
+ "Ly": 22.538997728942437,
+ "a0": 3.5200000645276894,
+ "atoms_per_plane": 3.9999899268169865,
+ "bulk_zone": 4.0,
+ "csl_period": [
+  2.489015915404614,
+  22.538997728942437
+ ],
+ "ecoh": -4.4500000052664745,
+ "element": "Ni",
+ "id": "gb-ni-fh-s41-833-t011-s0",
+ "misorientation_deg": 55.8767,
+ "n_fix_planes": 63,
+ "n_free_planes": 73,
+ "n_max": 1092,
+ "n_reference": 1088,
+ "plane": [
+  8,
+  3,
+  3
+ ],
+ "plane_spacing": 0.19435899999999862,
+ "potential": {
+  "citation": "S. M. Foiles, J. J. Hoyt, Acta Mater. 54, 3351 (2006)",
+  "cutoff": 4.85,
+  "file": "Ni_FoilesHoyt06.setfl",
+  "id": "Ni_FoilesHoyt06",
+  "mass": 58.7,
+  "sha256": "4cb4f1b0595778d3f095cbf2fc2ddd3859c260bc2c900a10391f19d0af632f2b"
+ },
+ "rep": [
+  4,
+  1
+ ],
+ "seed": 0,
+ "sigma": 41,
+ "size": "S",
+ "tilt_axis": [
+  0,
+  1,
+  -1
+ ],
+ "window_margin": 5.85,
+ "y_dir": [
+  -3,
+  4,
+  4
+ ]
+}

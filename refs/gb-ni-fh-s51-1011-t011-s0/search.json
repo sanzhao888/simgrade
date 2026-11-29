@@ -1,0 +1,92 @@
+{
+ "adopted": [
+  "probe50-alt-gb-ni-fh-s51-1011-t011-s0",
+  "probe50-combined-gb-ni-fh-s51-1011-t011-s0"
+ ],
+ "alt_large": {
+  "core_s": 1468.4554805755615,
+  "n_chains": 8,
+  "n_quench": 80,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 183.55693435668945,
+  "workers": 8
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 1139.717104266173,
+  "gamma_relaxed_file": 1139.7171047948677,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 203.94169807434082,
+  "grid_points": 432,
+  "translation": [
+   1.244507957702307,
+   2.0948190441075587,
+   0.5
+  ],
+  "wall_s": 25.492711782455444
+ },
+ "gamma_asbuilt": 1139.7171047948677,
+ "gamma_baseline": 948.6555713758312,
+ "gamma_oracle": 929.9743779232101,
+ "gamma_oracle_main": 932.5251940222482,
+ "id": "gb-ni-fh-s51-1011-t011-s0",
+ "oracle_history": [
+  {
+   "gamma": 932.5251940222482,
+   "source": "main search",
+   "ts": "2026-10-13T16:10:36Z"
+  },
+  {
+   "gamma": 931.0313590508256,
+   "previous": 932.5251940222482,
+   "source": "alt_large (alternative method, 8 cores)",
+   "ts": "2026-10-13T16:13:39Z"
+  },
+  {
+   "gamma": 929.9743779232101,
+   "previous": 931.0313590508256,
+   "source": "probe_combined50 (modal gb-ok)",
+   "ts": "2026-10-14T06:55:17Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 5250.352794647217,
+  "grip_trials": 800,
+  "last_improvement_at": 913,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "valid": 1360,
+  "wall_s": 656.2940983772278,
+  "workers": 8
+ },
+ "probes": {
+  "alt50": {
+   "core_s": 5130.274177074432,
+   "file": "probe_alt50.xyz",
+   "gamma": 939.407361609788,
+   "n_chains": 4,
+   "n_quench": 320,
+   "n_scan": 432,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2565.137088060379,
+   "where": "modal gb-ok",
+   "workers": 2
+  },
+  "combined50": {
+   "core_s": 5123.023772239685,
+   "file": "probe_combined50.xyz",
+   "gamma": 929.9743779232101,
+   "grip": 184,
+   "quench": 182,
+   "refine": 182,
+   "seed0": 5,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2561.511885166168,
+   "where": "modal gb-ok",
+   "workers": 2
+  }
+ }
+}

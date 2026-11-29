@@ -1,0 +1,134 @@
+{
+ "adopted": [
+  "search-gb-al-ea-s9-o126-mixed-s0",
+  "probe2557-alt-gb-al-ea-s9-o126-mixed-s0",
+  "probe2557hl-combined-gb-al-ea-s9-o126-mixed-s0"
+ ],
+ "alt_large": {
+  "core_s": 723.0814266204834,
+  "n_chains": 8,
+  "n_quench": 32,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 180.77035546302795,
+  "workers": 4
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 666.4137336461728,
+  "gamma_relaxed_file": 666.413733383611,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 160.2481575012207,
+  "grid_points": 432,
+  "translation": [
+   0.7127781261267536,
+   1.7459427088276975,
+   1.0
+  ],
+  "wall_s": 40.06203842163086
+ },
+ "gamma_asbuilt": 666.413733383611,
+ "gamma_baseline": 586.8993486208958,
+ "gamma_oracle": 508.1472885667707,
+ "gamma_oracle_main": 511.18986312125185,
+ "id": "gb-al-ea-s9-o126-mixed-s0",
+ "oracle_history": [
+  {
+   "gamma": 511.18986312125185,
+   "source": "main search",
+   "ts": "2026-10-16T07:17:59Z"
+  },
+  {
+   "gamma": 510.30824515749515,
+   "previous": 511.18986312125185,
+   "source": "Haiku 5.5 k1 submission (verified)",
+   "ts": "2026-10-16T10:18:12Z"
+  },
+  {
+   "gamma": 508.1472885667707,
+   "previous": 510.30824515749515,
+   "source": "Haiku 5.5 k2 submission (verified)",
+   "ts": "2026-10-16T10:30:37Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 5870.092981338501,
+  "grip_trials": 800,
+  "last_improvement_at": 1044,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "stopped_early": null,
+  "trials_done": 1400,
+  "valid": 1400,
+  "wall_s": 1467.5232450962067,
+  "workers": 4
+ },
+ "probes": {
+  "alt": {
+   "core_s": 6000.063861846924,
+   "gamma": 547.6307274490867,
+   "n_chains": 4,
+   "n_quench": 300,
+   "n_scan": 432,
+   "probe_code": "86c82617b92ea3fe",
+   "wall_limit_s": 3000.0,
+   "wall_s": 3000.0319294929504,
+   "workers": 2
+  },
+  "alt50": {
+   "core_s": 5115.984375476837,
+   "cpu_limit": "soft 2.0 (burst)",
+   "cpu_share": 1.1630149733780921,
+   "file": "probe_alt50.xyz",
+   "gamma": 547.6307274490867,
+   "image_id": "im-MoWIcdhzxTmQSVriEQk63Y",
+   "modal_wall_s": 2557.99218583107,
+   "n_chains": 4,
+   "n_quench": 318,
+   "n_scan": 432,
+   "note": "lead 2026-10-16: deciding #126 re-run at the compute-equivalent 2557 s Modal wall",
+   "probe_code": "86c82617b92ea3fe",
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2557.99218583107,
+   "where": "modal gb-seeds-ok",
+   "workers": 2
+  },
+  "combined": {
+   "core_s": 6007.020296573639,
+   "gamma": 530.495791731612,
+   "grip": 172,
+   "probe_code": "86c82617b92ea3fe",
+   "quench": 170,
+   "refine": 170,
+   "seed0": 3,
+   "wall_limit_s": 3000.0,
+   "wall_s": 3003.510146379471,
+   "workers": 2
+  },
+  "combined50": {
+   "core_s": 5114.919083595276,
+   "cpu_limit": "hard (2.0, 2.0)",
+   "cpu_share": 0.8937194603678136,
+   "file": "probe_combined50.xyz",
+   "gamma": 530.495791731612,
+   "grip": 190,
+   "image_id": "im-MoWIcdhzxTmQSVriEQk63Y",
+   "modal_wall_s": 2557.459540605545,
+   "note": "lead 2026-10-16: deciding #126 re-run at the compute-equivalent 2557 s Modal wall",
+   "probe_code": "86c82617b92ea3fe",
+   "quench": 188,
+   "refine": 188,
+   "seed0": 3,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2557.459540605545,
+   "where": "modal gb-seeds-ok",
+   "workers": 2
+  }
+ },
+ "reverify_max_diff": 0.0,
+ "tier": "hard",
+ "tier_reason": "general Olmsted boundary",
+ "where": "box1"
+}

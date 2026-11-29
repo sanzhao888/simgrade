@@ -1,0 +1,56 @@
+{
+ "adopted": [
+  "repro30-search-gb-al-ea-s3-o333-mixed-s0"
+ ],
+ "alt_large": {
+  "core_s": 724.8009376525879,
+  "n_chains": 8,
+  "n_quench": 52,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 181.20023369789124,
+  "workers": 4
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 352.8337571164596,
+  "gamma_relaxed_file": 352.83375754369996,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 136.6795778274536,
+  "grid_points": 432,
+  "translation": [
+   0.0,
+   3.3935026487767335,
+   0.0
+  ],
+  "wall_s": 34.16989326477051
+ },
+ "gamma_asbuilt": 352.83375754369996,
+ "gamma_baseline": 288.81096091156667,
+ "gamma_oracle": 287.3199383250911,
+ "gamma_oracle_main": 287.3199383250911,
+ "id": "gb-al-ea-s3-o333-mixed-s0",
+ "oracle_history": [
+  {
+   "gamma": 287.3199383250911,
+   "source": "main search",
+   "ts": "2026-10-17T02:10:37Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 3692.228600502014,
+  "grip_trials": 800,
+  "last_improvement_at": 1112,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "stopped_early": null,
+  "trials_done": 1400,
+  "valid": 1397,
+  "wall_s": 923.0571486949921,
+  "workers": 4
+ },
+ "reverify_max_diff": 0.0,
+ "where": "modal gb-seeds-ok"
+}

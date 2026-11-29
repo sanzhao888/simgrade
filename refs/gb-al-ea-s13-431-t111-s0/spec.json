@@ -1,0 +1,51 @@
+{
+ "Lx": 13.96754167062158,
+ "Ly": 17.805191883854956,
+ "a0": 4.032081971725343,
+ "atoms_per_plane": 5.999997474404359,
+ "bulk_zone": 4.0,
+ "csl_period": [
+  6.98377083531079,
+  17.805191883854956
+ ],
+ "ecoh": -3.360000001313364,
+ "element": "Al",
+ "id": "gb-al-ea-s13-431-t111-s0",
+ "misorientation_deg": 27.7958,
+ "n_fix_planes": 35,
+ "n_free_planes": 36,
+ "n_max": 858,
+ "n_reference": 852,
+ "plane": [
+  4,
+  3,
+  1
+ ],
+ "plane_spacing": 0.3953779999999991,
+ "potential": {
+  "citation": "F. Ercolessi, J. B. Adams, Europhys. Lett. 26, 583 (1994)",
+  "cutoff": 5.558054,
+  "file": "Al_ErcolessiAdams94.eam.alloy",
+  "id": "Al_ErcolessiAdams94",
+  "mass": 26.982,
+  "sha256": "9e7db1f84415b6065d7c7791eaf829375dd3ea591526dcd4970d5497ad509062"
+ },
+ "rep": [
+  2,
+  1
+ ],
+ "seed": 0,
+ "sigma": 13,
+ "size": "S",
+ "tilt_axis": [
+  1,
+  -1,
+  -1
+ ],
+ "window_margin": 6.558054,
+ "y_dir": [
+  -2,
+  5,
+  -7
+ ]
+}

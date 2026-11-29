@@ -1,0 +1,60 @@
+{
+ "anchor": "12x12x3 rigid-translation grid + CG",
+ "cell": [
+  11.404450018028061,
+  17.575437846822993
+ ],
+ "drop_reasons": [
+  "duplicate"
+ ],
+ "duplicate_of": "gb-al-ea-s19-611-t011-s0",
+ "element": "Al",
+ "gamma_asbuilt": 573.2607386578454,
+ "gamma_baseline": 397.0120827998474,
+ "gamma_grid": 397.0120827998474,
+ "gamma_oracle": 358.3508480159948,
+ "gamma_oracle_main": 358.3508480159948,
+ "gates": {},
+ "id": "gb-al-ea-s19-116-t110-s0",
+ "key": {
+  "baseline": "8ae8ef19f456065b",
+  "gate_code": "0c5ea18ac5938b16",
+  "oracle": "c6b8bd29bd4f92a3",
+  "probe_code": "86c82617b92ea3fe",
+  "reference": "2c36945f5ea04e89",
+  "spec": "1f9eca0b76934926",
+  "tier": "medium",
+  "verifier": "9acf2ca98122c50a"
+ },
+ "misorientation_deg": 26.5254,
+ "n_atoms": 680,
+ "n_max": 684,
+ "oracle_core_s": 4244.90299987793,
+ "oracle_history": [
+  {
+   "gamma": 358.3508480159948,
+   "source": "main search",
+   "ts": "2026-10-13T15:43:18Z"
+  }
+ ],
+ "oracle_last_improvement_at": 723,
+ "plane": [
+  1,
+  1,
+  6
+ ],
+ "potential": "Al_ErcolessiAdams94",
+ "sigma": 19,
+ "survived": false,
+ "tier": "medium",
+ "tilt_axis": [
+  1,
+  -1,
+  0
+ ],
+ "box_load": {
+  "rule": "reports/gb-load-rule.md",
+  "probes": {},
+  "trials": {}
+ }
+}

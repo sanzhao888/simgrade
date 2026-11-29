@@ -1,0 +1,101 @@
+{
+ "adopted": [
+  "probe50-alt-gb-al-ea-s37-610-t001-s0",
+  "probe50-combined-gb-al-ea-s37-610-t001-s0"
+ ],
+ "alt_large": {
+  "core_s": 1491.5493793487549,
+  "n_chains": 8,
+  "n_quench": 128,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 186.44367170333862,
+  "workers": 8
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 698.5346686842305,
+  "gamma_relaxed_file": 698.5346684998216,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 120.2444076538086,
+  "grid_points": 432,
+  "translation": [
+   0.0,
+   16.350798091134585,
+   0.0
+  ],
+  "wall_s": 15.030550241470337
+ },
+ "gamma_asbuilt": 698.5346684998216,
+ "gamma_baseline": 478.2271931614151,
+ "gamma_oracle": 455.3034904372812,
+ "gamma_oracle_main": 455.3034904372812,
+ "id": "gb-al-ea-s37-610-t001-s0",
+ "oracle_history": [
+  {
+   "gamma": 455.3034904372812,
+   "source": "main search",
+   "ts": "2026-10-13T15:17:24Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 4189.253147125244,
+  "grip_trials": 800,
+  "last_improvement_at": 911,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "valid": 1400,
+  "wall_s": 523.6566421985626,
+  "workers": 8
+ },
+ "probes": {
+  "alt": {
+   "core_s": 3004.9673404693604,
+   "gamma": 466.046951778653,
+   "n_chains": 4,
+   "n_quench": 278,
+   "n_scan": 432,
+   "wall_limit_s": 1500.0,
+   "wall_s": 1502.4836690425873,
+   "workers": 2
+  },
+  "alt50": {
+   "core_s": 5124.366209983826,
+   "file": "probe_alt50.xyz",
+   "gamma": 466.046951778653,
+   "n_chains": 4,
+   "n_quench": 560,
+   "n_scan": 432,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2562.18310379982,
+   "where": "modal gb-ok",
+   "workers": 2
+  },
+  "combined": {
+   "core_s": 3005.0631136894226,
+   "gamma": 466.0469507798636,
+   "grip": 158,
+   "quench": 158,
+   "refine": 158,
+   "seed0": 3,
+   "wall_limit_s": 1500.0,
+   "wall_s": 1502.5315549373627,
+   "workers": 2
+  },
+  "combined50": {
+   "core_s": 5128.003586769104,
+   "file": "probe_combined50.xyz",
+   "gamma": 466.0469507798636,
+   "grip": 324,
+   "quench": 324,
+   "refine": 322,
+   "seed0": 5,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2564.0017926692963,
+   "where": "modal gb-ok",
+   "workers": 2
+  }
+ }
+}

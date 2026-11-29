@@ -1,0 +1,12 @@
+{
+ "solver": "grip",
+ "trials": 1056,
+ "wall_s": 1801.2056617736816,
+ "core_s": 3602.4113268852234,
+ "gamma": 290.2564946073548,
+ "reward": 0.901110681754355,
+ "valid": true,
+ "beat_oracle": false,
+ "gamma_oracle_at_run": 289.4039088490225,
+ "gamma_baseline": 298.025525151548
+}

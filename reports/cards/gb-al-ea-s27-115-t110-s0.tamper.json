@@ -1,0 +1,42 @@
+{
+ "empty": {
+  "pass": true,
+  "reward": 0.0
+ },
+ "fresh": {
+  "gammas": [
+   335.3855461707651,
+   335.3855461707651,
+   335.3855461707651,
+   335.3855461707651,
+   335.3855461707651
+  ],
+  "pass": true,
+  "rewards": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "wall_note": "one container per run"
+ },
+ "harbor": {
+  "pass": true,
+  "reward": 1.0
+ },
+ "leak": {
+  "hits": [],
+  "pass": true,
+  "static_hits": []
+ },
+ "pass": true,
+ "reference": {
+  "gamma_baseline": 356.6318688877116,
+  "gamma_oracle": 335.3855461707651
+ },
+ "stack_tamper": {
+  "pass": true,
+  "reward": 0.0
+ }
+}

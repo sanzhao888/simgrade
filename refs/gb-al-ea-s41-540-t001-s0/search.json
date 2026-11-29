@@ -1,0 +1,107 @@
+{
+ "adopted": [
+  "probe50-alt-gb-al-ea-s41-540-t001-s0",
+  "probe50-combined-gb-al-ea-s41-540-t001-s0"
+ ],
+ "alt_large": {
+  "core_s": 1530.0479183197021,
+  "n_chains": 8,
+  "n_quench": 104,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 191.25598907470703,
+  "workers": 8
+ },
+ "asbuilt": {
+  "gamma_initial_as_submitted": 833.4074901870398,
+  "gamma_relaxed_file": 833.407489174532,
+  "initial_valid": true,
+  "valid": true
+ },
+ "baseline": {
+  "core_s": 145.20258140563965,
+  "grid_points": 432,
+  "translation": [
+   0.0,
+   8.60597393349019,
+   0.0
+  ],
+  "wall_s": 18.150322198867798
+ },
+ "gamma_asbuilt": 833.407489174532,
+ "gamma_baseline": 350.78224648586485,
+ "gamma_oracle": 341.57724461713696,
+ "gamma_oracle_main": 342.38088993384287,
+ "id": "gb-al-ea-s41-540-t001-s0",
+ "oracle_history": [
+  {
+   "gamma": 342.38088993384287,
+   "source": "main search",
+   "ts": "2026-10-13T17:01:04Z"
+  },
+  {
+   "gamma": 341.57724461713696,
+   "previous": 342.38088993384287,
+   "source": "probe_combined50 (modal gb-ok)",
+   "ts": "2026-10-14T06:55:16Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 4447.241510391235,
+  "grip_trials": 800,
+  "last_improvement_at": 960,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "valid": 1399,
+  "wall_s": 555.9051878452301,
+  "workers": 8
+ },
+ "probes": {
+  "alt": {
+   "core_s": 3007.726713180542,
+   "gamma": 345.2573654055498,
+   "n_chains": 4,
+   "n_quench": 248,
+   "n_scan": 432,
+   "wall_limit_s": 1500.0,
+   "wall_s": 1503.8633551597595,
+   "workers": 2
+  },
+  "alt50": {
+   "core_s": 5121.841056346893,
+   "file": "probe_alt50.xyz",
+   "gamma": 343.0995082923471,
+   "n_chains": 4,
+   "n_quench": 372,
+   "n_scan": 432,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2560.9205272197723,
+   "where": "modal gb-ok",
+   "workers": 2
+  },
+  "combined": {
+   "core_s": 3000.2080492973328,
+   "gamma": 345.02588851683925,
+   "grip": 144,
+   "quench": 144,
+   "refine": 142,
+   "seed0": 3,
+   "wall_limit_s": 1500.0,
+   "wall_s": 1500.1040229797363,
+   "workers": 2
+  },
+  "combined50": {
+   "core_s": 5114.445268154144,
+   "file": "probe_combined50.xyz",
+   "gamma": 341.57724461713696,
+   "grip": 312,
+   "quench": 312,
+   "refine": 310,
+   "seed0": 5,
+   "wall_limit_s": 2556.8181818181815,
+   "wall_s": 2557.222633123398,
+   "where": "modal gb-ok",
+   "workers": 2
+  }
+ }
+}

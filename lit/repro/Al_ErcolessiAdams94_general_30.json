@@ -1,0 +1,423 @@
+{
+ "rows": [
+  {
+   "olmsted_index": 5,
+   "group": "miss",
+   "id": "gb-al-ea-s3-o5-tilt-s0",
+   "lit": 307.0,
+   "screen": 317.05204483111265,
+   "screen_verdict": "above",
+   "full": 307.5971413654634,
+   "rel_err": 0.0019450858809883218,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 15,
+   "group": "miss",
+   "id": "gb-al-ea-s5-o15-mixed-s0",
+   "lit": 433.0,
+   "screen": 443.2526157164504,
+   "screen_verdict": "above",
+   "full": 434.3639070355794,
+   "rel_err": 0.0031499007750101986,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 121,
+   "group": "miss",
+   "id": "gb-al-ea-s9-o121-mixed-s0",
+   "lit": 505.0,
+   "screen": 517.75078699178,
+   "screen_verdict": "above",
+   "full": 519.4416672903055,
+   "rel_err": 0.02859736097090204,
+   "verdict": "above",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 343,
+   "group": "miss",
+   "id": "gb-al-ea-s5-o343-mixed-s0",
+   "lit": 490.0,
+   "screen": 507.7197344209501,
+   "screen_verdict": "above",
+   "full": 489.1357964643523,
+   "rel_err": -0.001763680684995256,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 88,
+   "group": "miss",
+   "id": "gb-al-ea-s15-o88-mixed-s0",
+   "lit": 460.0,
+   "screen": 479.05483798725686,
+   "screen_verdict": "above",
+   "full": 461.4515544648132,
+   "rel_err": 0.003155553184376582,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 189,
+   "group": "miss",
+   "id": "gb-al-ea-s3-o189-mixed-s0",
+   "lit": 333.0,
+   "screen": 359.04680886845887,
+   "screen_verdict": "above",
+   "full": 337.59576158036987,
+   "rel_err": 0.013801085826936538,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 182,
+   "group": "miss",
+   "id": "gb-al-ea-s315-o182-twist-s0",
+   "lit": 436.0,
+   "screen": 448.02247952893924,
+   "screen_verdict": "above",
+   "full": 437.53445122710906,
+   "rel_err": 0.0035193835484152738,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 57,
+   "group": "control",
+   "id": "gb-al-ea-s35-o57-mixed-s0",
+   "lit": 400.0,
+   "screen": 404.62334446628086,
+   "screen_verdict": "agree",
+   "full": 404.2715010809451,
+   "rel_err": 0.010678752702362715,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 68,
+   "group": "control",
+   "id": "gb-al-ea-s3-o68-mixed-s0",
+   "lit": 384.0,
+   "screen": 391.81475434039646,
+   "screen_verdict": "agree",
+   "full": 389.9283002302069,
+   "rel_err": 0.015438281849497137,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 135,
+   "group": "control",
+   "id": "gb-al-ea-s5-o135-mixed-s0",
+   "lit": 318.0,
+   "screen": 318.4080709090461,
+   "screen_verdict": "agree",
+   "full": 317.56871292680995,
+   "rel_err": -0.0013562486578303425,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 195,
+   "group": "control",
+   "id": "gb-al-ea-s315-o195-tilt-s0",
+   "lit": 445.0,
+   "screen": 444.27783863884497,
+   "screen_verdict": "agree",
+   "full": 442.15357373310815,
+   "rel_err": -0.006396463521105289,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 273,
+   "group": "control",
+   "id": "gb-al-ea-s9-o273-mixed-s0",
+   "lit": 461.0,
+   "screen": 463.66334997132043,
+   "screen_verdict": "agree",
+   "full": 461.34253523194286,
+   "rel_err": 0.0007430265334986142,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 288,
+   "group": "control",
+   "id": "gb-al-ea-s93-o288-mixed-s0",
+   "lit": 485.0,
+   "screen": 493.53541314714096,
+   "screen_verdict": "agree",
+   "full": 470.6517404964794,
+   "rel_err": -0.029584040213444497,
+   "verdict": "below",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 307,
+   "group": "control",
+   "id": "gb-al-ea-s49-o307-mixed-s0",
+   "lit": 491.0,
+   "screen": 492.55543056715845,
+   "screen_verdict": "agree",
+   "full": 482.30162179122306,
+   "rel_err": -0.01771563789974938,
+   "verdict": "agree",
+   "measured": "510807f"
+  },
+  {
+   "olmsted_index": 162,
+   "group": "new16",
+   "id": "gb-al-ea-s11-o162-mixed-s0",
+   "lit": 303.0,
+   "screen": 304.11785831463897,
+   "screen_verdict": "agree",
+   "full": 303.600969118945,
+   "rel_err": 0.0019833964321616772,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s11-o162-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 344,
+   "group": "new16",
+   "id": "gb-al-ea-s15-o344-mixed-s0",
+   "lit": 478.0,
+   "screen": 480.5983506086464,
+   "screen_verdict": "agree",
+   "full": 473.48996636035565,
+   "rel_err": -0.009435216819339641,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s15-o344-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 141,
+   "group": "new16",
+   "id": "gb-al-ea-s19-o141-mixed-s0",
+   "lit": 443.0,
+   "screen": 443.8520150135342,
+   "screen_verdict": "agree",
+   "full": 443.7792919879929,
+   "rel_err": 0.0017591241263948214,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s19-o141-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 31,
+   "group": "new16",
+   "id": "gb-al-ea-s21-o31-twist-s0",
+   "lit": 270.0,
+   "screen": 270.3589836935152,
+   "screen_verdict": "agree",
+   "full": 270.3589836935152,
+   "rel_err": 0.001329569235241479,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s21-o31-twist-s0"
+   ]
+  },
+  {
+   "olmsted_index": 105,
+   "group": "new16",
+   "id": "gb-al-ea-s25-o105-mixed-s0",
+   "lit": 389.0,
+   "screen": 389.4457245989011,
+   "screen_verdict": "agree",
+   "full": 389.4063522577517,
+   "rel_err": 0.0010446073464053414,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s25-o105-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 349,
+   "group": "new16",
+   "id": "gb-al-ea-s255-o349-mixed-s0",
+   "lit": 514.0,
+   "screen": 511.8449063943654,
+   "screen_verdict": "agree",
+   "full": 502.65700903372465,
+   "rel_err": -0.022068075809874226,
+   "verdict": "below",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s255-o349-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 129,
+   "group": "new16",
+   "id": "gb-al-ea-s27-o129-mixed-s0",
+   "lit": 536.0,
+   "screen": 529.3658439940242,
+   "screen_verdict": "agree",
+   "full": 522.1273965158327,
+   "rel_err": -0.025881722918222494,
+   "verdict": "below",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s27-o129-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 11,
+   "group": "new16",
+   "id": "gb-al-ea-s3-o11-mixed-s0",
+   "lit": 327.0,
+   "screen": 327.3694267640025,
+   "screen_verdict": "agree",
+   "full": 327.3694267640025,
+   "rel_err": 0.0011297454556652169,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s3-o11-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 119,
+   "group": "new16",
+   "id": "gb-al-ea-s3-o119-mixed-s0",
+   "lit": 184.0,
+   "screen": 189.9545073929975,
+   "screen_verdict": "agree",
+   "full": 186.06771065176696,
+   "rel_err": 0.011237557890037818,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s3-o119-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 333,
+   "group": "new16",
+   "id": "gb-al-ea-s3-o333-mixed-s0",
+   "lit": 287.0,
+   "screen": 288.81096091156667,
+   "screen_verdict": "agree",
+   "full": 287.3199383250911,
+   "rel_err": 0.0011147676832441561,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s3-o333-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 382,
+   "group": "new16",
+   "id": "gb-al-ea-s37-o382-mixed-s0",
+   "lit": 441.0,
+   "screen": 441.51225532161294,
+   "screen_verdict": "agree",
+   "full": 441.51225532161294,
+   "rel_err": 0.0011615766929998648,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s37-o382-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 75,
+   "group": "new16",
+   "id": "gb-al-ea-s41-o75-twist-s0",
+   "lit": 292.0,
+   "screen": 291.78199523589274,
+   "screen_verdict": "agree",
+   "full": 291.78199523589274,
+   "rel_err": -0.0007465916579015867,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s41-o75-twist-s0"
+   ]
+  },
+  {
+   "olmsted_index": 192,
+   "group": "new16",
+   "id": "gb-al-ea-s45-o192-mixed-s0",
+   "lit": 475.0,
+   "screen": 479.5514814190576,
+   "screen_verdict": "agree",
+   "full": 473.6896670657302,
+   "rel_err": -0.0027585956510943347,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s45-o192-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 2,
+   "group": "new16",
+   "id": "gb-al-ea-s5-o2-twist-s0",
+   "lit": 324.0,
+   "screen": 324.4077839829179,
+   "screen_verdict": "agree",
+   "full": 324.4077839829179,
+   "rel_err": 0.0012585925398701226,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s5-o2-twist-s0"
+   ]
+  },
+  {
+   "olmsted_index": 168,
+   "group": "new16",
+   "id": "gb-al-ea-s7-o168-mixed-s0",
+   "lit": 327.0,
+   "screen": 326.7934462312454,
+   "screen_verdict": "agree",
+   "full": 326.7934462312454,
+   "rel_err": -0.0006316629013901786,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s7-o168-mixed-s0"
+   ]
+  },
+  {
+   "olmsted_index": 23,
+   "group": "new16",
+   "id": "gb-al-ea-s9-o23-mixed-s0",
+   "lit": 483.0,
+   "screen": 486.31380720140794,
+   "screen_verdict": "agree",
+   "full": 484.91730315019277,
+   "rel_err": 0.003969571739529535,
+   "verdict": "agree",
+   "measured": "modal gb-seeds-ok",
+   "adopted": [
+    "repro30-search-gb-al-ea-s9-o23-mixed-s0"
+   ]
+  }
+ ],
+ "summary": {
+  "n": 30,
+  "agree": 26,
+  "above": 1,
+  "below": 3,
+  "agree_frac": 0.8666666666666667,
+  "median_rel_err": 0.0011456610743325408,
+  "worst_above": 0.02859736097090204,
+  "registration": "a6d4383",
+  "pass": true
+ }
+}

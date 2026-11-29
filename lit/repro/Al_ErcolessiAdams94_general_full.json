@@ -1,0 +1,169 @@
+{
+ "rows": [
+  {
+   "olmsted_index": 5,
+   "group": "miss",
+   "id": "gb-al-ea-s3-o5-tilt-s0",
+   "lit": 307.0,
+   "screen": 317.05204483111265,
+   "screen_verdict": "above",
+   "full": 307.5971413654634,
+   "rel_err": 0.0019450858809883218,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 15,
+   "group": "miss",
+   "id": "gb-al-ea-s5-o15-mixed-s0",
+   "lit": 433.0,
+   "screen": 443.2526157164504,
+   "screen_verdict": "above",
+   "full": 434.3639070355794,
+   "rel_err": 0.0031499007750101986,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 121,
+   "group": "miss",
+   "id": "gb-al-ea-s9-o121-mixed-s0",
+   "lit": 505.0,
+   "screen": 517.75078699178,
+   "screen_verdict": "above",
+   "full": 519.4416672903055,
+   "rel_err": 0.02859736097090204,
+   "verdict": "above"
+  },
+  {
+   "olmsted_index": 343,
+   "group": "miss",
+   "id": "gb-al-ea-s5-o343-mixed-s0",
+   "lit": 490.0,
+   "screen": 507.7197344209501,
+   "screen_verdict": "above",
+   "full": 489.1357964643523,
+   "rel_err": -0.001763680684995256,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 88,
+   "group": "miss",
+   "id": "gb-al-ea-s15-o88-mixed-s0",
+   "lit": 460.0,
+   "screen": 479.05483798725686,
+   "screen_verdict": "above",
+   "full": 461.4515544648132,
+   "rel_err": 0.003155553184376582,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 189,
+   "group": "miss",
+   "id": "gb-al-ea-s3-o189-mixed-s0",
+   "lit": 333.0,
+   "screen": 359.04680886845887,
+   "screen_verdict": "above",
+   "full": 337.59576158036987,
+   "rel_err": 0.013801085826936538,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 182,
+   "group": "miss",
+   "id": "gb-al-ea-s315-o182-twist-s0",
+   "lit": 436.0,
+   "screen": 448.02247952893924,
+   "screen_verdict": "above",
+   "full": 437.53445122710906,
+   "rel_err": 0.0035193835484152738,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 57,
+   "group": "control",
+   "id": "gb-al-ea-s35-o57-mixed-s0",
+   "lit": 400.0,
+   "screen": 404.62334446628086,
+   "screen_verdict": "agree",
+   "full": 404.2715010809451,
+   "rel_err": 0.010678752702362715,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 68,
+   "group": "control",
+   "id": "gb-al-ea-s3-o68-mixed-s0",
+   "lit": 384.0,
+   "screen": 391.81475434039646,
+   "screen_verdict": "agree",
+   "full": 389.9283002302069,
+   "rel_err": 0.015438281849497137,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 135,
+   "group": "control",
+   "id": "gb-al-ea-s5-o135-mixed-s0",
+   "lit": 318.0,
+   "screen": 318.4080709090461,
+   "screen_verdict": "agree",
+   "full": 317.56871292680995,
+   "rel_err": -0.0013562486578303425,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 195,
+   "group": "control",
+   "id": "gb-al-ea-s315-o195-tilt-s0",
+   "lit": 445.0,
+   "screen": 444.27783863884497,
+   "screen_verdict": "agree",
+   "full": 442.15357373310815,
+   "rel_err": -0.006396463521105289,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 273,
+   "group": "control",
+   "id": "gb-al-ea-s9-o273-mixed-s0",
+   "lit": 461.0,
+   "screen": 463.66334997132043,
+   "screen_verdict": "agree",
+   "full": 461.34253523194286,
+   "rel_err": 0.0007430265334986142,
+   "verdict": "agree"
+  },
+  {
+   "olmsted_index": 288,
+   "group": "control",
+   "id": "gb-al-ea-s93-o288-mixed-s0",
+   "lit": 485.0,
+   "screen": 493.53541314714096,
+   "screen_verdict": "agree",
+   "full": 470.6517404964794,
+   "rel_err": -0.029584040213444497,
+   "verdict": "below"
+  },
+  {
+   "olmsted_index": 307,
+   "group": "control",
+   "id": "gb-al-ea-s49-o307-mixed-s0",
+   "lit": 491.0,
+   "screen": 492.55543056715845,
+   "screen_verdict": "agree",
+   "full": 482.30162179122306,
+   "rel_err": -0.01771563789974938,
+   "verdict": "agree"
+  }
+ ],
+ "summary": {
+  "n": 14,
+  "agree": 12,
+  "above": 1,
+  "below": 1,
+  "agree_frac": 0.8571428571428571,
+  "median_rel_err": 0.00254749332799926,
+  "worst_above": 0.02859736097090204,
+  "seed": 20261014,
+  "pass": true
+ }
+}

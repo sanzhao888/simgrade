@@ -1,0 +1,53 @@
+{
+ "adopted": [
+  "repro30-search-gb-al-ea-s255-o349-mixed-s0"
+ ],
+ "alt_large": {
+  "core_s": 755.4984226226807,
+  "n_chains": 8,
+  "n_quench": 32,
+  "n_scan": 768,
+  "wall_limit_s": 180.0,
+  "wall_s": 188.87460446357727,
+  "workers": 4
+ },
+ "asbuilt": {
+  "reason": "atoms overlap: min distance 1.309 A",
+  "valid": false
+ },
+ "baseline": {
+  "core_s": 144.94902801513672,
+  "grid_points": 432,
+  "translation": [
+   2.760577812029847,
+   2.3995687349245394,
+   1.0
+  ],
+  "wall_s": 36.23725652694702
+ },
+ "gamma_baseline": 558.75405467823,
+ "gamma_oracle": 502.65700903372465,
+ "gamma_oracle_main": 502.65700903372465,
+ "id": "gb-al-ea-s255-o349-mixed-s0",
+ "oracle_history": [
+  {
+   "gamma": 502.65700903372465,
+   "source": "main search",
+   "ts": "2026-10-17T02:20:09Z"
+  }
+ ],
+ "oracle_main": {
+  "core_s": 5977.260465621948,
+  "grip_trials": 800,
+  "last_improvement_at": 1063,
+  "refine_trials": 600,
+  "source": "grip+refine",
+  "stopped_early": null,
+  "trials_done": 1400,
+  "valid": 1400,
+  "wall_s": 1494.3151152133942,
+  "workers": 4
+ },
+ "reverify_max_diff": 0.0,
+ "where": "modal gb-seeds-ok"
+}

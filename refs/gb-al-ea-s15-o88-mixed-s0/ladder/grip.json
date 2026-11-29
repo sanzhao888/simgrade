@@ -1,0 +1,13 @@
+{
+ "solver": "grip",
+ "trials": 2606,
+ "wall_s": 3600.844096183777,
+ "core_s": 7201.688195705414,
+ "gamma": 460.5297680711975,
+ "reward": 1.0,
+ "valid": true,
+ "beat_oracle": true,
+ "gamma_oracle_at_run": 461.4515544648132,
+ "gamma_baseline": 508.5799649814566,
+ "tier": "hard"
+}
