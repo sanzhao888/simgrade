@@ -1,5 +1,5 @@
-"""Tests for the 2D family. Run in the dev image:
-scibench/twod/run.sh python -m pytest -q scibench/twod/tests
+"""Tests for the 2D family. From the repo root:
+PYTHONPATH=. uv run pytest -q scibench/twod/tests
 """
 
 import itertools

@@ -48,12 +48,6 @@ precedence = "override"
 SPDX-FileCopyrightText = "A. Dal Corso and the pslibrary contributors (pslibrary 1.0.0)"
 SPDX-License-Identifier = "GPL-2.0-or-later"
 
-[[annotations]]
-path = ["scibench/pucker/potentials/**"]
-precedence = "override"
-SPDX-FileCopyrightText = "H. Xiao and coauthors (ReaxFF P/H/C/O 2017, via OpenKIM)"
-SPDX-License-Identifier = "CDDL-1.0"
-
 # Query results from the Crystallography Open Database, which is in the public domain.
 [[annotations]]
 path = ["lit/twod/cod/**"]

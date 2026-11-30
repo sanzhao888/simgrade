@@ -1,13 +1,12 @@
 # Pseudopotential provenance
 
-Both files are unmodified copies of pslibrary 1.0.0 pseudopotentials, byte for byte the files
-Quantum ESPRESSO serves on its pseudopotential site (hashes checked 2026-11-30). The phosphorene
-tasks use only the P file; `pilot_her.py` also uses the H file.
+The file here is an unmodified copy of a pslibrary 1.0.0 pseudopotential, byte for byte the file
+Quantum ESPRESSO serves on its pseudopotential site (hash checked 2026-11-30). It is the only
+pseudopotential the phosphorene tasks use.
 
 | file | element | author | source | sha256 |
 |---|---|---|---|---|
 | P.pbe-n-rrkjus_psl.1.0.0.UPF | P | A. Dal Corso | https://pseudopotentials.quantum-espresso.org/upf_files/P.pbe-n-rrkjus_psl.1.0.0.UPF | fc3b01584723ceebf4f0dcc0f3b5b0dba0f000b63b56021d6f372fedc78f2bb7 |
-| H.pbe-rrkjus_psl.1.0.0.UPF | H | L. Paulatto | https://pseudopotentials.quantum-espresso.org/upf_files/H.pbe-rrkjus_psl.1.0.0.UPF | e03cd098d78e3eeb37cc9f790690f5827234cbc019fb621913391689a9ddacf7 |
 
 The same P file is copied into each task, under `environment/task/pucktools/pseudos/` and
 `tests/pv/pseudos/`. The grader (`cli.py`) checks its sha256 on every run, and
