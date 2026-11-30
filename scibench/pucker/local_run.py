@@ -1,4 +1,4 @@
-"""Run Modal-style job files on box1 instead, in the pinned image, a few 2-core containers at a time.
+"""Run Modal-style job files on a local machine instead, in the pinned image, a few 2-core containers at a time.
 
   python3 -m scibench.pucker.local_run <jobs.json> <out.jsonl> [--parallel 2]
 

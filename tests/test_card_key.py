@@ -1,6 +1,6 @@
 """GB card cache key covers the gate, mutant, invariant and probe code (fam-2d found the hole, 2026-10-16):
 editing any of those files must change card_key, so card_for re-runs the heavy gates instead of reusing
-cached mutants / invariants / determinism. Runs in the gb-dev image (needs numpy).
+cached mutants / invariants / determinism. Runs in the gb-base image (needs numpy), as CI does.
 
   python -m pytest tests/test_card_key.py
 """
