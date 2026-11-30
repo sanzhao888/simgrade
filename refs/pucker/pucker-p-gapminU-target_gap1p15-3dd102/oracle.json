@@ -1,0 +1,14 @@
+{
+ "eps": [
+  0.0468751,
+  0.0157139,
+  0.0
+ ],
+ "value": -2.8988,
+ "source": "gate/pucker-p-gapminU-target_gap1p15-3dd102/inv/nudge_1e-7",
+ "eps_main": [
+  0.046875,
+  0.015714,
+  0.0
+ ]
+}

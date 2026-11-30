@@ -1,0 +1,3 @@
+[
+ "2026-10-16: kept in v1, now dropped on determinism. After truth v2 (oracle 1.7786 -> 1.7720, Haiku's verified optimum) the oracle strain was re-graded 3 times in fresh containers: graded U 1.7720 every time and reward 1.0 every time, but the graded gap was 1.10043 / 1.10043 / 1.10042 eV. The raw energies differ by about 1e-9 eV; the gap sits within noise of a 1e-5 eV rounding step, so rounding splits it. This is a rounding artifact of the v1 grader, not a physics or grading-outcome change. The registered gate is applied as written (lead decision, 2026-10-16). Re-gated under grader v2 (docs/pucker-grader-v2-proposal.md)."
+]

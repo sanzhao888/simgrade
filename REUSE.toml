@@ -40,6 +40,25 @@ precedence = "override"
 SPDX-FileCopyrightText = "Y. Mishin and coauthors; setfl conversion by C. A. Becker (NIST Interatomic Potentials Repository)"
 SPDX-License-Identifier = "LicenseRef-NIST-IPR"
 
+# Pseudopotentials and force-field files of the phosphorene family, unmodified.
+[[annotations]]
+path = ["scibench/pucker/pseudos/*psl.1.0.0.UPF", "tasks/pucker/**/*psl.1.0.0.UPF"]
+precedence = "override"
+SPDX-FileCopyrightText = "A. Dal Corso and the pslibrary contributors (pslibrary 1.0.0)"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+[[annotations]]
+path = ["scibench/pucker/pseudos/P.pd-nc-sr-04-pbe-std.upf"]
+precedence = "override"
+SPDX-FileCopyrightText = "The PseudoDojo project (ONCVPSP, standard accuracy, v0.4)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["scibench/pucker/potentials/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "H. Xiao and coauthors (ReaxFF P/H/C/O 2017, via OpenKIM)"
+SPDX-License-Identifier = "CDDL-1.0"
+
 # Query results from the Crystallography Open Database, which is in the public domain.
 [[annotations]]
 path = ["lit/twod/cod/**"]

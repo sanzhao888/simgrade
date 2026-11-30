@@ -1,6 +1,6 @@
 # Run everything: uvx pre-commit run --all-files
 # tasks/ and the frozen grader files are skipped on purpose (see pyproject.toml, "Frozen graders").
-exclude: ^(tasks/|refs/|reports/.*/cards/|LICENSES/|scibench/gb/(geometry|lmp|spec|structio|verify|cli|gates|mutants|tiers|potentials|search)\.py$|scibench/gb/potentials/|scibench/twod/twodv/|scibench/twod/(solvers|search|mutants|gates)\.py$)
+exclude: ^(tasks/|refs/|reports/.*/cards/|LICENSES/|scibench/gb/(geometry|lmp|spec|structio|verify|cli|gates|mutants|tiers|potentials|search)\.py$|scibench/gb/potentials/|scibench/twod/twodv/|scibench/twod/(solvers|search|mutants|gates)\.py$|scibench/pucker/(qe|strain|defects|cli|ladder|solvers|harbor_check)\.py$|scibench/pucker/(pseudos|potentials)/)
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0

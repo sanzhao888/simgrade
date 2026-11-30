@@ -1,0 +1,329 @@
+{
+ "_doc": "Pre-registered reproduction targets and tolerances for the pucker family, fixed 2026-10-13 before any of our numbers existed. Axis convention: armchair (ac, x), zigzag (zz, y). Only tabulated values or values stated in the text are used; no digitized figures. Strain for uniaxial targets is applied to each paper's own and our own relaxed lattice (strain is relative). Pass rule (A): >= 80% of primary targets inside tolerance and no primary target off by more than 3x its tolerance. Pass rule (B): >= 5 primary targets inside tolerance. Secondary targets are reported, not gating.",
+ "sources": {
+  "peng14": "Peng, Wei, Copple, PRB 90, 085402 (2014), arXiv:1403.3771. PBE, VASP PAW 350 eV, 14x10x1. Uniaxial strain with the transverse lattice relaxed.",
+  "weipeng14": "Wei & Peng, APL 104, 251915 (2014), arXiv:1403.7882, Tables 1-2. PBE VASP.",
+  "c2db": "C2DB entry 4P-1 (PBE, GPAW), c2db.fysik.dtu.dk/material/4P-1, accessed 2026-10-13.",
+  "huyang15": "Hu & Yang, JPCC 119, 20474 (2015), arXiv:1411.6986, Table 1. PBE VASP 500 eV, 5x7 (140 atoms).",
+  "cakir14": "Cakir, Sahin, Peeters, PRB 90, 205421 (2014), arXiv:1411.1344, Table I (PBE gaps are SIESTA LCAO DZP).",
+  "gomes15": "Gomes & Carvalho, PRB 92, 085406 (2015), arXiv:1504.05627 (PBE, QE).",
+  "cai16": "Cai et al., JACS 138, 10199 (2016), arXiv:1607.04523. PBE VASP 500 eV, 8x7, CI-NEB.",
+  "babar16": "Babar & Kabir, arXiv:1607.00521 (JPCC 120, 14991). PBE VASP 500 eV, 7x5.",
+  "rijal21": "Rijal et al., arXiv:2107.04849, Table 2. PBE VASP 520 eV, 96 atoms.",
+  "li16": "Li et al., Nanoscale 8, 17801 (2016), abstract.",
+  "kundu20": "Kundu, Naik, Jain, PRMaterials 4, 054004 (2020), arXiv:2001.04181.",
+  "xiao17": "Xiao et al., JPCA 121, 6135 (2017), arXiv:1702.01910, Table 11 (DFT vs ReaxFF vs SW2015)."
+ },
+ "A": [
+  {
+   "id": "a_zz",
+   "q": "lattice constant zigzag (A)",
+   "value": 3.298,
+   "tol_abs": 0.033,
+   "src": "peng14 text; 3.30 wang15 T.I; 3.306 c2db",
+   "primary": true
+  },
+  {
+   "id": "b_ac",
+   "q": "lattice constant armchair (A)",
+   "value": 4.627,
+   "tol_abs": 0.046,
+   "src": "peng14 text; 4.626 sa14 T.1; 4.631 c2db",
+   "primary": true
+  },
+  {
+   "id": "r_intra",
+   "q": "in-plane bond r1 (A)",
+   "value": 2.22,
+   "tol_abs": 0.02,
+   "src": "weipeng14 Table 1",
+   "primary": true
+  },
+  {
+   "id": "r_inter",
+   "q": "inter-plane bond r2 (A)",
+   "value": 2.26,
+   "tol_abs": 0.02,
+   "src": "weipeng14 Table 1",
+   "primary": true
+  },
+  {
+   "id": "alpha",
+   "q": "in-plane bond angle (deg)",
+   "value": 95.9,
+   "tol_abs": 1.0,
+   "src": "weipeng14 Table 1",
+   "primary": true
+  },
+  {
+   "id": "beta",
+   "q": "inter-plane bond angle (deg)",
+   "value": 104.1,
+   "tol_abs": 1.0,
+   "src": "weipeng14 Table 1",
+   "primary": true
+  },
+  {
+   "id": "gap0",
+   "q": "PBE gap, relaxed lattice (eV)",
+   "value": 0.905,
+   "tol_abs": 0.05,
+   "src": "huyang15 Table 1 (0.905); peng14 0.91; c2db 0.903; gomes15 (QE) 0.90",
+   "primary": true
+  },
+  {
+   "id": "C11_ac",
+   "q": "2D stiffness C_acac (N/m)",
+   "value": 23.59,
+   "tol_rel": 0.1,
+   "src": "c2db stiffness tensor",
+   "primary": true
+  },
+  {
+   "id": "C22_zz",
+   "q": "2D stiffness C_zzzz (N/m)",
+   "value": 101.96,
+   "tol_rel": 0.1,
+   "src": "c2db stiffness tensor",
+   "primary": true
+  },
+  {
+   "id": "C12",
+   "q": "2D stiffness C_aczz (N/m)",
+   "value": 17.0,
+   "tol_rel": 0.15,
+   "src": "c2db stiffness tensor",
+   "primary": true
+  },
+  {
+   "id": "Y_zz",
+   "q": "2D Young's modulus zigzag (N/m)",
+   "value": 92.13,
+   "tol_rel": 0.1,
+   "src": "weipeng14 Table 2 (166 GPa x 5.55 A), as converted in elahi15 text",
+   "primary": true
+  },
+  {
+   "id": "Y_ac",
+   "q": "2D Young's modulus armchair (N/m)",
+   "value": 24.42,
+   "tol_rel": 0.1,
+   "src": "weipeng14 Table 2 (44 GPa x 5.55 A)",
+   "primary": true
+  },
+  {
+   "id": "nu_zz",
+   "q": "Poisson ratio, load along zigzag",
+   "value": 0.62,
+   "tol_abs": 0.1,
+   "src": "weipeng14 Table 2 ([100]); peng14 text 0.7",
+   "primary": true
+  },
+  {
+   "id": "nu_ac",
+   "q": "Poisson ratio, load along armchair",
+   "value": 0.17,
+   "tol_abs": 0.05,
+   "src": "weipeng14 Table 2 ([010]); peng14 text 0.2",
+   "primary": true
+  },
+  {
+   "id": "me_ac",
+   "q": "electron mass armchair (m0)",
+   "value": 0.16,
+   "tol_rel": 0.2,
+   "src": "peng14 text; c2db 0.13; qiao14 0.17",
+   "primary": true
+  },
+  {
+   "id": "me_zz",
+   "q": "electron mass zigzag (m0)",
+   "value": 1.24,
+   "tol_rel": 0.15,
+   "src": "peng14 text; c2db 1.24; cai14 1.23",
+   "primary": true
+  },
+  {
+   "id": "mh_ac",
+   "q": "hole mass armchair (m0)",
+   "value": 0.15,
+   "tol_rel": 0.2,
+   "src": "peng14 text; qiao14 0.15; c2db 0.13",
+   "primary": true
+  },
+  {
+   "id": "mh_zz",
+   "q": "hole mass zigzag (m0)",
+   "value": 4.92,
+   "tol_rel": 1.0,
+   "src": "peng14 text; literature spans 4.9-13 (c2db 8.16, cai14 13.09): reported only",
+   "primary": false
+  },
+  {
+   "id": "vbm_vac",
+   "q": "VBM vs vacuum (eV)",
+   "value": -5.053,
+   "tol_abs": 0.1,
+   "src": "c2db",
+   "primary": true
+  },
+  {
+   "id": "cbm_vac",
+   "q": "CBM vs vacuum (eV)",
+   "value": -4.151,
+   "tol_abs": 0.1,
+   "src": "c2db",
+   "primary": true
+  },
+  {
+   "id": "gap_zz+4",
+   "q": "gap at +4% zigzag uniaxial stress (eV); the zigzag maximum",
+   "value": 0.99,
+   "tol_abs": 0.06,
+   "src": "peng14 text 'maximum 0.99 eV at +4%'",
+   "primary": true
+  },
+  {
+   "id": "gap_zz+12",
+   "q": "gap at +12% zigzag uniaxial stress (eV)",
+   "value": 0.22,
+   "tol_abs": 0.06,
+   "src": "peng14 text",
+   "primary": true
+  },
+  {
+   "id": "gap_zz-10",
+   "q": "gap at -10% zigzag uniaxial stress (eV)",
+   "value": 0.55,
+   "tol_abs": 0.08,
+   "src": "peng14 text",
+   "primary": false
+  },
+  {
+   "id": "trans_zz_tens",
+   "q": "zigzag tension: strain where the gap turns indirect (%)",
+   "value": 8.0,
+   "tol_abs": 1.0,
+   "src": "peng14 text, zone boundary +8%",
+   "primary": true
+  },
+  {
+   "id": "trans_zz_comp",
+   "q": "zigzag compression: strain where the gap turns indirect (%)",
+   "value": -2.0,
+   "tol_abs": 1.0,
+   "src": "peng14 text, zone boundary -2%",
+   "primary": true
+  },
+  {
+   "id": "trans_ac_tens",
+   "q": "armchair tension: strain where the gap turns indirect (%)",
+   "value": 6.8,
+   "tol_abs": 1.0,
+   "src": "peng14 text, zone boundary +6.8%",
+   "primary": true
+  },
+  {
+   "id": "trans_ac_comp",
+   "q": "armchair compression: strain where the gap turns indirect (%)",
+   "value": -9.0,
+   "tol_abs": 1.0,
+   "src": "peng14 text, zone boundary -9%",
+   "primary": false
+  },
+  {
+   "id": "gap_bi+4",
+   "q": "gap at +4% biaxial (eV)",
+   "value": 1.19,
+   "tol_abs": 0.08,
+   "src": "cakir14 Table I (SIESTA LCAO)",
+   "primary": false
+  },
+  {
+   "id": "gap_bi-4",
+   "q": "gap at -4% biaxial (eV)",
+   "value": 0.47,
+   "tol_abs": 0.08,
+   "src": "cakir14 Table I (SIESTA LCAO)",
+   "primary": false
+  },
+  {
+   "id": "gap_bi+5.5",
+   "q": "gap at +5.5% biaxial (eV)",
+   "value": 1.03,
+   "tol_abs": 0.08,
+   "src": "cakir14 Table I (SIESTA LCAO)",
+   "primary": false
+  }
+ ],
+ "B": [
+  {
+   "id": "Ef_SV59",
+   "q": "SV (5|9) formation energy, mu = pristine sheet (eV)",
+   "value": 1.63,
+   "tol_abs": 0.1,
+   "src": "huyang15 T1 1.626; cai16 1.65; babar16 1.66; rijal21 T2 1.64 (96 at), 1.59 (140 at)",
+   "primary": true
+  },
+  {
+   "id": "dE_SV5566",
+   "q": "SV (55|66) minus SV (5|9) (eV)",
+   "value": 0.33,
+   "tol_abs": 0.1,
+   "src": "babar16 0.29; kundu20 0.33; rijal21 0.31; huyang15 0.40",
+   "primary": true
+  },
+  {
+   "id": "Ef_DV585",
+   "q": "DV 5|8|5 formation energy (eV)",
+   "value": 1.37,
+   "tol_abs": 0.15,
+   "src": "babar16 1.33; cai16 1.41 (585-A); huyang15 T1 1.906 disagrees (noted)",
+   "primary": true,
+   "gate_status_2026_10_16": "off the gate: value is a mean of two papers, not one read source's own number (lead rule, anchor_audit.json)"
+  },
+  {
+   "id": "Eb_SV_zz",
+   "q": "SV rate-limiting migration barrier along zigzag, the on-site step (eV)",
+   "value": 0.3,
+   "tol_abs": 0.1,
+   "src": "cai16 0.18 (hop) / 0.30 (on-site); cai19 kMC 0.3; li16 0.40",
+   "primary": true,
+   "label_fix": "2026-10-16: label was 'SV lowest migration barrier along zigzag'; the lowest step in cai16 is 0.18, the 0.30 is the rate-limiting on-site step (anchor audit). Value, tolerance and verdict unchanged."
+  },
+  {
+   "id": "Eb_SV_ac",
+   "q": "SV migration barrier along armchair (eV)",
+   "value": 0.45,
+   "tol_abs": 0.1,
+   "src": "cai16 0.40; li16 0.49; cai19 kMC 0.5",
+   "primary": true,
+   "gate_status_2026_10_16": "off the gate: value is a mean of two papers, not one read source's own number (lead rule, anchor_audit.json)"
+  },
+  {
+   "id": "Eb_SV_zz_strain",
+   "q": "relative change of the zigzag on-site barrier at +2% zigzag tension",
+   "value": -0.17,
+   "tol_abs": 0.1,
+   "src": "cai16 text '2% strain leads to a 17% decrease'",
+   "primary": true
+  },
+  {
+   "id": "Ef_SV59_SW2015",
+   "q": "SV formation energy with SW2015 (eV)",
+   "value": 0.54,
+   "tol_abs": 0.1,
+   "src": "xiao17 Table 11 (classical check of our LAMMPS setup)",
+   "primary": false
+  },
+  {
+   "id": "Ef_SV59_ReaxFF",
+   "q": "SV formation energy with ReaxFF (eV)",
+   "value": 1.8,
+   "tol_abs": 0.1,
+   "src": "xiao17 Table 11",
+   "primary": false
+  }
+ ],
+ "_operational_2026-10-13": "Added before any strained result existed: uniaxial stress = one axis strained, the other lattice vector relaxed (QE cell_dofree). 'Turns indirect' = first strain on a 0.5% scan where the gap is indirect by > 10 meV on a 48x32 Gamma-centred grid (pristine is indirect by < 1 meV, VBM slightly off Gamma, called direct by every source); the transition strain is the midpoint of the bracketing pair. Stiffness from quadratic fits of relaxed-ion E(eps) at 0, +-0.5%, +-1%. Effective masses by quadratic fit over +-0.03 1/A around the band extremum. Band edges vs vacuum from the planar-averaged electrostatic potential."
+}
